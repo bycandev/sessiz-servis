@@ -325,6 +325,8 @@ func _ready() -> void:
 	var args := OS.get_cmdline_user_args()
 	if "--autotest" in args:
 		_autotest()
+	elif "--autotest-ping" in args:
+		_autotest_ping()
 	elif "--autotest-shots2" in args:
 		_autotest_shots2()
 	elif "--autotest-shots" in args:
@@ -2554,6 +2556,22 @@ func _autotest_shots() -> void:
 	await _shot("s13_bitis_sonraki")
 	print("SHOTS OK")
 	get_tree().quit()
+
+
+func _autotest_ping() -> void:
+	await get_tree().create_timer(0.8).timeout
+	var addr := _saved_server()
+	for a in OS.get_cmdline_user_args():
+		if a.begins_with("--addr="):
+			addr = a.substr(7)
+	print("PING hedef: ", addr)
+	_connect_server(addr)
+	var ok: bool = await _wait_for(func(): return relay and modal == "lobby", 12.0)
+	print("PING sunucuya baglandi: ", ok)
+	if ok:
+		await get_tree().create_timer(1.0).timeout
+		print("PING oda listesi: ", lobby_rooms)
+	get_tree().quit(0 if ok else 1)
 
 
 func _autotest_shots2() -> void:

@@ -88,3 +88,13 @@
 **Test edildi:** sunucu + 2 istemci ayrı süreçte, lobi → oda → 9A baştan sona (bitiş ekranı dahil).
 **Test EDİLMEDİ (dürüst uyarı):** Coolify/Docker'da gerçek kurulum ve internet üzerinden bağlantı; lobi üzerinden Bölüm 10+ iki oyunculu akış (yalnızca tek süreçli otomatik test var); Docker imajı yerelde derlenmedi (Godot indirme adresi doğrulandı).
 **Notlar:** exe imzasız (Windows SmartScreen uyarı verebilir). `yeni sürüm/` klasörü depoya konmadı.
+
+
+---
+
+## GÜNCELLEME — Sunucu yayında
+
+- Coolify'da `the-other-end-of-yesterday` (Personal / production) Docker Compose ile deploy edildi; durum running. Adres: `oyun.bycan.dev:24680` (UDP, Cloudflare DNS-only A kaydı → 193.38.34.83).
+- Doğrulandı: dışarıdan oyun istemcisi (`--autotest-ping --addr=oyun.bycan.dev:24680`) sunucuya bağlanıp lobiye girdi.
+- Hâlâ test EDİLMEDİ: internet üzerinden iki gerçek oyuncunun oda kurup oynaması (yalnızca yerel 3 süreçli test + sunucuya bağlanma testi var); Bölüm 10+ iki oyunculu akış.
+- Release: v1.0.1 (varsayılan adres oyun.bycan.dev:24680).
