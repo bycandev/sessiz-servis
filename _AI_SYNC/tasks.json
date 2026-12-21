@@ -1,5 +1,5 @@
 {
-    "rev": 8,
+    "rev": 9,
     "tasks": [
         {
             "id": "T0.1",
@@ -88,6 +88,15 @@
             "status": "done",
             "locks": [],
             "result": "data/stages_more.json, scripts/dyn.gd, engine in main.gd; headless autotest 9A..Final passes on Godot 4.8; two extra mannequin looks (Gorevli, Hemsire) for Final only, user-authorized."
+        },
+        {
+            "id": "T5.3",
+            "title": "Online lobby + relay server, Docker/Coolify files, Windows export, private GitHub repo + release v1.0.0",
+            "phase": 5,
+            "owner": "claude",
+            "status": "done",
+            "locks": [],
+            "result": "scripts/netrel.gd, lobby UI in main.gd, Dockerfile/docker-compose.yml, export_presets.cfg; 3-process lobby test (9A) OK; exe autotest OK; repo bycandev/the-other-end-of-yesterday (private), release v1.0.0."
         }
     ]
 }

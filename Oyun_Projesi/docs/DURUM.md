@@ -72,3 +72,19 @@
 - Görsel kontrol: arşiv, K2, Başhekim odası, mezarlık, Final kareleri bakıldı; tüm odalar tek tek gözle taranmadı. Odalar düz renk ilkel geometridir (PBR doku/CC0 model kullanılmadı).
 - İki süreçli ENet testi yeni bölümlerde yapılmadı (olaylar `ev_dflag`/`ev_chk` ile ağa uygun yazıldı ama denenmedi). Gerçek fare/klavye ile oynanış otomatik testte yok.
 - Not: Final ve ara bölümlerde yeni mannequin bakışları (Görevli, Hemşire) geçicidir.
+
+
+---
+
+## GÜNCELLEME — Çevrim içi lobi, sunucu, derleme
+
+**VAR:**
+- Sunucu listeli lobi: menüde sunucu adresi → "Sunucuya bağlan" → oda kur (karakteri kuran seçer) ya da listeden katıl. Eşleşince oyun başlar. Sunucu yalnızca oda listesi tutar ve iki oyuncu arasında olay iletir (`scripts/netrel.gd`, `--server` modu); oyun mantığı sunucuda çalışmaz.
+- Eş ayrılırsa lobiye dönülür. LAN doğrudan host/katıl (sunucusuz) hâlâ menüde.
+- Coolify için `Dockerfile` + `docker-compose.yml` (UDP 24680, headless Godot 4.8). Oyuncular `adres:24680` yazar; varsayılan adres `Oyun_Projesi/data/server.txt` dosyasından okunur (şu an boş → 127.0.0.1).
+- Windows x64 derlemesi `export_presets.cfg` ile (`--export-release "Windows"`); derlenen exe tüm otomatik testten geçti.
+- Özel GitHub deposu `bycandev/the-other-end-of-yesterday`, release v1.0.0 (SessizServis-Windows.zip).
+
+**Test edildi:** sunucu + 2 istemci ayrı süreçte, lobi → oda → 9A baştan sona (bitiş ekranı dahil).
+**Test EDİLMEDİ (dürüst uyarı):** Coolify/Docker'da gerçek kurulum ve internet üzerinden bağlantı; lobi üzerinden Bölüm 10+ iki oyunculu akış (yalnızca tek süreçli otomatik test var); Docker imajı yerelde derlenmedi (Godot indirme adresi doğrulandı).
+**Notlar:** exe imzasız (Windows SmartScreen uyarı verebilir). `yeni sürüm/` klasörü depoya konmadı.
