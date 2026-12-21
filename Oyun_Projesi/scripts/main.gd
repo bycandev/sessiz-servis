@@ -1,5 +1,5 @@
 extends Node
-## SESSIZ SERVIS - Pro dilim: "Uc Dugme" (Bolum 9A).
+## THE OTHER END OF YESTERDAY - Pro dilim: "Uc Dugme" (Bolum 9A).
 ## Iki oyunculu LAN/cevrim ici (ENet): Veyra=sunucu (Yil 0), Kael=istemci (Yil 1). Tek bilgisayar test modu: R ile rol.
 ## Iki ayri iletisim: (1) HIKAYE HATTI = karakterler arasi telefon gorusmesi (F tusu, ekran ustu cagri arayuzu),
 ## (2) OYUNCU KANALI = oyuncular arasi oyun disi yazi (T tusu). (3) Telefon (P): mesajlar, cagri kayitlari, defter.
@@ -7,6 +7,8 @@ extends Node
 enum Phase { MENU, FAZ1, HAT, END }
 
 const PORT := 24680
+const VERSION := "1.1.0"
+const RELEASES_URL := "https://github.com/bycandev/the-other-end-of-yesterday/releases"
 const SYM := {"tri": "Üçgen", "ring": "Halka", "bar": "Çizgi"}
 const WORD := {"tri": "üçgen", "ring": "halka", "bar": "çizgi"}
 const SYM_KEYS := ["tri", "ring", "bar"]
@@ -224,6 +226,8 @@ var prompt_label: Label
 var channel_label: Label
 var menu_panel: Control
 var menu_status: Label
+var update_rows: Array = []   # menü + lobi uyarı satırları (HBox)
+var update_text: Array = []   # her satırdaki Label
 var ip_edit: LineEdit
 var doc_panel: Control
 var doc_title: Label
@@ -544,6 +548,38 @@ func _on_srv_connected() -> void:
 	lobby_leave_btn.visible = false
 	_set_modal("lobby")
 	_lobby_refresh()
+	netn.c_hello.rpc_id(1, VERSION)
+
+
+func _update_row() -> HBoxContainer:
+	var r := HBoxContainer.new()
+	r.add_theme_constant_override("separation", 10)
+	var l := _lab("", 17, Color(1, 0.8, 0.3), 650.0)
+	r.add_child(l)
+	r.add_child(_btn("Sürüm sayfasını aç", func(): OS.shell_open(RELEASES_URL), 220))
+	r.visible = false
+	update_rows.append(r)
+	update_text.append(l)
+	return r
+
+
+func _ver_newer(a: String, b: String) -> bool:
+	var pa := a.split(".")
+	var pb := b.split(".")
+	for i in range(maxi(pa.size(), pb.size())):
+		var x := int(pa[i]) if i < pa.size() else 0
+		var y := int(pb[i]) if i < pb.size() else 0
+		if x != y:
+			return x > y
+	return false
+
+
+func _on_server_version(latest: String) -> void:
+	var newer := _ver_newer(latest, VERSION)
+	for i in range(update_rows.size()):
+		update_rows[i].visible = newer
+		update_text[i].text = "Yeni sürüm var: v%s (sende v%s). Güncellemeden aynı sürümdeki biriyle eşleşemezsin." % [latest, VERSION]
+	print("SURUM sunucu=", latest, " bende=", VERSION, " guncelleme_var=", newer)
 
 
 func _lobby_refresh() -> void:
@@ -949,8 +985,9 @@ func _build_ui() -> void:
 	# menu
 	var m := _panel(880, ui)
 	menu_panel = _root_of(m)
-	m.add_child(_lab("SESSİZ SERVİS", 40, Color(0.95, 0.85, 0.55)))
-	m.add_child(_lab("The Other End of Yesterday  ·  Bölüm 9–20 + Final (9A–9C tam; Bölüm 10–Final mekân-seçmeli prototip)", 17, Color(0.8, 0.8, 0.8)))
+	m.add_child(_lab("THE OTHER END OF YESTERDAY", 40, Color(0.95, 0.85, 0.55)))
+	m.add_child(_update_row())
+	m.add_child(_lab("v" + VERSION + "  ·  Bölüm 9–20 + Final (9A–9C tam; Bölüm 10–Final mekân-seçmeli prototip)", 17, Color(0.8, 0.8, 0.8)))
 	m.add_child(_lab("Veyra geçmişte (Yıl 0), Kael bir yıl sonra (Yıl 1) aynı hastanededir. Aralarında yalnızca gece açılan bir telefon hattı var. Her bulmacada gündüz kendi zamanında keşfedersiniz, gece Hat'ta birbirinize tarif edersiniz. Bulmacalar sırayla açılır: 9A bitince 9B, sonra 9C.", 18, Color.WHITE, 830.0))
 	m.add_child(_lab("İKİ OYUNCU (LAN/çevrim içi): Biriniz VEYRA olarak oyun kurar, diğeri KAEL olarak IP ile katılır. Her oyuncu kendi zamanını görür. Karakterler Hat'ta (F ile konuşma satırı seçilir) telefonla konuşur; oyuncular arası ayrı yazı kanalı T tuşundadır.", 16, Color(0.9, 0.85, 0.6), 830.0))
 	m.add_child(_lab("ÇEVRİM İÇİ (sunucu listesi): sunucuya bağlan, oda kur ya da listeden bir odaya katıl. Karakterini oda kuran seçer.", 16, Color(0.7, 0.95, 0.8), 830.0))
@@ -1094,12 +1131,13 @@ func _build_ui() -> void:
 	var lb := _panel(900, ui)
 	lobby_panel = _root_of(lb)
 	lb.add_child(_lab("ÇEVRİM İÇİ LOBİ", 30, Color(0.95, 0.85, 0.55)))
+	lb.add_child(_update_row())
 	lobby_status = _lab("", 17, Color(0.6, 0.9, 0.6), 850.0)
 	lb.add_child(lobby_status)
 	var crow := HBoxContainer.new()
 	crow.add_theme_constant_override("separation", 10)
 	room_edit = LineEdit.new()
-	room_edit.text = "Sessiz Servis odası"
+	room_edit.text = "Yesterday odası"
 	room_edit.custom_minimum_size.x = 330
 	room_edit.add_theme_font_size_override("font_size", 18)
 	crow.add_child(room_edit)

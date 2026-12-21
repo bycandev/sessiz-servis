@@ -98,3 +98,14 @@
 - Doğrulandı: dışarıdan oyun istemcisi (`--autotest-ping --addr=oyun.bycan.dev:24680`) sunucuya bağlanıp lobiye girdi.
 - Hâlâ test EDİLMEDİ: internet üzerinden iki gerçek oyuncunun oda kurup oynaması (yalnızca yerel 3 süreçli test + sunucuya bağlanma testi var); Bölüm 10+ iki oyunculu akış.
 - Release: v1.0.1 (varsayılan adres oyun.bycan.dev:24680).
+
+
+---
+
+## GÜNCELLEME — v1.1.0: oyun adı ve sürüm uyarısı
+
+- Oyun adı **The Other End Of Yesterday** (menü başlığı, pencere adı, exe `TheOtherEndOfYesterday.exe`, release zip adı). Hikâyedeki "Sessiz Servis" örgüt adı olarak metinlerde kaldı.
+- Sürüm uyarısı: istemci bağlanınca `c_hello(VERSION)` gönderir, sunucu kendi sürümünü (`s_version`) döner. Sunucu daha yeniyse menüde ve lobide "Yeni sürüm var" satırı + "Sürüm sayfasını aç" düğmesi çıkar. Sürümleri farklı iki oyuncu aynı odada eşleşemez (`c_join` hata döner).
+- Sürüm numarası tek yerde: `scripts/main.gd` `VERSION`. Yeni sürüm çıkarırken: VERSION'ı artır → derle → release → **Coolify'da sunucuyu yeniden deploy et** (yoksa sunucu eski sürümü duyurur).
+- Test edildi (yerel): yeni sürüm uyarısı, farklı sürümde eşleşme engeli, aynı sürümde 9A iki oyunculu, derlenmiş exe `AUTOTEST ALL OK`.
+- Test edilmedi: uyarının ekranda görsel görünümü (headless test; yalnızca mantık doğrulandı); uyarı yalnızca sunucuya bağlanınca görünür.

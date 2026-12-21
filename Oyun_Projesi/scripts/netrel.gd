@@ -8,11 +8,14 @@ var is_server: bool = false
 var rooms: Dictionary = {}       # id -> {name, role (kurucunun karakteri), host, guest}
 var peer_room: Dictionary = {}   # peer_id -> oda id
 var next_id: int = 1
+var peer_ver: Dictionary = {}    # peer_id -> istemci surumu (c_hello gelmediyse "0")
 
 
 func setup_server() -> void:
 	is_server = true
-	multiplayer.peer_disconnected.connect(func(id: int): _leave(id))
+	multiplayer.peer_disconnected.connect(func(id: int):
+		_leave(id)
+		peer_ver.erase(id))
 
 
 func _other(r: Dictionary, me: int) -> int:
@@ -57,6 +60,14 @@ func c_list() -> void:
 
 
 @rpc("any_peer", "call_remote", "reliable")
+func c_hello(ver: String) -> void:
+	if is_server:
+		var me := multiplayer.get_remote_sender_id()
+		peer_ver[me] = ver.substr(0, 16)
+		s_version.rpc_id(me, main.VERSION)
+
+
+@rpc("any_peer", "call_remote", "reliable")
 func c_create(room_name: String, role: int) -> void:
 	if not is_server:
 		return
@@ -83,6 +94,11 @@ func c_join(id: int) -> void:
 		s_rooms.rpc_id(me, _list())
 		return
 	var r: Dictionary = rooms[id]
+	var hv: String = str(peer_ver.get(int(r["host"]), "0"))
+	var mv: String = str(peer_ver.get(me, "0"))
+	if hv != mv:
+		s_error.rpc_id(me, "Sürümlerin farklı (sende v%s, odada v%s). Aynı sürümü kullanmanız gerekir; güncel: v%s." % [mv, hv, main.VERSION])
+		return
 	r["guest"] = me
 	peer_room[me] = id
 	s_paired.rpc_id(int(r["host"]), int(r["role"]), true)
@@ -110,6 +126,11 @@ func c_relay(fn: String, args: Array) -> void:
 
 
 # ---------------------------------------------------------------- sunucu -> istemci
+@rpc("authority", "call_remote", "reliable")
+func s_version(latest: String) -> void:
+	main._on_server_version(latest)
+
+
 @rpc("authority", "call_remote", "reliable")
 func s_rooms(list: Array) -> void:
 	main._lobby_update(list)
