@@ -1,0 +1,1366 @@
+{
+    "rev":  2,
+    "kind":  "object",
+    "entries":  [
+                    {
+                        "id":  "OBJ_KARTPOSTAL",
+                        "name":  "Kartpostal (Mavi Sayfa)",
+                        "folder":  "Objeler/OBJ_KARTPOSTAL",
+                        "category":  "prop",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_KARTPOSTAL",
+                        "locations_hint":  "Oda 214 drawer (Y0); Aysel keeps it; Mezarlik K-17",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_DEFTER_VEYRA",
+                        "name":  "Veyra\u0027nın Defteri",
+                        "folder":  "Objeler/OBJ_DEFTER_VEYRA",
+                        "category":  "prop",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_DEFTER_VEYRA",
+                        "locations_hint":  "Oda 214, Veyra carries it",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_ANAHTARLIK_NURAY",
+                        "name":  "Nuray\u0027ın Üçgen Plaketli Anahtarlığı",
+                        "folder":  "Objeler/OBJ_ANAHTARLIK_NURAY",
+                        "category":  "key",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  "PRP_ANAHTARLIK_NURAY",
+                        "locations_hint":  "Nuray\u0027s pocket (Y0); Nuray\u0027s room box (Y1, SCN_16_04)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KAGIT_BARDAK",
+                        "name":  "Küçük Kâğıt İlaç Bardağı",
+                        "folder":  "Objeler/OBJ_KAGIT_BARDAK",
+                        "category":  "prop",
+                        "priority":  "background",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_KAGIT_BARDAK",
+                        "locations_hint":  "Hemsire istasyonu",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_RESIM_KOPRU",
+                        "name":  "Defne\u0027nin Köprü Resmi",
+                        "folder":  "Objeler/OBJ_RESIM_KOPRU",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_RESIM_KOPRU",
+                        "locations_hint":  "Gun salonu (Y0)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KAGIT_SEMBOL",
+                        "name":  "Orhan\u0027ın Üç Sembol Kâğıdı",
+                        "folder":  "Objeler/OBJ_KAGIT_SEMBOL",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_KAGIT_SEMBOL",
+                        "locations_hint":  "Gun salonu corner, under the window",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_COP_SEPETI_BOS",
+                        "name":  "Boş Çöp Sepeti (216)",
+                        "folder":  "Objeler/OBJ_COP_SEPETI_BOS",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_COP_SEPETI_BOS",
+                        "locations_hint":  "Oda 216",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KOPRU_KAZIMA",
+                        "name":  "Duvara Kazınmış Köprü",
+                        "folder":  "Objeler/OBJ_KOPRU_KAZIMA",
+                        "category":  "marker",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_KOPRU_KAZIMA",
+                        "locations_hint":  "Oda 216 pencil mark on sill",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_BILEKLIK",
+                        "name":  "Hasta Bilekliği",
+                        "folder":  "Objeler/OBJ_BILEKLIK",
+                        "category":  "prop",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_BILEKLIK",
+                        "locations_hint":  "Every patient wrist",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_YAPISKAN_HALKA",
+                        "name":  "Yapışkan: Halka (○)",
+                        "folder":  "Objeler/OBJ_YAPISKAN_HALKA",
+                        "category":  "marker",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_YAPISKAN_O",
+                        "locations_hint":  "Under bands of Veyra (initially), Nehir",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_YAPISKAN_CIZGI",
+                        "name":  "Yapışkan: Çizgi (—)",
+                        "folder":  "Objeler/OBJ_YAPISKAN_CIZGI",
+                        "category":  "marker",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_YAPISKAN_-",
+                        "locations_hint":  "Veyra\u0027s band after 3.8",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_YAPISKAN_UCGEN",
+                        "name":  "Yapışkan: Üçgen (△)",
+                        "folder":  "Objeler/OBJ_YAPISKAN_UCGEN",
+                        "category":  "marker",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_YAPISKAN_DELTA",
+                        "locations_hint":  "Defne\u0027s band, bottom of wastebasket, Mine\u0027s trace under 209 radiator (SCN_05_02, with \u002717.9\u0027)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KART_ZK3",
+                        "name":  "Zeki\u0027nin Arşiv Kartı (ZK-3)",
+                        "folder":  "Objeler/OBJ_KART_ZK3",
+                        "category":  "key",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_KART_ZK3",
+                        "locations_hint":  "Arsiv koridoru floor",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KOLI_MAVI",
+                        "name":  "Mavi Etiketli Koli",
+                        "folder":  "Objeler/OBJ_KOLI_MAVI",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_KOLI_MAVI",
+                        "locations_hint":  "Stair landing to 3-B (Y0)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_ZEMIN_KARO",
+                        "name":  "Zemin Karosu (60 cm)",
+                        "folder":  "Objeler/OBJ_ZEMIN_KARO",
+                        "category":  "furniture",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_ZEMIN_KARO",
+                        "locations_hint":  "Zemin koridor, Hemsire istasyonu wall",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_ARABA_SESSIZ_SERVIS",
+                        "name":  "Sessiz Servis Arabası",
+                        "folder":  "Objeler/OBJ_ARABA_SESSIZ_SERVIS",
+                        "category":  "prop",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  "PRP_ARABA_SESSIZ_SERVIS",
+                        "locations_hint":  "2. kat koridoru at 02.10; zemin merdiven",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_DOLAP_ARKA_TAHTA",
+                        "name":  "Dolap Arka Tahtası",
+                        "folder":  "Objeler/OBJ_DOLAP_ARKA_TAHTA",
+                        "category":  "furniture",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_DOLAP_ARKA_TAHTA",
+                        "locations_hint":  "Oda 214 wardrobe (Y0 loose, Y1 locked room)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_FINCAN_IKI",
+                        "name":  "İki Fincan (biri kuru)",
+                        "folder":  "Objeler/OBJ_FINCAN_IKI",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_FINCAN_IKI",
+                        "locations_hint":  "Kael\u0027in dairesi",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_POSTIT_YARIM",
+                        "name":  "Yarım Numara Notu",
+                        "folder":  "Objeler/OBJ_POSTIT_YARIM",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_POSTIT_YARIM",
+                        "locations_hint":  "Resepsiyon (Y1) / Hemsire istasyonu (Y0)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_DOLAP_PLAKA_3DUGME",
+                        "name":  "Üç Düğmeli Dolap Plakası",
+                        "folder":  "Objeler/OBJ_DOLAP_PLAKA_3DUGME",
+                        "category":  "furniture",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  "PRP_DOLAP_PLAKA_3DUGME",
+                        "locations_hint":  "Arsiv (Y0 and Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_SAKSI_ILAC",
+                        "name":  "Saksı (ilaç saklama)",
+                        "folder":  "Objeler/OBJ_SAKSI_ILAC",
+                        "category":  "prop",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_SAKSI_ILAC",
+                        "locations_hint":  "Oda 212 (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_LEVHA_FIZIK_TEDAVI_KAPALI",
+                        "name":  "3-B \u0027Fizik Tedavi — Kapalı\u0027 Levhası",
+                        "folder":  "Objeler/OBJ_LEVHA_FIZIK_TEDAVI_KAPALI",
+                        "category":  "marker",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "Zemin koridor near arsiv/depo (Y0)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_PANO_KAPI_YENI",
+                        "name":  "Elektrik Panosu Kapısı",
+                        "folder":  "Objeler/OBJ_PANO_KAPI_YENI",
+                        "category":  "furniture",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  "PRP_PANO_KAPI_YENI",
+                        "locations_hint":  "Zemin koridor / arsiv koridoru (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_TUSTAKIM_4RENK",
+                        "name":  "4 Renkli Tuş Takımı",
+                        "folder":  "Objeler/OBJ_TUSTAKIM_4RENK",
+                        "category":  "device",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  "PRP_TUSTAKIM_4RENK",
+                        "locations_hint":  "Pano kapisi (Y1); Temizlik dolabi (Y0) plays tones",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_TEMIZLIK_DOLABI",
+                        "name":  "Temizlik Dolabı (Y0)",
+                        "folder":  "Objeler/OBJ_TEMIZLIK_DOLABI",
+                        "category":  "furniture",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_TEMIZLIK_DOLABI",
+                        "locations_hint":  "Arsiv koridoru (Y0)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_SOGUTUCU_SK9",
+                        "name":  "SK-9 Soğutucu Dolap",
+                        "folder":  "Objeler/OBJ_SOGUTUCU_SK9",
+                        "category":  "medical",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  "PRP_SOGUTUCU_SK9",
+                        "locations_hint":  "K2 depo (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_DOLAP_S",
+                        "name":  "\u0027Ş—\u0027 Kilitli İnce Dolap",
+                        "folder":  "Objeler/OBJ_DOLAP_S",
+                        "category":  "furniture",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_DOLAP_S",
+                        "locations_hint":  "K2 depo (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_TEPSI_MAVI",
+                        "name":  "Mavi Etiketli Tepsi",
+                        "folder":  "Objeler/OBJ_TEPSI_MAVI",
+                        "category":  "prop",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_TEPSI_MAVI",
+                        "locations_hint":  "Mutfak (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KAYIT_CIHAZI",
+                        "name":  "Haluk\u0027un Kayıt Cihazı (yeşil ışık)",
+                        "folder":  "Objeler/OBJ_KAYIT_CIHAZI",
+                        "category":  "device",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_KAYIT_CIHAZI",
+                        "locations_hint":  "Bashekim odasi (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_ANAHTAR_216",
+                        "name":  "216 / Yedek Anahtar (saatin arkası)",
+                        "folder":  "Objeler/OBJ_ANAHTAR_216",
+                        "category":  "key",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_ANAHTAR_216",
+                        "locations_hint":  "Hemsire istasyonu wall (Y0/Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_DUVAR_SAATI_HEMSIRE",
+                        "name":  "Hemşire İstasyonu Duvar Saati",
+                        "folder":  "Objeler/OBJ_DUVAR_SAATI_HEMSIRE",
+                        "category":  "furniture",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "Hemsire istasyonu wall (Y0)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_YANGIN_TALIMAT_PANOSU",
+                        "name":  "Yangın Talimat Panosu",
+                        "folder":  "Objeler/OBJ_YANGIN_TALIMAT_PANOSU",
+                        "category":  "furniture",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  null,
+                        "locations_hint":  "Hemsire istasyonu wall (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KOPRU_NOT",
+                        "name":  "Defne\u0027nin Notu: \u0027Köprü hâlâ duruyor\u0027",
+                        "folder":  "Objeler/OBJ_KOPRU_NOT",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_KOPRU_NOT",
+                        "locations_hint":  "Oda 216 (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_ETIKET_SAFAK",
+                        "name":  "ŞAFAK Etiketi",
+                        "folder":  "Objeler/OBJ_ETIKET_SAFAK",
+                        "category":  "marker",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_ETIKET_SAFAK",
+                        "locations_hint":  "K2 dolap; on ampoules",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_MANDAL_VIDA",
+                        "name":  "Balkon Mandalı ve Vida",
+                        "folder":  "Objeler/OBJ_MANDAL_VIDA",
+                        "category":  "prop",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_MANDAL_VIDA",
+                        "locations_hint":  "Terapi odasi balkon penceresi (Y0 tight, Y1 loose)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_BOZUK_PARA",
+                        "name":  "Bozuk Para",
+                        "folder":  "Objeler/OBJ_BOZUK_PARA",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_BOZUK_PARA",
+                        "locations_hint":  "Veyra\u0027s pocket",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_YEDEK_ANAHTAR_BASHEKIM",
+                        "name":  "Başhekim Odası Yedek Anahtarı",
+                        "folder":  "Objeler/OBJ_YEDEK_ANAHTAR_BASHEKIM",
+                        "category":  "key",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_YEDEK_ANAHTAR_BASHEKIM",
+                        "locations_hint":  "Cemal\u0027s office",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_CERCEVE_SUKUN_2009",
+                        "name":  "Sükûn Protokolü Çerçevesi (12 Mart 2009)",
+                        "folder":  "Objeler/OBJ_CERCEVE_SUKUN_2009",
+                        "category":  "furniture",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_CERCEVE_SUKUN_2009",
+                        "locations_hint":  "Bashekim odasi (Y0 and Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KASA_6HANE",
+                        "name":  "Kasa (6 haneli)",
+                        "folder":  "Objeler/OBJ_KASA_6HANE",
+                        "category":  "furniture",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  "PRP_KASA_6HANE",
+                        "locations_hint":  "Bashekim odasi",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_AMPUL_SAFAK",
+                        "name":  "Şafak Ampulü (x4)",
+                        "folder":  "Objeler/OBJ_AMPUL_SAFAK",
+                        "category":  "medical",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_AMPUL_SAFAK",
+                        "locations_hint":  "Bashekim kasasi",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_FOTO_ILK_GRUP",
+                        "name":  "İlk Grup Fotoğrafı",
+                        "folder":  "Objeler/OBJ_FOTO_ILK_GRUP",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "PRP_FOTO_ILK_GRUP",
+                        "locations_hint":  "Bashekim kasasi",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_BILEKLIK_FINAL",
+                        "name":  "Final Odası Bilekliği",
+                        "folder":  "Objeler/OBJ_BILEKLIK_FINAL",
+                        "category":  "prop",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "PRP_BILEKLIK_FINAL",
+                        "locations_hint":  "ENV_FINAL_ODA",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_DOSYA_VEYRA",
+                        "name":  "Veyra\u0027nın Hasta Dosyası",
+                        "folder":  "Objeler/OBJ_DOSYA_VEYRA",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_DOSYA_VEYRA",
+                        "locations_hint":  "Hemşire istasyonu (Y0)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_PLAN_HASTANE",
+                        "name":  "Hastanenin Resmî İnşaat Planı",
+                        "folder":  "Objeler/OBJ_PLAN_HASTANE",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_PLAN_HASTANE",
+                        "locations_hint":  "Belediye imar arşivi (Kael)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_RUHSAT",
+                        "name":  "Hastane Ruhsat Dosyası",
+                        "folder":  "Objeler/OBJ_RUHSAT",
+                        "category":  "document",
+                        "priority":  "background",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_RUHSAT",
+                        "locations_hint":  "İmar arşivi",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_PLAN_FARKI",
+                        "name":  "Plan Farkı Notu (10 m)",
+                        "folder":  "Objeler/OBJ_PLAN_FARKI",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_PLAN_FARKI",
+                        "locations_hint":  "Kael\u0027s desk",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_BUTCE_SK",
+                        "name":  "SK Bütçe Sayfaları",
+                        "folder":  "Objeler/OBJ_BUTCE_SK",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_BUTCE_SK",
+                        "locations_hint":  "Bahçe / idari alan",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_NOT1",
+                        "name":  "Not-1 (Veyra\u0027nın Mektubu)",
+                        "folder":  "Objeler/OBJ_NOT1",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_NOT1",
+                        "locations_hint":  "Oda 214 wardrobe back",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_BAKIMDA_KAGIT",
+                        "name":  "\u0027Bakımda\u0027 Kâğıdı (214)",
+                        "folder":  "Objeler/OBJ_BAKIMDA_KAGIT",
+                        "category":  "document",
+                        "priority":  "background",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_BAKIMDA_KAGIT",
+                        "locations_hint":  "Oda 214 kapısı (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_SERVIS_CIZELGE",
+                        "name":  "Gece Servis Çizelgesi",
+                        "folder":  "Objeler/OBJ_SERVIS_CIZELGE",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_SERVIS_CIZELGE",
+                        "locations_hint":  "Arşiv demir dolap",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_INDEKS_SS0417",
+                        "name":  "SS-0417 İndeks Kartı",
+                        "folder":  "Objeler/OBJ_INDEKS_SS0417",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_INDEKS_SS0417",
+                        "locations_hint":  "Arşiv (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_MINE_TABURCU",
+                        "name":  "Mine\u0027nin Sahte Taburcu Formu",
+                        "folder":  "Objeler/OBJ_MINE_TABURCU",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_MINE_TABURCU",
+                        "locations_hint":  "Arşiv (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_MINE_INDEKS",
+                        "name":  "Mine İndeks Kartı (17 Eylül)",
+                        "folder":  "Objeler/OBJ_MINE_INDEKS",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_MINE_INDEKS",
+                        "locations_hint":  "Arşiv",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KAPAK_V2144",
+                        "name":  "Boş Dosya Kapağı V-2144/K",
+                        "folder":  "Objeler/OBJ_KAPAK_V2144",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_KAPAK_V2144",
+                        "locations_hint":  "Zeki",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_BARIS_GUNLUK",
+                        "name":  "Barış\u0027ın Günlüğü",
+                        "folder":  "Objeler/OBJ_BARIS_GUNLUK",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_BARIS_GUNLUK",
+                        "locations_hint":  "K2 çalışma masası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_SS0417",
+                        "name":  "SS-0417 Dosyası (5 sayfa)",
+                        "folder":  "Objeler/OBJ_SS0417",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_SS0417",
+                        "locations_hint":  "K2 kayıt odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_SS0231",
+                        "name":  "SS-0231 (Mine) Dosyası",
+                        "folder":  "Objeler/OBJ_SS0231",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_SS0231",
+                        "locations_hint":  "K2 kayıt odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_SS0303",
+                        "name":  "SS-0303 (Defne) Dosyası",
+                        "folder":  "Objeler/OBJ_SS0303",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_SS0303",
+                        "locations_hint":  "K2 kayıt odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_MEZARLIK_KAYIT",
+                        "name":  "Mezarlık Kayıt Listesi (K-14…K-17)",
+                        "folder":  "Objeler/OBJ_MEZARLIK_KAYIT",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_MEZARLIK_KAYIT",
+                        "locations_hint":  "K2 kayıt odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_NOT_NDEMIRTAS",
+                        "name":  "\u0027Odanız temizlenmiştir\u0027 Notu",
+                        "folder":  "Objeler/OBJ_NOT_NDEMIRTAS",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_NOT_NDEMIRTAS",
+                        "locations_hint":  "Oda 212 (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_MUTFAK_DEFTER",
+                        "name":  "Mutfak Defteri",
+                        "folder":  "Objeler/OBJ_MUTFAK_DEFTER",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_MUTFAK_DEFTER",
+                        "locations_hint":  "Mutfak (Y1)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_EFSANE_KAGIDI",
+                        "name":  "Renk Efsanesi Kâğıdı",
+                        "folder":  "Objeler/OBJ_EFSANE_KAGIDI",
+                        "category":  "document",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_EFSANE_KAGIDI",
+                        "locations_hint":  "Mutfak kapak arkası (Y0)",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_SS0534",
+                        "name":  "SS-0534 (Kael) Dosyası",
+                        "folder":  "Objeler/OBJ_SS0534",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_SS0534",
+                        "locations_hint":  "K2 kayıt odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_HOCAM_DEFTERI",
+                        "name":  "\u0027Hocam\u0027 Defteri",
+                        "folder":  "Objeler/OBJ_HOCAM_DEFTERI",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_HOCAM_DEFTERI",
+                        "locations_hint":  "Nuray\u0027ın odası alt çekmece",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_POSTIT_SUCLAMAK",
+                        "name":  "\u0027Başhemşireyi suçlamak kolay…\u0027 Notu",
+                        "folder":  "Objeler/OBJ_POSTIT_SUCLAMAK",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "texture_only",
+                        "legacy_id":  "DOC_POSTIT_SUCLAMAK",
+                        "locations_hint":  "Nuray\u0027ın odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_ONAY_DEFTERI",
+                        "name":  "Onay Defteri (H.E.)",
+                        "folder":  "Objeler/OBJ_ONAY_DEFTERI",
+                        "category":  "document",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  "DOC_ONAY_DEFTERI",
+                        "locations_hint":  "Başhekim kasası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_DUVAR_TELEFONU_KOSE",
+                        "name":  "Hemşire Dinlenme Köşesi Duvar Telefonu",
+                        "folder":  "Objeler/OBJ_DUVAR_TELEFONU_KOSE",
+                        "category":  "device",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  null,
+                        "locations_hint":  "2. kat dinlenme köşesi",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_ANKESORLU_TELEFON_BAHCE",
+                        "name":  "Bahçe Ankesörlü Telefonu",
+                        "folder":  "Objeler/OBJ_ANKESORLU_TELEFON_BAHCE",
+                        "category":  "device",
+                        "priority":  "hero",
+                        "build_method":  "3d_model",
+                        "legacy_id":  null,
+                        "locations_hint":  "Bahçe çeşmesi yanı",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_TELEFON_KARTI",
+                        "name":  "Telefon Kartı",
+                        "folder":  "Objeler/OBJ_TELEFON_KARTI",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "Hastalar",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_TAKVIM_ODA214",
+                        "name":  "Oda 214 Duvar Takvimi",
+                        "folder":  "Objeler/OBJ_TAKVIM_ODA214",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  null,
+                        "locations_hint":  "Oda 214",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KROKI_SAHIL",
+                        "name":  "Veyra\u0027nın Sahil Kasabası Krokisi",
+                        "folder":  "Objeler/OBJ_KROKI_SAHIL",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  null,
+                        "locations_hint":  "Oda 214",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_YEMEK_ARABASI",
+                        "name":  "Yemek Arabası",
+                        "folder":  "Objeler/OBJ_YEMEK_ARABASI",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "Arşiv kapısı",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_GUN_SALONU_SAATI",
+                        "name":  "Gün Salonu Saati (3 dk ileri)",
+                        "folder":  "Objeler/OBJ_GUN_SALONU_SAATI",
+                        "category":  "prop",
+                        "priority":  "background",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "Gün salonu",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_BONSAI",
+                        "name":  "Bonsai (Başhekim Odası)",
+                        "folder":  "Objeler/OBJ_BONSAI",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "Başhekim odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KAEL_TELEFON",
+                        "name":  "Kael\u0027in Telefonu",
+                        "folder":  "Objeler/OBJ_KAEL_TELEFON",
+                        "category":  "device",
+                        "priority":  "hero",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "Kael",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_HARITA_KAEL",
+                        "name":  "Kael\u0027in Masa Haritası",
+                        "folder":  "Objeler/OBJ_HARITA_KAEL",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "texture_only",
+                        "legacy_id":  null,
+                        "locations_hint":  "Kael\u0027in dairesi",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "n/a_texture",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_MONITOR_K2",
+                        "name":  "K2 Hasta Monitörleri",
+                        "folder":  "Objeler/OBJ_MONITOR_K2",
+                        "category":  "medical",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "K2 gözlem koğuşu",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_YATAK_K2",
+                        "name":  "K2 Hasta Yatağı",
+                        "folder":  "Objeler/OBJ_YATAK_K2",
+                        "category":  "furniture",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "K2",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_KLASOR_MAVI_ETIKETLI",
+                        "name":  "Mavi Etiketli Klasörler",
+                        "folder":  "Objeler/OBJ_KLASOR_MAVI_ETIKETLI",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "K2 kayıt odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    },
+                    {
+                        "id":  "OBJ_PLASTIK_BARDAK_FINAL",
+                        "name":  "Final Odası Plastik Bardakları",
+                        "folder":  "Objeler/OBJ_PLASTIK_BARDAK_FINAL",
+                        "category":  "prop",
+                        "priority":  "normal",
+                        "build_method":  "simple_mesh",
+                        "legacy_id":  null,
+                        "locations_hint":  "Final odası",
+                        "stages":  {
+                                       "S1":  "complete",
+                                       "S2":  "pending",
+                                       "S3":  "pending",
+                                       "S4":  "pending",
+                                       "S5":  "pending"
+                                   }
+                    }
+                ]
+}

@@ -1,0 +1,7 @@
+{
+    "from":  "claude",
+    "to":  "codex",
+    "ts":  "2026-12-21T09:26:29Z",
+    "task":  "none_pending",
+    "note":  "T2.1 (objects) was completed by claude: 80 objects in Objeler/. Do NOT redo. Codex: nothing assigned right now. Possible next for codex: review Objeler/*/object.md against Belgeler for missing objects (append-only: add new OBJ_ folders and registry entries, log them); lock via tasks.json first. Claude is working T3.1 (Mekanlar/)."
+}

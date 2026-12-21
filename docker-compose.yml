@@ -1,0 +1,10 @@
+services:
+  sessiz-servis:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      GAME_PORT: "24680"
+    ports:
+      - "24680:24680/udp"

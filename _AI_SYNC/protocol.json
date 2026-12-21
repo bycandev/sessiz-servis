@@ -1,0 +1,107 @@
+{
+    "_doc":  "MACHINE-READABLE. Audience: AI agents only (Claude Code, Codex). Read this first, every session.",
+    "project":  "The Other End Of Yesterday",
+    "engine":  "Unity",
+    "agents":  [
+                   "claude",
+                   "codex"
+               ],
+    "language_of_files":  "en, terse, JSON; human-facing chat with user is Turkish",
+    "read_order":  [
+                       "_AI_SYNC/protocol.json",
+                       "_AI_SYNC/state.json",
+                       "_AI_SYNC/tasks.json",
+                       "_AI_SYNC/decisions.json",
+                       "tail -n 30 _AI_SYNC/log.jsonl",
+                       "registry/*.json"
+                   ],
+    "rules":  [
+                  "R1 Before any work: read state.json + tasks.json + tail of log.jsonl.",
+                  "R2 Claim a task: set tasks[].owner=\u003cagent\u003e, status=in_progress, and add paths to locks[] BEFORE editing. Never edit a path locked by another agent.",
+                  "R3 After any change: append ONE line to log.jsonl (append-only, never rewrite or delete lines).",
+                  "R4 Finish a task: status=done, release locks, update registry/*.json for every produced asset, bump state.rev.",
+                  "R5 Every character/object/location is an entry in registry/*.json with a stable id; assets reference ids, never names.",
+                  "R6 Binding decisions go to decisions.json (append only). Do not re-litigate a decision with status=final.",
+                  "R7 Pipeline is strictly phase-ordered (state.phases). Do not start phase N+1 before the user approves phase N.",
+                  "R8 Story source of truth: Belgeler/*.md (human story docs, read-only for agents unless user asks).",
+                  "R9 When blocked or ambiguous: write to handoff/\u003cagent\u003e_to_\u003cagent\u003e.json and ask the user. Do not guess.",
+                  "R10 Keep JSON valid. UTF-8 without BOM. Timestamps ISO-8601 UTC."
+              ],
+    "log_line_schema":  {
+                            "ts":  "ISO-8601 UTC",
+                            "agent":  "claude|codex",
+                            "task":  "task id or null",
+                            "action":  "create|edit|delete|decide|note",
+                            "paths":  [
+                                          "relative paths"
+                                      ],
+                            "summary":  "\u003c=200 chars"
+                        },
+    "id_conventions":  {
+                           "character":  "CHR_\u003cNAME\u003e",
+                           "object":  "OBJ_\u003cNAME\u003e",
+                           "location":  "LOC_\u003cNAME\u003e",
+                           "task":  "T\u003cphase\u003e.\u003cn\u003e"
+                       },
+    "layout":  {
+                   "Belgeler/":  "story docs (source of truth for narrative)",
+                   "_AI_SYNC/":  "this sync system",
+                   "Unity/":  "Unity project root (created in phase 4)",
+                   "Karakterler/":  "one folder per character: Karakterler/CHR_\u003cNAME\u003e/",
+                   "Objeler/":  "one folder per object: Objeler/OBJ_\u003cNAME\u003e/ (object.md, meta.json, images/, model3d/)",
+                   "Mekanlar/":  "one folder per location: Mekanlar/LOC_\u003cNAME\u003e/ (location.md, meta.json, images/, layout/, scene/)"
+               },
+    "character_pipeline":  {
+                               "folder_template":  {
+                                                       "character.md":  "detailed AI-facing spec; must be directly usable as input prompt for the image model (appearance, age, build, face, hair, skin, clothing, accessories, posture, expression, palette, era, personality cues that affect look, negative prompts)",
+                                                       "images/main.png":  "stage A output: single realistic full-body reference",
+                                                       "images/front.png":  "stage B: front view",
+                                                       "images/back.png":  "stage B: back view",
+                                                       "images/left.png":  "stage B: left profile",
+                                                       "images/right.png":  "stage B: right profile",
+                                                       "model3d/":  "stage C output: 3D model (rigged-ready, T-pose or A-pose) + textures",
+                                                       "meta.json":  "id, name, stage status per step, tool/model used, seeds, prompts used"
+                                                   },
+                               "stages":  [
+                                              {
+                                                  "id":  "S1",
+                                                  "name":  "spec",
+                                                  "desc":  "Write Karakterler/CHR_\u003cNAME\u003e/character.md from Belgeler/B_Karakter_Dosyalari.md (+ other Belgeler for context)",
+                                                  "owner":  "codex"
+                                              },
+                                              {
+                                                  "id":  "S2",
+                                                  "name":  "image_model_A",
+                                                  "desc":  "Feed character.md to image-generation model, ONE character at a time, produce realistic main image",
+                                                  "owner":  "pending_user_tool"
+                                              },
+                                              {
+                                                  "id":  "S3",
+                                                  "name":  "image_model_A_views",
+                                                  "desc":  "Produce front/back/left/right views consistent with main image",
+                                                  "owner":  "pending_user_tool"
+                                              },
+                                              {
+                                                  "id":  "S4",
+                                                  "name":  "model_B_3d",
+                                                  "desc":  "Give the 4 views to the 3D model; produce 3D model",
+                                                  "owner":  "pending_user_tool"
+                                              },
+                                              {
+                                                  "id":  "S5",
+                                                  "name":  "unity_import",
+                                                  "desc":  "Import into Unity (phase 4)",
+                                                  "owner":  "tbd"
+                                              }
+                                          ],
+                               "style_rule":  "REALISTIC. Photorealistic human proportions, real skin/fabric detail, no cartoon/anime/stylized look. Neutral studio lighting and plain background for view images so 3D conversion is clean."
+                           },
+    "object_location_pipeline":  {
+                                     "style_rule":  "REALISTIC, same as characters. Era-accurate (note past vs future channel versions if the story uses two time views).",
+                                     "object_md":  "Objeler/OBJ_\u003cNAME\u003e/object.md: purpose in story/puzzle, which scenes/locations, which clue it carries, size in cm, material, wear/age, past vs future state, interaction behavior (pick up/open/read), image-model-ready visual prompt, negative prompt. Include puzzle/clue ids from Belgeler/D_Gizem_ve_Ipucu_Haritasi.md.",
+                                     "location_md":  "Mekanlar/LOC_\u003cNAME\u003e/location.md: story role, dimensions (m), floor plan as ASCII/coords, doors/connections to other LOC ids, lighting, mood, past vs future differences, list of OBJ ids placed (with positions), audio ambience, image-model-ready visual prompt, negative prompt.",
+                                     "object_stages":  "S1 spec md -\u003e S2 image -\u003e S3 4 views -\u003e S4 3D -\u003e S5 Unity import (same as characters; low-priority props may skip S3/S4 and use simple Unity-built meshes: mark meta.json build_method)",
+                                     "location_stages":  "L1 spec md -\u003e L2 concept images -\u003e L3 modular layout plan -\u003e L4 Unity scene build (phase 4/5)",
+                                     "characters_outsourced":  "Character S2-S4 (images and 3D) are done by the user\u0027s friend outside this repo. Do not work on T1.2/T1.3. Expect finished assets to be dropped into Karakterler/CHR_*/images and model3d."
+                                 }
+}

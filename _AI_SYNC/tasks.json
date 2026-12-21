@@ -1,0 +1,93 @@
+{
+    "rev": 8,
+    "tasks": [
+        {
+            "id": "T0.1",
+            "title": "Reset project, build AI sync system",
+            "phase": 0,
+            "owner": "claude",
+            "status": "done",
+            "locks": []
+        },
+        {
+            "id": "T1.1",
+            "title": "Create one folder per character under Karakterler/ and write detailed character.md for each (stage S1), plus meta.json and registry/characters.json entry",
+            "phase": 1,
+            "owner": "codex",
+            "status": "done",
+            "locks": [],
+            "spec": "Source: Belgeler/B_Karakter_Dosyalari.md. Follow protocol.json character_pipeline. character.md must be realistic-style, image-model-ready. Do not generate images.",
+            "handoff": "handoff/claude_to_codex.json"
+        },
+        {
+            "id": "T1.2",
+            "title": "Generate main + front/back/left/right images per character with image model (S2,S3)",
+            "phase": 1,
+            "owner": "user_friend",
+            "status": "external",
+            "blocked_by": [],
+            "locks": [],
+            "note": "Done outside repo by user's friend. Agents must not work on this."
+        },
+        {
+            "id": "T1.3",
+            "title": "Convert 4 views to 3D model per character (S4)",
+            "phase": 1,
+            "owner": "user_friend",
+            "status": "external",
+            "blocked_by": [],
+            "locks": [],
+            "note": "Done outside repo by user's friend. Agents must not work on this."
+        },
+        {
+            "id": "T2.1",
+            "title": "Extract all story objects from Belgeler/ (esp. D_Gizem_ve_Ipucu_Haritasi.md, C*/H* scripts) and create Objeler/OBJ_<NAME>/ with object.md, meta.json, registry/objects.json entries",
+            "phase": 2,
+            "owner": "claude",
+            "status": "done",
+            "locks": [],
+            "spec": "Follow protocol.json object_location_pipeline. Realistic. Rank each object priority hero|normal|background.",
+            "result": "80 objects in Objeler/OBJ_*/ (object.md, meta.json, images/, model3d/). registry/objects.json rev2. S1 complete for all."
+        },
+        {
+            "id": "T3.1",
+            "title": "Extract all locations from Belgeler/ and create Mekanlar/LOC_<NAME>/ with location.md, meta.json, registry/locations.json entries",
+            "phase": 3,
+            "owner": "claude",
+            "status": "todo",
+            "locks": [
+                "Mekanlar/",
+                "_AI_SYNC/registry/locations.json"
+            ],
+            "spec": "Follow protocol.json object_location_pipeline. Realistic. Reference OBJ ids from registry/objects.json when they exist; add placement links after T2.1 is done."
+        },
+        {
+            "id": "T4.0",
+            "title": "Hunyuan3D local install",
+            "phase": 4,
+            "owner": "claude",
+            "status": "in_progress",
+            "locks": [
+                "D:/Dev/Tools/Hunyuan3D"
+            ]
+        },
+        {
+            "id": "T5.1",
+            "title": "Godot prototype: add 9B Saatin Arkasi + 9C Bir Numara Iki Kayit to Oyun_Projesi",
+            "phase": 5,
+            "owner": "claude",
+            "status": "done",
+            "locks": [],
+            "result": "STAGES table in main.gd, level.gd nurse wall/room214/staff door/index cards; headless autotest 9A-9C passes on Godot 4.8."
+        },
+        {
+            "id": "T5.2",
+            "title": "Godot prototype: Bolum 10-20 + Final (data-driven stages, dyn.gd rooms, Final cinematic)",
+            "phase": 5,
+            "owner": "claude",
+            "status": "done",
+            "locks": [],
+            "result": "data/stages_more.json, scripts/dyn.gd, engine in main.gd; headless autotest 9A..Final passes on Godot 4.8; two extra mannequin looks (Gorevli, Hemsire) for Final only, user-authorized."
+        }
+    ]
+}

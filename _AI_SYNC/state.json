@@ -1,0 +1,42 @@
+{
+    "rev":  4,
+    "updated":  "2026-12-21T09:26:29Z",
+    "updated_by":  "claude",
+    "engine":  "Unity",
+    "unity_version":  null,
+    "unity_project_path":  null,
+    "legacy":  "Previous Godot prototype deleted on 2026-12-21T08:36:38Z by user request. Belgeler/ kept as story source.",
+    "phases":  [
+                   {
+                       "n":  1,
+                       "name":  "characters",
+                       "status":  "outsourced_to_friend",
+                       "approved_by_user":  false
+                   },
+                   {
+                       "n":  2,
+                       "name":  "objects",
+                       "status":  "s1_complete_awaiting_user_approval",
+                       "approved_by_user":  false
+                   },
+                   {
+                       "n":  3,
+                       "name":  "locations",
+                       "status":  "in_progress",
+                       "approved_by_user":  false
+                   },
+                   {
+                       "n":  4,
+                       "name":  "unity_project_setup_and_import",
+                       "status":  "pending",
+                       "approved_by_user":  false
+                   },
+                   {
+                       "n":  5,
+                       "name":  "game_assembly",
+                       "status":  "pending",
+                       "approved_by_user":  false
+                   }
+               ],
+    "current_phase":  "2+3 parallel"
+}
