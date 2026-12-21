@@ -1,21 +1,21 @@
 extends Node
-## THE OTHER END OF YESTERDAY - Pro dilim: "Uc Dugme" (Bolum 9A).
-## Iki oyunculu LAN/cevrim ici (ENet): Veyra=sunucu (Yil 0), Kael=istemci (Yil 1). Tek bilgisayar test modu: R ile rol.
+## SESSIZ SERVIS - Pro dilim: "Uc Dugme" (Bolum 9A).
+## Iki oyunculu LAN/cevrim ici (ENet): Sıla=sunucu (Yil 0), Alp=istemci (Yil 1). Tek bilgisayar test modu: R ile rol.
 ## Iki ayri iletisim: (1) HIKAYE HATTI = karakterler arasi telefon gorusmesi (F tusu, ekran ustu cagri arayuzu),
 ## (2) OYUNCU KANALI = oyuncular arasi oyun disi yazi (T tusu). (3) Telefon (P): mesajlar, cagri kayitlari, defter.
 
 enum Phase { MENU, FAZ1, HAT, END }
 
 const PORT := 24680
-const VERSION := "1.1.0"
-const RELEASES_URL := "https://github.com/bycandev/the-other-end-of-yesterday/releases"
+const VERSION := "1.2.0"
+const RELEASES_URL := "https://github.com/bycandev/sessiz-servis/releases"
 const SYM := {"tri": "Üçgen", "ring": "Halka", "bar": "Çizgi"}
 const WORD := {"tri": "üçgen", "ring": "halka", "bar": "çizgi"}
 const SYM_KEYS := ["tri", "ring", "bar"]
 const PLATE := ["tri", "ring", "bar"]
 const SOLUTION := ["ring", "bar", "tri"]
 const POEM := "Halka bekler, çizgi izler, üçgen gider."
-const NAMES := ["Veyra", "Kael"]
+const NAMES := ["Sıla", "Alp"]
 const EV_ALLOWED := ["ev_dflag", "ev_start", "ev_chk", "ev_hat_go", "ev_vdesc", "ev_flag", "ev_finish", "ev_pick", "ev_call_say", "ev_chat"]
 const FLAG_ALLOWED := ["door_open", "doc_read", "attempts", "first_try_ok", "describe_correct", "key_found", "room_open", "letter_read", "card_open"]
 const LevelScript := preload("res://scripts/level.gd")
@@ -23,7 +23,7 @@ const ManScript := preload("res://scripts/mannequin.gd")
 const DynScript := preload("res://scripts/dyn.gd")
 const NetScript := preload("res://scripts/netrel.gd")
 
-# F_Diyalog H4 (Uc Dugme) — kaynak metin. "s": konusan (0 Veyra, 1 Kael). "gate": gerekli bayrak. "sp": ozel metin.
+# F_Diyalog H4 (Uc Dugme) — kaynak metin. "s": konusan (0 Sıla, 1 Alp). "gate": gerekli bayrak. "sp": ozel metin.
 const CALL_A := [
 	{"s": 0, "t": "Arşivdeydim. Akşam yemek arabası geçerken kapı açıktı."},
 	{"s": 1, "t": "Ben de. Aynı saatte, bir yıl arayla."},
@@ -37,15 +37,15 @@ const CALL_A := [
 	{"s": 1, "t": "Orta. Sağ. Sol."},
 	{"s": 1, "t": "…Açıldı.", "gate": "door_open"},
 	{"s": 0, "t": "İçinde ne var?"},
-	{"s": 1, "t": "Çizelgeler. Veyra, perşembe ve pazartesi geceleri dikkatli ol. Servis o gün çalışıyor.", "gate": "doc_read"},
+	{"s": 1, "t": "Çizelgeler. Sıla, perşembe ve pazartesi geceleri dikkatli ol. Servis o gün çalışıyor.", "gate": "doc_read"},
 	{"s": 0, "t": "Nereden biliyorsun?"},
 	{"s": 1, "t": "Okudum."},
 	{"s": 0, "t": "…Teşekkür ederim.", "noise": true},
-	{"s": 0, "t": "Kael? Sesin düştü."},
+	{"s": 0, "t": "Alp? Sesin düştü."},
 	{"s": 1, "t": "İyiyim."},
 ]
 
-# F_Diyalog H5 (Saatin Arkasi, Bolum 9B) + C2 9B aktarim satirlari. Veyra "tiles": karo tarifi secicisi.
+# F_Diyalog H5 (Saatin Arkasi, Bolum 9B) + C2 9B aktarim satirlari. Sıla "tiles": karo tarifi secicisi.
 const CALL_B := [
 	{"s": 0, "sp": "tiles", "t": "Anahtar, 11 karo içeride, tavandan 3 karo aşağıda."},
 	{"s": 1, "t": "Kanca burada ama anahtar yok."},
@@ -54,7 +54,7 @@ const CALL_B := [
 	{"s": 0, "t": "Bir karo aşağıda muydu?"},
 	{"s": 1, "t": "Evet. Sen söylemiştin: Aysel'in eli saatin altına gidiyor."},
 	{"s": 0, "t": "Gözlemlemek benim işim."},
-	{"s": 1, "t": "Veyra… 214'ü açtım.", "gate": "room_open"},
+	{"s": 1, "t": "Sıla… 214'ü açtım.", "gate": "room_open"},
 	{"s": 0, "t": "Benim odam. Nasıl?"},
 	{"s": 1, "t": "Aynı. Pencerede ağaç var."},
 	{"s": 0, "t": "Selam söyle."},
@@ -62,14 +62,14 @@ const CALL_B := [
 	{"s": 0, "t": "Cevap verdi mi?"},
 	{"s": 1, "t": "Dinledi."},
 	{"s": 0, "t": "…O hep dinler."},
-	{"s": 1, "t": "Veyra, dolabın arkasında bir şey buldum.", "gate": "letter_read"},
+	{"s": 1, "t": "Sıla, dolabın arkasında bir şey buldum.", "gate": "letter_read"},
 	{"s": 0, "t": "Bir… not mu?"},
 	{"s": 1, "t": "Evet."},
-	{"s": 0, "t": "Henüz yazmadım. Ya da… yazmış gibi hatırlıyorum. Hangisi? Kael, ben… bir şey hissediyorum. Birinin bunlara ihtiyacı olabilir."},
+	{"s": 0, "t": "Henüz yazmadım. Ya da… yazmış gibi hatırlıyorum. Hangisi? Alp, ben… bir şey hissediyorum. Birinin bunlara ihtiyacı olabilir."},
 	{"s": 1, "t": "Evet. Biri ihtiyaç duydu."},
 	{"s": 0, "t": "Kim?"},
 	{"s": 1, "t": "Ben.", "noise": true},
-	{"s": 0, "t": "Kael… Şu an ağlıyor musun?"},
+	{"s": 0, "t": "Alp… Şu an ağlıyor musun?"},
 	{"s": 1, "t": "Hayır."},
 	{"s": 0, "t": "Yalan söyledin."},
 	{"s": 1, "t": "Hayır… biraz."},
@@ -82,14 +82,14 @@ const CALL_C := [
 	{"s": 0, "t": "Dört-bir-yedi. Kesin."},
 	{"s": 1, "t": "O zaman SS-0417.", "gate": "card_open"},
 	{"s": 1, "t": "\"V-2144/K — KAPATILDI — SS-0417'ye devredildi — Bodrum, K2.\""},
-	{"s": 0, "t": "\"Kapatılacak\" ne demek, Kael?"},
+	{"s": 0, "t": "\"Kapatılacak\" ne demek, Alp?"},
 	{"s": 1, "t": "Bir… dosya kapatma işlemi. Arşiv terimi."},
 	{"s": 0, "t": "Beni korkutuyor."},
 	{"s": 1, "t": "Biliyorum. Ben de senin yanındayım. Her zaman."},
 ]
 
-const LETTER := "Bunu okuyan kişi kimse, beni tanımıyor olabilirsin. Ama ben seni tanımıyorum diye bunu yazmaktan vazgeçmedim.\n\nBurada kayıtlar değişiyor. İnsanlar kayboluyor. Kimse sormuyor.\nBen sormaya başladım. Eğer sorularım yarım kalırsa… sen devam et.\n\nKael'e söyle, 'kırmızı çay' dedi. O anlar.\n\n— V.\n\n(Kael'in nefesi buğulanıyor.)"
-const LISTEN_TEXT := "Nuray: …\"V-iki-bir-dört-dört\"ü kapatın. SS'ye devredilecek.\nBarış: Sıfır… dört… bir yedi. Doğru mu?\nNuray: Doğru. Başka numara karışmasın.\nBarış: (sesi kısık) …Bu bir kız, değil mi?\nNuray: Barış.\nBarış: Tamam.\n\nVeyra'nın net duyduğu: \"SS\" · \"sıfır-dört-bir-yedi\" · \"kapatılacak\". Kimin dosyası olduğunu \"iki-bir-dört-dört\"den çıkarıyor; kendi numarası olduğunu hâlâ kesin bilmiyor."
+const LETTER := "Bunu okuyan kişi kimse, beni tanımıyor olabilirsin. Ama ben seni tanımıyorum diye bunu yazmaktan vazgeçmedim.\n\nBurada kayıtlar değişiyor. İnsanlar kayboluyor. Kimse sormuyor.\nBen sormaya başladım. Eğer sorularım yarım kalırsa… sen devam et.\n\nAlp'a söyle, 'kırmızı çay' dedi. O anlar.\n\n— V.\n\n(Alp'ın nefesi buğulanıyor.)"
+const LISTEN_TEXT := "Nuray: …\"V-iki-bir-dört-dört\"ü kapatın. SS'ye devredilecek.\nBarış: Sıfır… dört… bir yedi. Doğru mu?\nNuray: Doğru. Başka numara karışmasın.\nBarış: (sesi kısık) …Bu bir kız, değil mi?\nNuray: Barış.\nBarış: Tamam.\n\nSıla'nın net duyduğu: \"SS\" · \"sıfır-dört-bir-yedi\" · \"kapatılacak\". Kimin dosyası olduğunu \"iki-bir-dört-dört\"den çıkarıyor; kendi numarası olduğunu hâlâ kesin bilmiyor."
 
 # Bolum tablosu: gorevler (rol basina [anahtar, etiket]), Hat saati, ipuclari, test girdileri.
 const STAGES_BASE := [
@@ -103,7 +103,7 @@ const STAGES_BASE := [
 		"gates": {10: "Dolabın düğmelerine sırayla bas (E).", 12: "Dolaptaki çizelgeyi oku (E)."},
 		"defter": "Perşembe ve pazartesi geceleri servis çalışıyor.",
 		"defter_log": "19 Kasım — Perşembe ve pazartesi geceleri servis çalışıyor. Mine — 17 Eylül — △. Defne — 29 Ekim (Perşembe) — △.",
-		"end": "Kael dolabı açtı ve çizelgeyi okudu. Veyra'nın Defter'ine yeni bir satır girdi: perşembe ve pazartesi geceleri servis çalışıyor.\nKael son satırı da gördü ama söyleyemedi. Artık bir sırrı taşıyor.",
+		"end": "Alp dolabı açtı ve çizelgeyi okudu. Sıla'nın Defter'ine yeni bir satır girdi: perşembe ve pazartesi geceleri servis çalışıyor.\nAlp son satırı da gördü ama söyleyemedi. Artık bir sırrı taşıyor.",
 		"auto_faz1": [["label", "btn_1"], ["label", "btn_1", "note"]],
 		"auto_gate": {"door_open": ["btn_1", "btn_2", "btn_0"], "doc_read": ["doc"]},
 	},
@@ -115,9 +115,9 @@ const STAGES_BASE := [
 		],
 		"intro": ["24 Kasım. Hemşire istasyonunun duvarına bak: saatin arkasını incele, karoları say.", "24 Kasım. Aynı duvar, bir yıl sonra: panoyu incele, karoları say."],
 		"gates": {3: "Kancanın bir karo altındaki karoyu it (E).", 7: "Anahtarla koridordaki 214 kapısını aç (E).", 15: "Dolabın arka tahtasını çek (E)."},
-		"defter": "Kael 214'ü açtı. Dolabın arkasında bir not varmış. (Henüz yazmadım. Ya da yazmış gibi hatırlıyorum.)",
-		"defter_log": "24 Kasım — Hemşire istasyonu: saatin arkasında kanca, pirinç anahtar \"214/216\" (kapıdan 11 karo, tavandan 3 karo). Aysel 04.00'te saati kontrol ediyor. Kael 214'ü açtı; dolabın arkasında not.",
-		"end": "Kael, kancanın bir karo altındaki gizli boşlukta anahtarı buldu ve 214'ü açtı. Dolabın arka tahtasının ardında Veyra'nın mektubu vardı.\nİlk \"belirti\" duygusaldı: Kael'in nefesi buğulandı.",
+		"defter": "Alp 214'ü açtı. Dolabın arkasında bir not varmış. (Henüz yazmadım. Ya da yazmış gibi hatırlıyorum.)",
+		"defter_log": "24 Kasım — Hemşire istasyonu: saatin arkasında kanca, pirinç anahtar \"214/216\" (kapıdan 11 karo, tavandan 3 karo). Aysel 04.00'te saati kontrol ediyor. Alp 214'ü açtı; dolabın arkasında not.",
+		"end": "Alp, kancanın bir karo altındaki gizli boşlukta anahtarı buldu ve 214'ü açtı. Dolabın arka tahtasının ardında Sıla'nın mektubu vardı.\nİlk \"belirti\" duygusaldı: Alp'ın nefesi buğulandı.",
 		"auto_faz1": [["clock", "tiles"], ["clock", "tiles"]],
 		"auto_gate": {"key_found": ["tile_below"], "room_open": ["door214"], "letter_read": ["back_panel", "door214_out"]},
 	},
@@ -131,7 +131,7 @@ const STAGES_BASE := [
 		"gates": {3: "Doğru indeks kartını aç (E)."},
 		"defter": "SS-0417. \"Kapatılacak.\" V-2144/K bir yere devredilecek.",
 		"defter_log": "29 Kasım — Nuray ve Barış: \"V-2144\"ü kapatın, SS'ye devredilecek. SS-0417. \"Kapatılacak\".",
-		"end": "Kael doğru kartı açtı: \"V-2144/K — KAPATILDI — SS-0417'ye devredildi — Bodrum, K2.\" \"Bodrum, K2\" artık Bölüm 11'in anahtar bilgisi.\nVeyra \"kapatılacak\" sözünden ürktü. Kael ona yalnızca bir arşiv terimi dedi.",
+		"end": "Alp doğru kartı açtı: \"V-2144/K — KAPATILDI — SS-0417'ye devredildi — Bodrum, K2.\" \"Bodrum, K2\" artık Bölüm 11'in anahtar bilgisi.\nSıla \"kapatılacak\" sözünden ürktü. Alp ona yalnızca bir arşiv terimi dedi.",
 		"auto_faz1": [["listen"], ["drawer", "binder"]],
 		"auto_gate": {"card_open": ["card_0471", "card_0417"]},
 	},
@@ -466,7 +466,7 @@ func _host() -> void:
 	if not multiplayer.peer_connected.is_connected(_on_peer_connected):
 		multiplayer.peer_connected.connect(_on_peer_connected)
 		multiplayer.peer_disconnected.connect(_on_peer_lost)
-	menu_status.text = "VEYRA olarak bekleniyor. Kael bu adrese katılsın: %s  (port %d)" % [_local_ips(), PORT]
+	menu_status.text = "SILA olarak bekleniyor. Alp bu adrese katılsın: %s  (port %d)" % [_local_ips(), PORT]
 
 
 func _join(ip: String) -> void:
@@ -480,7 +480,7 @@ func _join(ip: String) -> void:
 	if not multiplayer.connection_failed.is_connected(_on_conn_failed):
 		multiplayer.connection_failed.connect(_on_conn_failed)
 		multiplayer.server_disconnected.connect(_on_server_lost)
-	menu_status.text = "KAEL olarak %s adresine bağlanılıyor…" % ip
+	menu_status.text = "ALP olarak %s adresine bağlanılıyor…" % ip
 
 
 # ------------------------------------------------------------ sunucu / lobi
@@ -985,11 +985,11 @@ func _build_ui() -> void:
 	# menu
 	var m := _panel(880, ui)
 	menu_panel = _root_of(m)
-	m.add_child(_lab("THE OTHER END OF YESTERDAY", 40, Color(0.95, 0.85, 0.55)))
+	m.add_child(_lab("SESSİZ SERVİS", 40, Color(0.95, 0.85, 0.55)))
 	m.add_child(_update_row())
 	m.add_child(_lab("v" + VERSION + "  ·  Bölüm 9–20 + Final (9A–9C tam; Bölüm 10–Final mekân-seçmeli prototip)", 17, Color(0.8, 0.8, 0.8)))
-	m.add_child(_lab("Veyra geçmişte (Yıl 0), Kael bir yıl sonra (Yıl 1) aynı hastanededir. Aralarında yalnızca gece açılan bir telefon hattı var. Her bulmacada gündüz kendi zamanında keşfedersiniz, gece Hat'ta birbirinize tarif edersiniz. Bulmacalar sırayla açılır: 9A bitince 9B, sonra 9C.", 18, Color.WHITE, 830.0))
-	m.add_child(_lab("İKİ OYUNCU (LAN/çevrim içi): Biriniz VEYRA olarak oyun kurar, diğeri KAEL olarak IP ile katılır. Her oyuncu kendi zamanını görür. Karakterler Hat'ta (F ile konuşma satırı seçilir) telefonla konuşur; oyuncular arası ayrı yazı kanalı T tuşundadır.", 16, Color(0.9, 0.85, 0.6), 830.0))
+	m.add_child(_lab("Sıla geçmişte (Yıl 0), Alp bir yıl sonra (Yıl 1) aynı hastanededir. Aralarında yalnızca gece açılan bir telefon hattı var. Her bulmacada gündüz kendi zamanında keşfedersiniz, gece Hat'ta birbirinize tarif edersiniz. Bulmacalar sırayla açılır: 9A bitince 9B, sonra 9C.", 18, Color.WHITE, 830.0))
+	m.add_child(_lab("İKİ OYUNCU (LAN/çevrim içi): Biriniz SILA olarak oyun kurar, diğeri ALP olarak IP ile katılır. Her oyuncu kendi zamanını görür. Karakterler Hat'ta (F ile konuşma satırı seçilir) telefonla konuşur; oyuncular arası ayrı yazı kanalı T tuşundadır.", 16, Color(0.9, 0.85, 0.6), 830.0))
 	m.add_child(_lab("ÇEVRİM İÇİ (sunucu listesi): sunucuya bağlan, oda kur ya da listeden bir odaya katıl. Karakterini oda kuran seçer.", 16, Color(0.7, 0.95, 0.8), 830.0))
 	var srow := HBoxContainer.new()
 	srow.add_theme_constant_override("separation", 10)
@@ -1001,18 +1001,18 @@ func _build_ui() -> void:
 	srow.add_child(_btn("Sunucuya bağlan (lobi)", func(): _connect_server(server_edit.text.strip_edges()), 380))
 	m.add_child(srow)
 	m.add_child(_lab("Doğrudan LAN (sunucusuz):", 14, Color(0.7, 0.7, 0.7), 830.0))
-	m.add_child(_btn("Oyun kur (VEYRA olarak) — eşi bekle", func(): _host(), 830))
+	m.add_child(_btn("Oyun kur (SILA olarak) — eşi bekle", func(): _host(), 830))
 	var row := HBoxContainer.new()
 	ip_edit = LineEdit.new()
 	ip_edit.text = "127.0.0.1"
 	ip_edit.custom_minimum_size.x = 260
 	ip_edit.add_theme_font_size_override("font_size", 18)
 	row.add_child(ip_edit)
-	row.add_child(_btn("Katıl (KAEL olarak)", func(): _join(ip_edit.text.strip_edges()), 330))
+	row.add_child(_btn("Katıl (ALP olarak)", func(): _join(ip_edit.text.strip_edges()), 330))
 	m.add_child(row)
 	menu_status = _lab("", 16, Color(0.6, 0.9, 0.6), 830.0)
 	m.add_child(menu_status)
-	m.add_child(_lab("TEK BİLGİSAYAR (test): R ile Veyra/Kael arasında geçersiniz. Gerçek iki oyunculu mod DEĞİLDİR.", 15, Color(1, 0.65, 0.55), 830.0))
+	m.add_child(_lab("TEK BİLGİSAYAR (test): R ile Sıla/Alp arasında geçersiniz. Gerçek iki oyunculu mod DEĞİLDİR.", 15, Color(1, 0.65, 0.55), 830.0))
 	m.add_child(_btn("Tek bilgisayar · rol değiştirerek oyna (9A'dan)", func(): _start_local(0), 830))
 	var lrow := HBoxContainer.new()
 	lrow.add_theme_constant_override("separation", 10)
@@ -1064,11 +1064,11 @@ func _build_ui() -> void:
 	ct.add_child(chat_edit)
 	ct.add_child(_btn("Kapat (Esc)", func(): _set_modal(""), 200))
 
-	# sembol secici (Veyra'nin tarifi)
+	# sembol secici (Sıla'nın tarifi)
 	var pk := _panel(700, ui)
 	picker_panel = _root_of(pk)
-	pk.add_child(_lab("Veyra dolabın plakasını anlatıyor", 22, Color(0.55, 0.75, 1.0)))
-	pk.add_child(_lab("Gördüğün düzeni soldan sağa seç. Kael bunu telefondan duyacak.", 16, Color(0.8, 0.8, 0.8), 650.0))
+	pk.add_child(_lab("Sıla dolabın plakasını anlatıyor", 22, Color(0.55, 0.75, 1.0)))
+	pk.add_child(_lab("Gördüğün düzeni soldan sağa seç. Alp bunu telefondan duyacak.", 16, Color(0.8, 0.8, 0.8), 650.0))
 	var prow := HBoxContainer.new()
 	pk.add_child(prow)
 	for pos in ["Sol", "Orta", "Sağ"]:
@@ -1082,13 +1082,13 @@ func _build_ui() -> void:
 		v.add_child(ob)
 		prow.add_child(v)
 		picker_obs.append(ob)
-	pk.add_child(_btn("Söyle", func(): _veyra_describe([SYM_KEYS[picker_obs[0].selected], SYM_KEYS[picker_obs[1].selected], SYM_KEYS[picker_obs[2].selected]]), 300))
+	pk.add_child(_btn("Söyle", func(): _sila_describe([SYM_KEYS[picker_obs[0].selected], SYM_KEYS[picker_obs[1].selected], SYM_KEYS[picker_obs[2].selected]]), 300))
 
-	# karo tarifi secici (Veyra, 9B)
+	# karo tarifi secici (Sıla, 9B)
 	var pk2 := _panel(700, ui)
 	picker2_panel = _root_of(pk2)
-	pk2.add_child(_lab("Veyra anahtarın yerini tarif ediyor", 22, Color(0.55, 0.75, 1.0)))
-	pk2.add_child(_lab("Saydığın karoları seç: kapı kenarından kaç karo içeride, tavandan kaç karo aşağıda. Kael bunu telefondan duyacak.", 16, Color(0.8, 0.8, 0.8), 650.0))
+	pk2.add_child(_lab("Sıla anahtarın yerini tarif ediyor", 22, Color(0.55, 0.75, 1.0)))
+	pk2.add_child(_lab("Saydığın karoları seç: kapı kenarından kaç karo içeride, tavandan kaç karo aşağıda. Alp bunu telefondan duyacak.", 16, Color(0.8, 0.8, 0.8), 650.0))
 	var p2row := HBoxContainer.new()
 	pk2.add_child(p2row)
 	for spec in [["Kapıdan (karo içeri)", 14], ["Tavandan (karo aşağı)", 7]]:
@@ -1102,7 +1102,7 @@ func _build_ui() -> void:
 		v2.add_child(ob2)
 		p2row.add_child(v2)
 		p2_obs.append(ob2)
-	pk2.add_child(_btn("Söyle", func(): _veyra_tiles(p2_obs[0].selected + 1, p2_obs[1].selected + 1), 300))
+	pk2.add_child(_btn("Söyle", func(): _sila_tiles(p2_obs[0].selected + 1, p2_obs[1].selected + 1), 300))
 
 	var lp := _panel(560, ui)
 	locs_panel = _root_of(lp)
@@ -1143,8 +1143,8 @@ func _build_ui() -> void:
 	crow.add_child(room_edit)
 	role_opt = OptionButton.new()
 	role_opt.focus_mode = Control.FOCUS_NONE
-	role_opt.add_item("Ben VEYRA'yım (Yıl 0, geçmiş)")
-	role_opt.add_item("Ben KAEL'im (Yıl 1, bir yıl sonra)")
+	role_opt.add_item("Ben SILA'yım (Yıl 0, geçmiş)")
+	role_opt.add_item("Ben ALP'ım (Yıl 1, bir yıl sonra)")
 	role_opt.custom_minimum_size.x = 300
 	crow.add_child(role_opt)
 	crow.add_child(_btn("Oda kur", func(): _lobby_create(), 170))
@@ -1496,7 +1496,7 @@ func _interact(id: String) -> void:
 			if stage == 1:
 				_mark("tiles")
 				if role == 0:
-					_toast("Karolar 25×25 cm. Kapı kenarından saydım: saatin merkezi 11. karoda, tavandan 3 karo aşağıda. Bunu Kael'e tarif edeceğim.", 7.0)
+					_toast("Karolar 25×25 cm. Kapı kenarından saydım: saatin merkezi 11. karoda, tavandan 3 karo aşağıda. Bunu Alp'a tarif edeceğim.", 7.0)
 				else:
 					_toast("Kapı kenarından 11 karo, tavandan 3 karo: kanca tam burada. Anahtar yok.", 6.0)
 		"tile_below":
@@ -1506,7 +1506,7 @@ func _interact(id: String) -> void:
 				elif key_found:
 					_toast("Boşluk boş. Anahtar bende.", 2.5)
 				elif phase != Phase.HAT or call_idx < 3:
-					_toast("Karo sağlam görünüyor. Veyra'nın tarifine ihtiyacın var.", 4.0)
+					_toast("Karo sağlam görünüyor. Sıla'nın tarifine ihtiyacın var.", 4.0)
 				else:
 					_flag("key_found", true)
 					level.tile_plate.position.x = level.PLATE_X_OPEN
@@ -1530,7 +1530,7 @@ func _interact(id: String) -> void:
 		"back_panel":
 			if role == 1 and stage == 1:
 				_flag("letter_read", true)
-				_show_doc("Dolabın arka tahtası — Not-1", "Arka tahta gevşekti. Ardında Veyra'nın dosya fotokopileri ve bir mektup:\n\n" + LETTER)
+				_show_doc("Dolabın arka tahtası — Not-1", "Arka tahta gevşekti. Ardında Sıla'nın dosya fotokopileri ve bir mektup:\n\n" + LETTER)
 		"listen":
 			if stage == 2:
 				if role == 0:
@@ -1551,7 +1551,7 @@ func _interact(id: String) -> void:
 				if card_open:
 					_toast("Kart zaten açık.", 2.0)
 				elif phase != Phase.HAT or call_idx < 3:
-					_toast("Hangisi olduğunu bilmiyorsun. Veyra'nın duyduğu sıraya ihtiyacın var.", 4.0)
+					_toast("Hangisi olduğunu bilmiyorsun. Sıla'nın duyduğu sıraya ihtiyacın var.", 4.0)
 				elif id == "card_0417":
 					_flag("first_try_ok", attempts == 0)
 					_flag("card_open", true)
@@ -1579,7 +1579,7 @@ func _interact(id: String) -> void:
 				_toast("Plaka: solda üçgen, ortada halka, sağda çizgi. Düğmeler yerinden oynamıyor (bu zamanda etkisiz).", 6.0)
 			else:
 				_mark("plate")
-				_toast("Orta düğmede halka net. İki yanda kabartma aşınmış, hangisi hangisi okunmuyor. Bir ipucu ve Veyra'nın tarifi lazım.", 7.0)
+				_toast("Orta düğmede halka net. İki yanda kabartma aşınmış, hangisi hangisi okunmuyor. Bir ipucu ve Sıla'nın tarifi lazım.", 7.0)
 		"note":
 			if role == 1:
 				_mark("note")
@@ -1600,7 +1600,7 @@ func _interact(id: String) -> void:
 		"doc":
 			if role == 1 and door_open:
 				_flag("doc_read", true)
-				_show_doc("GECE SERVİS — ÇİZELGE (eski sayfalar)", "• Mine — 17 Eylül — △ — Aysel/Nuray\n• Defne — 29 Ekim (Perşembe) — △ — Aysel/Nuray\n• Takvimde perşembe ve pazartesi geceleri işaretli.\n• Son satır: Veyra — △ — 14 Aralık\n\nKael son satırı gördü. Veyra'ya söylemek istiyor.")
+				_show_doc("GECE SERVİS — ÇİZELGE (eski sayfalar)", "• Mine — 17 Eylül — △ — Aysel/Nuray\n• Defne — 29 Ekim (Perşembe) — △ — Aysel/Nuray\n• Takvimde perşembe ve pazartesi geceleri işaretli.\n• Son satır: Sıla — △ — 14 Aralık\n\nAlp son satırı gördü. Sıla'ya söylemek istiyor.")
 	_update_hud()
 
 
@@ -1729,14 +1729,14 @@ func _update_sub() -> void:
 	sub_label.text = s
 
 
-func _veyra_describe(d: Array) -> void:
+func _sila_describe(d: Array) -> void:
 	_net_do("ev_vdesc", [d])
 	_flag("describe_correct", d == PLATE)
 	_set_modal("")
 	_net_do("ev_call_say", [call_idx, _call_text(call_idx)])
 
 
-func _veyra_tiles(cols: int, rows: int) -> void:
+func _sila_tiles(cols: int, rows: int) -> void:
 	_net_do("ev_vdesc", [[cols, rows]])
 	_flag("describe_correct", cols == 11 and rows == 3)
 	_set_modal("")
@@ -1788,19 +1788,19 @@ func _render_phone() -> void:
 	phone_tabs.add_child(_btn("Çağrı kayıtları", func(): phone_tab = "log"; _render_phone(), 200))
 	var bb := ""
 	if phone_tab == "msg" and role == 1:
-		bb += "[b]Veyra[/b] (eski hesap, profil: boş çerçeve)\n[i]Son görülme: bir yıl önce (13 Aralık)[/i]\n\n"
-		bb += "[color=#ffcf9a]Veyra:[/color] Beni gerçekten tanıdığını düşünüyorsan, sana anlattığım şeyleri hatırla. Hastanede her şey göründüğü gibi değil.\n[i]11 Kasım · 02.10[/i]\n\n"
+		bb += "[b]Sıla[/b] (eski hesap, profil: boş çerçeve)\n[i]Son görülme: bir yıl önce (13 Aralık)[/i]\n\n"
+		bb += "[color=#ffcf9a]Sıla:[/color] Beni gerçekten tanıdığını düşünüyorsan, sana anlattığım şeyleri hatırla. Hastanede her şey göründüğü gibi değil.\n[i]11 Kasım · 02.10[/i]\n\n"
 		bb += "[right][color=#9fd0ff]Kimsin?[/color]\n[i]iletilmedi[/i][/right]\n"
 		bb += "[right][color=#9fd0ff]Kırmızı çay?[/color]\n[i]yanıt yok[/i][/right]\n"
 	elif phone_tab == "msg":
-		bb += "[b]Defter (Veyra)[/b]\n\n"
+		bb += "[b]Defter (Sıla)[/b]\n\n"
 		bb += "• 16 Eylül, 19.00 — Mine çorbasını bitirmedi. Elleri üşüyordu.\n• 17 Eylül sabah — yatağı boş. Çarşaf yeni.\n• Mine — 17 Eylül — △\n"
 		for d in defter:
 			bb += "• " + String(d) + "\n"
 	else:
 		bb += "[b]Çağrı kayıtları[/b]\n\n"
 		if role == 1:
-			bb += "[color=#ff9a9a]Veyra'nın numarası[/color] — Abone şu anda kullanılmamaktadır.\n\n"
+			bb += "[color=#ff9a9a]Sıla'nın numarası[/color] — Abone şu anda kullanılmamaktadır.\n\n"
 		if call_log.is_empty():
 			bb += "[i]Hat henüz kullanılmadı.[/i]"
 		else:
@@ -1848,13 +1848,13 @@ func _objective() -> String:
 				if call_idx < CALL.size():
 					var e: Dictionary = CALL[call_idx]
 					if not _gate_ok(call_idx):
-						s += String(STAGES[stage]["gates"].get(call_idx, "Gerekli eylemi yap (E).")) if role == 1 else "Kael'i bekle…"
+						s += String(STAGES[stage]["gates"].get(call_idx, "Gerekli eylemi yap (E).")) if role == 1 else "Alp'ı bekle…"
 					elif int(e["s"]) == role or not net:
 						s += "Konuşma sırası: %s. F ile söyle." % NAMES[int(e["s"])]
 					else:
 						s += "%s konuşacak…" % NAMES[int(e["s"])]
 			"ended":
-				s += "Görüşme bitti. " + ("F: Defter'e işle." if role == 0 else "Veyra'nın Defter'e işlemesini bekle." if net else "R: Veyra'ya geç, F: Defter'e işle.")
+				s += "Görüşme bitti. " + ("F: Defter'e işle." if role == 0 else "Sıla'nın Defter'e işlemesini bekle." if net else "R: Sıla'ya geç, F: Defter'e işle.")
 	return s
 
 
@@ -1866,7 +1866,7 @@ func _update_hud() -> void:
 	role_label.text = "%s · %s · %s" % [NAMES[role].to_upper(), "YIL 0" if role == 0 else "YIL 1", _clock()]
 	role_label.add_theme_color_override("font_color", Color(0.55, 0.75, 1.0) if role == 0 else Color(1.0, 0.8, 0.45))
 	call_panel.visible = (call_state == "connected" or call_state == "ended") and phase == Phase.HAT
-	call_names.text = "Veyra ↔ Kael"
+	call_names.text = "Sıla ↔ Alp"
 	channel_label.text = "F: Hat'ta konuş (karakterler)  ·  P: Telefon  ·  " + ("T: oyuncu kanalı (oyun dışı)  ·  " if net else "R: rol değiştir (test)  ·  ") + "E: etkileşim"
 
 
@@ -2062,7 +2062,7 @@ func ev_finish(_a: Array) -> void:
 		if stage != 1:
 			s += "Toplam deneme: %d   İlk deneme doğru muydu: %s\n" % [attempts, "evet" if first_try_ok else "hayır"]
 		if stage != 2:
-			s += "Veyra'nın tarifi doğru muydu: %s" % ("evet" if describe_correct else "hayır / eksik")
+			s += "Sıla'nın tarifi doğru muydu: %s" % ("evet" if describe_correct else "hayır / eksik")
 	end_body.text = s
 	next_btn.visible = stage < STAGES.size() - 1
 	next_btn.text = "Sonraki → %s" % STAGES[mini(stage + 1, STAGES.size() - 1)]["title"]
@@ -2314,8 +2314,8 @@ func _play_final() -> void:
 	trans_panel.visible = true
 	var mo: Vector3 = dyn.origin_of("mezarlik")
 	var fo: Vector3 = dyn.origin_of("final")
-	var kael: Node3D = mans[1]
-	kael.visible = false
+	var alp: Node3D = mans[1]
+	alp.visible = false
 	var staff := ManScript.new()
 	level.add_child(staff)
 	staff.setup(2)
@@ -2343,16 +2343,16 @@ func _play_final() -> void:
 	if my != run_id:
 		return
 	up.kill()
-	# 2) oda: floresan cizirtisi, Kael sandalyede
+	# 2) oda: floresan cizirtisi, Alp sandalyede
 	amb.stream = tones["hum0"]
 	amb.volume_db = -22.0
 	amb.play()
-	kael.seated = true
-	kael.position = fo + Vector3(0.3, -0.47, -2.2)
-	kael.rotation_degrees.y = 0
-	kael.walking = false
-	kael.phone_pose = false
-	kael.visible = true
+	alp.seated = true
+	alp.position = fo + Vector3(0.3, -0.47, -2.2)
+	alp.rotation_degrees.y = 0
+	alp.walking = false
+	alp.phone_pose = false
+	alp.visible = true
 	cam_ext.position = fo + Vector3(1.6, 1.5, 1.2)
 	cam_ext.look_at(fo + Vector3(0.3, 1.0, -2.2))
 	var tw2 := create_tween()
@@ -2368,26 +2368,26 @@ func _play_final() -> void:
 	staff.position = fo + Vector3(-1.2, 0.0, 2.2)
 	staff.rotation_degrees.y = 25
 	staff.visible = true
-	await _sub("Görevli", "Kael? Yine uzun zamandır aynı noktaya bakıyorsun.", 4.0)
+	await _sub("Görevli", "Alp? Yine uzun zamandır aynı noktaya bakıyorsun.", 4.0)
 	if my != run_id:
 		return
 	fsub.text = ""
 	nurse.position = fo + Vector3(1.0, 0.0, -1.3)
 	nurse.rotation_degrees.y = 200
 	nurse.visible = true
-	await _sub("Hemşire", "Kael… Veyra diye biriyle yine mi konuştun?", 4.0)
+	await _sub("Hemşire", "Alp… Sıla diye biriyle yine mi konuştun?", 4.0)
 	if my != run_id:
 		return
-	# yuze yaklasma: Kael'e on taraftan
+	# yuze yaklasma: Alp'a on taraftan
 	dolly.kill()
 	nurse.visible = false
 	staff.visible = false
-	kael.rotation_degrees.y = 180
+	alp.rotation_degrees.y = 180
 	cam_ext.position = fo + Vector3(0.3, 1.25, -0.9)
 	cam_ext.look_at(fo + Vector3(0.3, 1.15, -2.2))
 	var close := create_tween()
 	close.tween_property(cam_ext, "position", fo + Vector3(0.3, 1.2, -1.55), 5.0)
-	await _sub("Kael", "Bu sefer gerçekten bulmuştum onu…", 5.0)
+	await _sub("Alp", "Bu sefer gerçekten bulmuştum onu…", 5.0)
 	if my != run_id:
 		return
 	fsub.text = ""
@@ -2398,8 +2398,8 @@ func _play_final() -> void:
 		return
 	staff.queue_free()
 	nurse.queue_free()
-	kael.seated = false
-	kael.position.y = 0.0
+	alp.seated = false
+	alp.position.y = 0.0
 	trans_panel.modulate.a = 1.0
 	_to_menu("Oyun bitti. Bölüm 9–20 ve Final prototipi tamamlandı.")
 	trans_panel.modulate.a = 1.0
@@ -2439,9 +2439,9 @@ func _auto_call_turn(is_host: bool) -> void:
 		var mine: bool = int(CALL[i]["s"]) == role
 		if mine and _gate_ok(i):
 			if CALL[i].get("sp", "") == "describe":
-				_veyra_describe(["tri", "ring", "bar"])
+				_sila_describe(["tri", "ring", "bar"])
 			elif CALL[i].get("sp", "") == "tiles":
-				_veyra_tiles(11, 3)
+				_sila_tiles(11, 3)
 			else:
 				_net_do("ev_call_say", [i, _call_text(i)])
 			await get_tree().create_timer(0.5).timeout
@@ -2476,7 +2476,7 @@ func _autotest() -> void:
 	_interact("btn_1")
 	_stand(0, Vector3(-1.0, 0.02, -5.0), 0.5, -0.05)
 	_enter_role()
-	await _shot("03_veyra_arsiv_raflar")
+	await _shot("03_sila_arsiv_raflar")
 	_switch_role()
 	_stand(1, Vector3(0, 0.02, -9.4), 0.0, -0.1)
 	_enter_role()
@@ -2521,7 +2521,7 @@ func _autotest() -> void:
 				_set_modal("")
 			continue
 		if CALL[i].get("sp", "") == "describe":
-			_veyra_describe(["tri", "ring", "bar"])
+			_sila_describe(["tri", "ring", "bar"])
 		else:
 			_press_f()
 		if i == 6:
@@ -2646,7 +2646,7 @@ func _autotest_shots2() -> void:
 	await get_tree().create_timer(5.0).timeout
 	await _shot("f4_gorevli")
 	await get_tree().create_timer(4.0).timeout
-	await _shot("f5_kael_yakin")
+	await _shot("f5_alp_yakin")
 	print("SHOTS2 OK")
 	get_tree().quit()
 
@@ -2684,9 +2684,9 @@ func _autotest_stage(st: int) -> void:
 			continue
 		var sp: String = CALL[i].get("sp", "")
 		if sp == "describe":
-			_veyra_describe(["tri", "ring", "bar"])
+			_sila_describe(["tri", "ring", "bar"])
 		elif sp == "tiles":
-			_veyra_tiles(11, 3)
+			_sila_tiles(11, 3)
 		else:
 			_press_f()
 		await get_tree().create_timer(0.1).timeout

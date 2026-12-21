@@ -20,14 +20,14 @@
                                    }
                     },
                     {
-                        "id":  "OBJ_DEFTER_VEYRA",
-                        "name":  "Veyra\u0027nın Defteri",
-                        "folder":  "Objeler/OBJ_DEFTER_VEYRA",
+                        "id":  "OBJ_DEFTER_SILA",
+                        "name":  "Sıla\u0027nın Defteri",
+                        "folder":  "Objeler/OBJ_DEFTER_SILA",
                         "category":  "prop",
                         "priority":  "hero",
                         "build_method":  "simple_mesh",
-                        "legacy_id":  "PRP_DEFTER_VEYRA",
-                        "locations_hint":  "Oda 214, Veyra carries it",
+                        "legacy_id":  "PRP_DEFTER_SILA",
+                        "locations_hint":  "Oda 214, Sıla carries it",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",
@@ -163,7 +163,7 @@
                         "priority":  "normal",
                         "build_method":  "texture_only",
                         "legacy_id":  "PRP_YAPISKAN_O",
-                        "locations_hint":  "Under bands of Veyra (initially), Nehir",
+                        "locations_hint":  "Under bands of Sıla (initially), Nehir",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",
@@ -180,7 +180,7 @@
                         "priority":  "normal",
                         "build_method":  "texture_only",
                         "legacy_id":  "PRP_YAPISKAN_-",
-                        "locations_hint":  "Veyra\u0027s band after 3.8",
+                        "locations_hint":  "Sıla\u0027s band after 3.8",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",
@@ -299,7 +299,7 @@
                         "priority":  "normal",
                         "build_method":  "simple_mesh",
                         "legacy_id":  "PRP_FINCAN_IKI",
-                        "locations_hint":  "Kael\u0027in dairesi",
+                        "locations_hint":  "Alp\u0027in dairesi",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",
@@ -605,7 +605,7 @@
                         "priority":  "normal",
                         "build_method":  "simple_mesh",
                         "legacy_id":  "PRP_BOZUK_PARA",
-                        "locations_hint":  "Veyra\u0027s pocket",
+                        "locations_hint":  "Sıla\u0027s pocket",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",
@@ -717,13 +717,13 @@
                                    }
                     },
                     {
-                        "id":  "OBJ_DOSYA_VEYRA",
-                        "name":  "Veyra\u0027nın Hasta Dosyası",
-                        "folder":  "Objeler/OBJ_DOSYA_VEYRA",
+                        "id":  "OBJ_DOSYA_SILA",
+                        "name":  "Sıla\u0027nın Hasta Dosyası",
+                        "folder":  "Objeler/OBJ_DOSYA_SILA",
                         "category":  "document",
                         "priority":  "hero",
                         "build_method":  "simple_mesh",
-                        "legacy_id":  "DOC_DOSYA_VEYRA",
+                        "legacy_id":  "DOC_DOSYA_SILA",
                         "locations_hint":  "Hemşire istasyonu (Y0)",
                         "stages":  {
                                        "S1":  "complete",
@@ -741,7 +741,7 @@
                         "priority":  "normal",
                         "build_method":  "texture_only",
                         "legacy_id":  "DOC_PLAN_HASTANE",
-                        "locations_hint":  "Belediye imar arşivi (Kael)",
+                        "locations_hint":  "Belediye imar arşivi (Alp)",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",
@@ -775,7 +775,7 @@
                         "priority":  "normal",
                         "build_method":  "texture_only",
                         "legacy_id":  "DOC_PLAN_FARKI",
-                        "locations_hint":  "Kael\u0027s desk",
+                        "locations_hint":  "Alp\u0027s desk",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",
@@ -803,7 +803,7 @@
                     },
                     {
                         "id":  "OBJ_NOT1",
-                        "name":  "Not-1 (Veyra\u0027nın Mektubu)",
+                        "name":  "Not-1 (Sıla\u0027nın Mektubu)",
                         "folder":  "Objeler/OBJ_NOT1",
                         "category":  "document",
                         "priority":  "hero",
@@ -1058,7 +1058,7 @@
                     },
                     {
                         "id":  "OBJ_SS0534",
-                        "name":  "SS-0534 (Kael) Dosyası",
+                        "name":  "SS-0534 (Alp) Dosyası",
                         "folder":  "Objeler/OBJ_SS0534",
                         "category":  "document",
                         "priority":  "hero",
@@ -1194,7 +1194,7 @@
                     },
                     {
                         "id":  "OBJ_KROKI_SAHIL",
-                        "name":  "Veyra\u0027nın Sahil Kasabası Krokisi",
+                        "name":  "Sıla\u0027nın Sahil Kasabası Krokisi",
                         "folder":  "Objeler/OBJ_KROKI_SAHIL",
                         "category":  "prop",
                         "priority":  "normal",
@@ -1261,14 +1261,14 @@
                                    }
                     },
                     {
-                        "id":  "OBJ_KAEL_TELEFON",
-                        "name":  "Kael\u0027in Telefonu",
-                        "folder":  "Objeler/OBJ_KAEL_TELEFON",
+                        "id":  "OBJ_ALP_TELEFON",
+                        "name":  "Alp\u0027in Telefonu",
+                        "folder":  "Objeler/OBJ_ALP_TELEFON",
                         "category":  "device",
                         "priority":  "hero",
                         "build_method":  "simple_mesh",
                         "legacy_id":  null,
-                        "locations_hint":  "Kael",
+                        "locations_hint":  "Alp",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",
@@ -1278,14 +1278,14 @@
                                    }
                     },
                     {
-                        "id":  "OBJ_HARITA_KAEL",
-                        "name":  "Kael\u0027in Masa Haritası",
-                        "folder":  "Objeler/OBJ_HARITA_KAEL",
+                        "id":  "OBJ_HARITA_ALP",
+                        "name":  "Alp\u0027in Masa Haritası",
+                        "folder":  "Objeler/OBJ_HARITA_ALP",
                         "category":  "prop",
                         "priority":  "normal",
                         "build_method":  "texture_only",
                         "legacy_id":  null,
-                        "locations_hint":  "Kael\u0027in dairesi",
+                        "locations_hint":  "Alp\u0027in dairesi",
                         "stages":  {
                                        "S1":  "complete",
                                        "S2":  "pending",

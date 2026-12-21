@@ -9,7 +9,7 @@
 
 ### SCN_11_01 — Hazırlık
 - **Mekân:** ENV_ODA212_Y1, ENV_YEMEKHANE_Y1 · 6 Aralık · B
-- **Karakter:** Kael, Hatice
+- **Karakter:** Alp, Hatice
 - **Akış:** Çelişki Panosu: 10 m + Elektrik Panosu + K2. Hatice: *"Pazartesiye bir saat var."*
 - **Diyalog:** C3 §11.1.
 
@@ -24,8 +24,8 @@
 
 ### SCN_11_03 — K2 (Laboratuvar)
 - **Mekân:** ENV_K2_Y1 · B
-- **Karakter:** Kael, Barış (gizlenme), 3 uyuyan hasta (R., B., M.)
-- **Akış:** Gözlem koğuşu (5 yatak, 3 dolu), kayıt odası, soğutucu (SK-9), "Ş—" dolabı, Barış'ın monologu; günlükte **Kael'in adı.**
+- **Karakter:** Alp, Barış (gizlenme), 3 uyuyan hasta (R., B., M.)
+- **Akış:** Gözlem koğuşu (5 yatak, 3 dolu), kayıt odası, soğutucu (SK-9), "Ş—" dolabı, Barış'ın monologu; günlükte **Alp'ın adı.**
 - **Diyalog:** C3 §11.3. *"Lütfen bu kez kimse tepki vermesin."*
 - **Görev:** QST_11_01 (B) "K2'yi keşfet."
 - **Varlık:** ENV_K2_Y1 (4 bölüm), CHR_BARIS, 3× CHR_HASTA_UYKU, DOC_BARIS_GUNLUK, PRP_SOGUTUCU_SK9, PRP_DOLAP_S.
@@ -38,7 +38,7 @@
 ### SCN_12_01 — Kayıt Odası
 - **Mekân:** ENV_K2_KAYIT · 7 Aralık · B
 - **Akış:** SS-0417 dosyası: seçim formu, uygulama çizelgesi, gözlem günlüğü, son aşama, **"H.E."**; telefonla fotoğraf.
-- **Diyalog:** Kael içsesi: *"Arayan 'K.'… Benim."*
+- **Diyalog:** Alp içsesi: *"Arayan 'K.'… Benim."*
 - **Varlık:** DOC_SS0417 (5 sayfa), UI_KAMERA_B.
 
 ### SCN_12_02 — Mine ve Defne
@@ -50,7 +50,7 @@
 - **Ödül:** `F_EKSIK_GUN`.
 
 ### SCN_12_04 — Barış ile Yüzleşme
-- **Karakter:** Kael, Barış
+- **Karakter:** Alp, Barış
 - **Diyalog:** C3 §12.4. *"Şafak diye. Ama ben sana söylemedim."*
 
 ### SCN_12_05 — H9: "İlaçlarını İç"
@@ -79,7 +79,7 @@
 - **Sistem:** Belirti kademesi 1–2 (C3 §0.4).
 
 ### SCN_13_05 — H10: Belirtiler
-- **Diyalog:** F §H10. Veyra'nın mavi etiket hatırası.
+- **Diyalog:** F §H10. Sıla'nın mavi etiket hatırası.
 
 ---
 
@@ -87,12 +87,12 @@
 
 ### SCN_14_01 — Başhekim'in Odası
 - **Mekân:** ENV_BASHEKIM_Y1 · 10 Aralık · B
-- **Diyalog:** C3 §14.1. *"Elinizde telefon yoktu, Kael Bey."*
+- **Diyalog:** C3 §14.1. *"Elinizde telefon yoktu, Alp Bey."*
 - **Etkileşim:** [Direnmek][İtiraf etmek][Karşı saldırı]; gerçeklik halkası.
 - **Varlık:** PRP_KAYIT_CIHAZI (yeşil ışık).
 
 ### SCN_14_02 — Hafıza Boşluğu
-- **Akış:** Kael kendini koridor bankında bulur; Defter otomatik satır.
+- **Akış:** Alp kendini koridor bankında bulur; Defter otomatik satır.
 - **Sistem:** Atlama (20 dk), ses filtresi.
 
 ### SCN_14_03 — Aysel
@@ -119,7 +119,7 @@
 
 ### SCN_15_03 — "Ş—" Dolabı
 - **Mekân:** ENV_K2_Y1
-- **Akış:** SS-0534 (Kael); Şafak: 4 ampul, 72 saat; Kael hesap yapar.
+- **Akış:** SS-0534 (Alp); Şafak: 4 ampul, 72 saat; Alp hesap yapar.
 - **Varlık:** DOC_SS0534, PRP_ETIKET_SAFAK.
 
 ### SCN_15_04 — H12
@@ -152,7 +152,7 @@
 ### SCN_16_06 — K2'ye Koşu (Kovalamaca)
 - **Mekân:** koridorlar, K2 kapısı
 - **Etkileşim:** Kısayollar (216 anahtarı); kapıları kilitleyerek yönlendirme.
-- **Karakter:** Nuray, Kael, Aysel, Rıfat, Barış
+- **Karakter:** Nuray, Alp, Aysel, Rıfat, Barış
 - **Diyalog:** C4 §16.6. *"Yeter."*
 
 ---
@@ -164,7 +164,7 @@
 - **Diyalog:** C4 §17.1. *"Bu, masum olmak da değil."*
 - **Ödül:** PRP_YEDEK_ANAHTAR_BASHEKIM.
 
-### SCN_17_02 — Veyra ve Başhekim (A)
+### SCN_17_02 — Sıla ve Başhekim (A)
 - **Mekân:** ENV_BASHEKIM_Y0 · 12 Aralık, 14.00 · A
 - **Akış:** Haftalık görüşme; çerçeve + kasa gözlemi; Haluk izler.
 - **Diyalog:** C4 §17.2. *"Bundan emin misin?"*
@@ -194,8 +194,8 @@
 - **Varlık:** PRP_AMPUL_SAFAK ×4, DOC_ONAY_DEFTERI, PRP_FOTO_ILK_GRUP.
 
 ### SCN_18_03 — K2'de Şafak
-- **Karakter:** Kael, Barış
-- **Akış:** Kael içer; etki yok; "72 saat geçti."
+- **Karakter:** Alp, Barış
+- **Akış:** Alp içer; etki yok; "72 saat geçti."
 - **Diyalog:** C4 §18.3. *"Biliyordum. Ama denemem gerekiyordu."*
 - **Ses/Görsel:** Monitör çizgisi; **hiçbir acı görüntüsü yok.**
 
@@ -216,7 +216,7 @@
 - **Diyalog:** C4 §19.2. *"Kimse bu ağaca su vermeyecek, değil mi?"*
 
 ### SCN_19_03 — K2 Boşalıyor
-- **Karakter:** Nuray, Kael, Orhan
+- **Karakter:** Nuray, Alp, Orhan
 - **Diyalog:** C4 §19.3. *"Üçgen gider. Ama telefon da çalar."*
 
 ### SCN_19_04 — Son Akşam (A)
@@ -242,7 +242,7 @@
 
 ### SCN_20_02 — Kayıp On İki Dakika (A)
 - **Mekân:** ENV_ARSIV_KORIDOR_Y0 · A
-- **Karakter:** Veyra, Nuray, Aysel
+- **Karakter:** Sıla, Nuray, Aysel
 - **Akış:** Telefon çalar; "Son bir kez."
 - **Diyalog:** C4 §20.2.
 
@@ -251,7 +251,7 @@
 - **Diyalog:** F §H-SON (**birebir, hiçbir değişiklik yok**).
 - **Sistem:** Hat paraziti **yok**; seçenek yok; ses sohbeti kesilmez.
 
-### SCN_20_04 — Kael'in Düşüşü
+### SCN_20_04 — Alp'ın Düşüşü
 - **Akış:** Yavaş düşüş; telefon ekranı söner.
 - **İsteğe bağlı:** "…Üç."
 - **Ses/Görsel:** **Çarpma sesi yok.** Kan/yaralanma yok.
@@ -267,8 +267,8 @@
 - **Ses/Görsel:** Floresan cızırtısı; müzik yok.
 
 ### SCN_F_02 — Görevli ve Hemşire
-- **Karakter:** CHR_GOREVLI, CHR_HEMSIRE_FINAL, Kael
-- **Diyalog:** C4 §F.2. *"Kael? Yine uzun zamandır aynı noktaya bakıyorsun." / "Bu sefer gerçekten bulmuştum onu…"*
+- **Karakter:** CHR_GOREVLI, CHR_HEMSIRE_FINAL, Alp
+- **Diyalog:** C4 §F.2. *"Alp? Yine uzun zamandır aynı noktaya bakıyorsun." / "Bu sefer gerçekten bulmuştum onu…"*
 - **Kontrol:** Yok.
 
 ### SCN_F_03 — Son Kare
@@ -281,7 +281,7 @@
 
 | Mekân | Yıl 0 | Yıl 1 |
 |---|---|---|
-| Oda 214 | Veyra + Nehir; dolap arka tahta gevşek; sembol taslakları | Kilitli ("Bakımda"); çarşaf yeni; Not-1 hâlâ içeride |
+| Oda 214 | Sıla + Nehir; dolap arka tahta gevşek; sembol taslakları | Kilitli ("Bakımda"); çarşaf yeni; Not-1 hâlâ içeride |
 | Oda 216 | Defne'nin odası, resimler | Depo gibi; Defne'nin köprü kazıması |
 | Dinlenme köşesi | Çalışan duvar telefonu | Kesik kablo, boş priz |
 | Arşiv koridoru telefonu | Çalışır | Kesik kablo |
@@ -289,28 +289,28 @@
 | 3-B / Elektrik Panosu | "Fizik Tedavi — Kapalı" levhası | "Elektrik Panosu" yeni kapı, yeni tuş takımı |
 | Bahçe ankesörlü | Çalışır | Hoparlörü bantlı, kapalı |
 | Mutfak | Efsane kâğıdı kapak arkasında | Efsane yok |
-| Terapi balkon mandalı | Sıkı → Veyra gevşetir | Gevşek (kalıcı) |
-| Başhekim odası | Çerçeve duvarda | Çerçeve ve kasa yerinde (Veyra'nın tarifine göre); bonsai |
+| Terapi balkon mandalı | Sıkı → Sıla gevşetir | Gevşek (kalıcı) |
+| Başhekim odası | Çerçeve duvarda | Çerçeve ve kasa yerinde (Sıla'nın tarifine göre); bonsai |
 | Mezarlık | — | K-14…K-17 numaralı taşlar |
 
 ---
 
 # EK 2. TAM BAYRAK LİSTESİ
 
-`F_KARTPOSTAL_TAM`, `F_KARO_56`, `F_NOT1_KONDU`, `F_DOLAP_ACIK`, `F_SAAT_ANAHTAR_BULUNDU`, `F_214_ACIK`, `F_SS0417_BULUNDU`, `F_MINE_KANIT`, `F_PANO_ACIK`, `F_K2_GIRILDI`, `F_EKSIK_GUN`, `F_ILAC_TERS`, `F_BELIRTI_KADEME` (1–6), `F_MAVI_ETIKET`, `F_MANDAL_GEVSEK`, `F_NURAY_YAKALANDI`, `F_KASA_TARIH`, `F_ANAHTARLIK_KAEL`, `F_SAFAK_ICILDI`, `F_HASTALAR_UYANDI`, `F_KARTPOSTAL_AYSEL`, `F_MEZAR_ACIK`.
+`F_KARTPOSTAL_TAM`, `F_KARO_56`, `F_NOT1_KONDU`, `F_DOLAP_ACIK`, `F_SAAT_ANAHTAR_BULUNDU`, `F_214_ACIK`, `F_SS0417_BULUNDU`, `F_MINE_KANIT`, `F_PANO_ACIK`, `F_K2_GIRILDI`, `F_EKSIK_GUN`, `F_ILAC_TERS`, `F_BELIRTI_KADEME` (1–6), `F_MAVI_ETIKET`, `F_MANDAL_GEVSEK`, `F_NURAY_YAKALANDI`, `F_KASA_TARIH`, `F_ANAHTARLIK_ALP`, `F_SAFAK_ICILDI`, `F_HASTALAR_UYANDI`, `F_KARTPOSTAL_AYSEL`, `F_MEZAR_ACIK`.
 
 ---
 
 # EK 3. ÖZET VARLIK İNDEKSİ
 
 ### Karakterler
-Veyra, Kael, Nuray, Haluk, Nehir, Defne, Aysel, Orhan, Dr. Ece, Zeki, Barış, Gül, Cemal, Rıfat, Hatice, Meltem, Tuna, 3 uyuyan hasta (R., B., M.), görevli, final hemşiresi, denetçiler, figüranlar.
+Sıla, Alp, Nuray, Haluk, Nehir, Defne, Aysel, Orhan, Dr. Ece, Zeki, Barış, Gül, Cemal, Rıfat, Hatice, Meltem, Tuna, 3 uyuyan hasta (R., B., M.), görevli, final hemşiresi, denetçiler, figüranlar.
 
 ### Ana mekânlar (her biri _Y0 / _Y1)
-Oda 214/212/209/216, gün salonu, yemekhane, mutfak, hemşire istasyonu, dinlenme köşesi, arşiv + arşiv koridoru, zemin koridor, terapi + balkon, Nuray odası, Başhekim odası, müdür odası, resepsiyon, bekleme, bahçe + ankesörlü, **K2** (yalnız Y1), mezarlık, Kael'in dairesi, imar arşivi, final odası.
+Oda 214/212/209/216, gün salonu, yemekhane, mutfak, hemşire istasyonu, dinlenme köşesi, arşiv + arşiv koridoru, zemin koridor, terapi + balkon, Nuray odası, Başhekim odası, müdür odası, resepsiyon, bekleme, bahçe + ankesörlü, **K2** (yalnız Y1), mezarlık, Alp'ın dairesi, imar arşivi, final odası.
 
 ### Kilit proplar
-Kartpostal, Veyra'nın defteri, Not-1, üçgen plaketli anahtarlık, 3 düğmeli dolap plakası, 4 renkli tuş takımı, dosya kapakları, SS-0417/0534 dosyaları, Şafak ampulleri, çerçeve+kasa, kayıt cihazı, yapışkan sembolleri, bileklikler, saksı, mavi etiketli tepsi.
+Kartpostal, Sıla'nın defteri, Not-1, üçgen plaketli anahtarlık, 3 düğmeli dolap plakası, 4 renkli tuş takımı, dosya kapakları, SS-0417/0534 dosyaları, Şafak ampulleri, çerçeve+kasa, kayıt cihazı, yapışkan sembolleri, bileklikler, saksı, mavi etiketli tepsi.
 
 ### Ses (özet)
 SFX_TEKERLEK (bir tekerlek tıkırtılı), SFX_FLORESAN (cızırtı), VFX_TIK (hat tıkı), SFX_KUM (hat paraziti), SFX_KILIT_MELODI, SFX_YAGMUR, SFX_CESME, telefon zilleri (iki tip: sıcak/Hat), monitör bip, uzak ayak sesleri.
@@ -322,4 +322,4 @@ SFX_TEKERLEK (bir tekerlek tıkırtılı), SFX_FLORESAN (cızırtı), VFX_TIK (h
 1. **Şiddet güvencesi:** Hiçbir sahnede silah/dövüş/kan/doğrudan saldırı/grafik acı olmayacaktır. Kontrol listesi (D §8).
 2. **Ruhsal sağlık temsili:** Karakterlerin hiçbiri tanı etiketi taşımaz; Final'de görevli ve hemşire şefkatlidir (Öneri 2 onaya bağlı).
 3. **Test odak noktaları:** Çevrimdışı partner (Öneri 3), Kum Sesi uygulaması, Hat saat penceresi senkronizasyonu, Yankı bayrakları.
-4. **Önerilen üretim sırası:** Bölüm 1–4 dikey dilim (Veyra + Kael Yıl 0) → Hat sistemi → Bölüm 6–9 (kritik) → Bölüm 11–18 → Bölüm 20 ve Final.
+4. **Önerilen üretim sırası:** Bölüm 1–4 dikey dilim (Sıla + Alp Yıl 0) → Hat sistemi → Bölüm 6–9 (kritik) → Bölüm 11–18 → Bölüm 20 ve Final.

@@ -1,82 +1,89 @@
 {
-    "rev":  5,
-    "decisions":  [
-                      {
-                          "id":  "D1",
-                          "ts":  "2026-12-21T08:36:38Z",
-                          "by":  "user",
-                          "status":  "superseded",
-                          "text":  "Engine is Unity. Godot prototype discarded. Build order: characters -\u003e objects -\u003e locations -\u003e assemble game."
-                      },
-                      {
-                          "id":  "D2",
-                          "ts":  "2026-12-21T08:36:38Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "Claude and Codex work in parallel, synchronized via _AI_SYNC/. All notes are AI-readable machine format."
-                      },
-                      {
-                          "id":  "D3",
-                          "ts":  "2026-12-21T08:43:55Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "Characters: one folder each in Karakterler/. Detailed md -\u003e image model (one by one, realistic) -\u003e front/back/left/right views -\u003e 3D model."
-                      },
-                      {
-                          "id":  "D4",
-                          "ts":  "2026-12-21T08:43:55Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "Visual style is realistic for all characters."
-                      },
-                      {
-                          "id":  "D5",
-                          "ts":  "2026-12-21T08:43:55Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "Codex does T1.1 (character folders + md files)."
-                      },
-                      {
-                          "id":  "D7",
-                          "ts":  "2026-12-21T09:20:26Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "Character images and 3D (S2-S4) are done by the user\u0027s friend outside this repo. Skip them. T1.2/T1.3 are external."
-                      },
-                      {
-                          "id":  "D8",
-                          "ts":  "2026-12-21T09:20:26Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "Next: objects (phase 2) and locations (phase 3), same folder-per-item md system, realistic style."
-                      },
-                      {
-                          "id":  "D6",
-                          "ts":  "2026-12-21T09:20:26Z",
-                          "by":  "user",
-                          "status":  "superseded",
-                          "text":  "Image/3D tool choice no longer ours; friend handles it."
-                      },
-                      {
-                          "id":  "D9",
-                          "ts":  "2026-12-21T09:26:29Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "All objects must be REALISTIC (photorealistic), same as characters. Enforced in every object.md (STYLE RULE) and negative prompt."
-                      },
-                      {
-                          "id":  "D10",
-                          "ts":  "2026-12-21T09:26:29Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "Claude (not codex) produced the object specs (T2.1). One folder + separate object.md per object."
-                      },
-                      {
-                          "id":  "D11",
-                          "ts":  "2026-12-21T10:00:00Z",
-                          "by":  "user",
-                          "status":  "final",
-                          "text":  "Engine switched to Godot for now (old game doc, Oyun_Projesi/). Unity stays the target for the final \"real\" version later. Supersedes D1 for current work."
-                      }
-                  ]
+    "rev": 6,
+    "decisions": [
+        {
+            "id": "D1",
+            "ts": "2026-12-21T08:36:38Z",
+            "by": "user",
+            "status": "superseded",
+            "text": "Engine is Unity. Godot prototype discarded. Build order: characters -> objects -> locations -> assemble game."
+        },
+        {
+            "id": "D2",
+            "ts": "2026-12-21T08:36:38Z",
+            "by": "user",
+            "status": "final",
+            "text": "Claude and Codex work in parallel, synchronized via _AI_SYNC/. All notes are AI-readable machine format."
+        },
+        {
+            "id": "D3",
+            "ts": "2026-12-21T08:43:55Z",
+            "by": "user",
+            "status": "final",
+            "text": "Characters: one folder each in Karakterler/. Detailed md -> image model (one by one, realistic) -> front/back/left/right views -> 3D model."
+        },
+        {
+            "id": "D4",
+            "ts": "2026-12-21T08:43:55Z",
+            "by": "user",
+            "status": "final",
+            "text": "Visual style is realistic for all characters."
+        },
+        {
+            "id": "D5",
+            "ts": "2026-12-21T08:43:55Z",
+            "by": "user",
+            "status": "final",
+            "text": "Codex does T1.1 (character folders + md files)."
+        },
+        {
+            "id": "D7",
+            "ts": "2026-12-21T09:20:26Z",
+            "by": "user",
+            "status": "final",
+            "text": "Character images and 3D (S2-S4) are done by the user's friend outside this repo. Skip them. T1.2/T1.3 are external."
+        },
+        {
+            "id": "D8",
+            "ts": "2026-12-21T09:20:26Z",
+            "by": "user",
+            "status": "final",
+            "text": "Next: objects (phase 2) and locations (phase 3), same folder-per-item md system, realistic style."
+        },
+        {
+            "id": "D6",
+            "ts": "2026-12-21T09:20:26Z",
+            "by": "user",
+            "status": "superseded",
+            "text": "Image/3D tool choice no longer ours; friend handles it."
+        },
+        {
+            "id": "D9",
+            "ts": "2026-12-21T09:26:29Z",
+            "by": "user",
+            "status": "final",
+            "text": "All objects must be REALISTIC (photorealistic), same as characters. Enforced in every object.md (STYLE RULE) and negative prompt."
+        },
+        {
+            "id": "D10",
+            "ts": "2026-12-21T09:26:29Z",
+            "by": "user",
+            "status": "final",
+            "text": "Claude (not codex) produced the object specs (T2.1). One folder + separate object.md per object."
+        },
+        {
+            "id": "D11",
+            "ts": "2026-12-21T10:00:00Z",
+            "by": "user",
+            "status": "final",
+            "text": "Engine switched to Godot for now (old game doc, Oyun_Projesi/). Unity stays the target for the final \"real\" version later. Supersedes D1 for current work."
+        },
+        {
+            "id": "D12",
+            "ts": "2026-12-21T19:30:00Z",
+            "by": "user",
+            "status": "final",
+            "text": "Game title is Sessiz Servis (supersedes the temporary The Other End Of Yesterday). Main characters renamed: Veyra -> Sila (CHR_SILA, Year 0), Kael -> Alp (CHR_ALP, Year 1). GitHub repo renamed to bycandev/sessiz-servis."
+        }
+    ]
 }

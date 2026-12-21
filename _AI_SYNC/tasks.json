@@ -96,7 +96,7 @@
             "owner": "claude",
             "status": "done",
             "locks": [],
-            "result": "scripts/netrel.gd, lobby UI in main.gd, Dockerfile/docker-compose.yml, export_presets.cfg; 3-process lobby test (9A) OK; exe autotest OK; repo bycandev/the-other-end-of-yesterday (private), release v1.0.0."
+            "result": "scripts/netrel.gd, lobby UI in main.gd, Dockerfile/docker-compose.yml, export_presets.cfg; 3-process lobby test (9A) OK; exe autotest OK; repo bycandev/sessiz-servis (private), release v1.0.0."
         }
     ]
 }

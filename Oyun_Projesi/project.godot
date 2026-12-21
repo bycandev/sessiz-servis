@@ -3,8 +3,8 @@ config_version=5
 
 [application]
 
-config/name="The Other End Of Yesterday"
-config/description="The Other End of Yesterday - gercek PBR varlikli, LAN/online isbirlikli dikey dilim"
+config/name="Sessiz Servis"
+config/description="Sessiz Servis - gercek PBR varlikli, LAN/online isbirlikli dikey dilim"
 run/main_scene="res://main.tscn"
 config/features=PackedStringArray("4.7", "Forward Plus")
 

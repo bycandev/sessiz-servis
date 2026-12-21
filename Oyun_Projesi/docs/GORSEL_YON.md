@@ -20,6 +20,6 @@ iki yanda çelik raflar, masa, dolap, Hat telefonu. Tavan floresanları gerçek 
 | Ses | 50/100 Hz uğultu | 50/120 Hz + gürültü |
 
 ## Karakterler (UYGULANMADI)
-Veyra/Kael/Nuray/Haluk için 3B modeller **yoktur**. Tasarım niyeti (belgelere dayalı, yeni olay eklemeden):
-Veyra: sade hasta kıyafeti, bileğinde ○/—/△ yapışkanı, lacivert Defter. Kael: günlük sokak kıyafeti (Yıl 1'de hasta bilekliği).
+Sıla/Alp/Nuray/Haluk için 3B modeller **yoktur**. Tasarım niyeti (belgelere dayalı, yeni olay eklemeden):
+Sıla: sade hasta kıyafeti, bileğinde ○/—/△ yapışkanı, lacivert Defter. Alp: günlük sokak kıyafeti (Yıl 1'de hasta bilekliği).
 Nuray: düzgün hemşire üniforması, cebinde üçgen plakalı anahtarlık. Haluk: koyu takım, "Hocam" hitabı. Hepsi gerçekçi oran.

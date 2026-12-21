@@ -1,6 +1,6 @@
 {
     "_doc":  "MACHINE-READABLE. Audience: AI agents only (Claude Code, Codex). Read this first, every session.",
-    "project":  "The Other End Of Yesterday",
+    "project":  "Sessiz Servis",
     "engine":  "Unity",
     "agents":  [
                    "claude",

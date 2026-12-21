@@ -40,7 +40,7 @@
    ]
   ],
   "intro": [
-   "3 Aralık. Defter'ini oku; Kael'e Mine'nin tarihini anlatmaya hazırlan. M: mekân seç.",
+   "3 Aralık. Defter'ini oku; Alp'a Mine'nin tarihini anlatmaya hazırlan. M: mekân seç.",
    "30 Kasım – 3 Aralık. Oda 212'de ilacı gizle, arşivde Mine'nin iki belgesini karşılaştır. (T: eşinle konuş, M: mekân seç)"
   ],
   "spawn": [
@@ -55,11 +55,11 @@
   ],
   "gates": {},
   "defter": "Mine'nin taburcu formu sahte; 17 Eylül sabahı zaten yoktu.",
-  "defter_log": "3 Aralık — Mine: 17 Eylül sabahı yatağı boş. Taburcu formu (18 Eylül) sahte: kâğıdın baskı yılı bu yıl. Ben de bazen yazdığımı hatırlamıyorum; Kael hatırlayacak. Söz.",
-  "end": "Taburcu formu bu yıl basılmıştı: kâğıtlar gerçeği saklıyordu. Kael Başhemşire imzasını karşılaştırma fikrine vardı; Zeki'nin kapağı ve Elektrik Panosu kapısı bir sonraki adımı gösterdi.\nBölüm sonunda Nuray, saksıya baktı. \"Bugün ilacınızı aldınız mı, Kael Bey?\" — \"Aldım.\" Nuray'ın bakışı saksıdan ayrılmadı.",
+  "defter_log": "3 Aralık — Mine: 17 Eylül sabahı yatağı boş. Taburcu formu (18 Eylül) sahte: kâğıdın baskı yılı bu yıl. Ben de bazen yazdığımı hatırlamıyorum; Alp hatırlayacak. Söz.",
+  "end": "Taburcu formu bu yıl basılmıştı: kâğıtlar gerçeği saklıyordu. Alp Başhemşire imzasını karşılaştırma fikrine vardı; Zeki'nin kapağı ve Elektrik Panosu kapısı bir sonraki adımı gösterdi.\nBölüm sonunda Nuray, saksıya baktı. \"Bugün ilacınızı aldınız mı, Alp Bey?\" — \"Aldım.\" Nuray'ın bakışı saksıdan ayrılmadı.",
   "choices": {
    "mine": {
-    "q": "Mine'nin iki belgesi çelişiyor. Veyra'nın Defter'i: 17 Eylül sabahı yatağı zaten boştu. Hangisi gerçek kayıt?",
+    "q": "Mine'nin iki belgesi çelişiyor. Sıla'nın Defter'i: 17 Eylül sabahı yatağı zaten boştu. Hangisi gerçek kayıt?",
     "opts": [
      "Taburcu formu: 18 Eylül — taburcu",
      "Gizli indeks fişi: 17 Eylül — SS-0231 — Sessiz Servis"
@@ -67,13 +67,13 @@
     "ok": 1,
     "flag": "f_mine",
     "okmsg": "Taburcu formu sonradan hazırlanmış, kâğıdı bile yeni. Sahte kayıt: kâğıtlar gerçeği saklıyor.",
-    "badmsg": "Veyra 17 Eylül sabahı Mine'nin yatağını boş gördü; 18'inde taburcu olması mümkün değil. Tekrar düşün."
+    "badmsg": "Sıla 17 Eylül sabahı Mine'nin yatağını boş gördü; 18'inde taburcu olması mümkün değil. Tekrar düşün."
    }
   },
   "spots": [
    {
     "loc": "r214",
-    "t": "DEFTER (Veyra)",
+    "t": "DEFTER (Sıla)",
     "p": [
      -1.2,
      1.1,
@@ -100,7 +100,7 @@
     "mark": "ilac",
     "flag": "f_saksi",
     "title": "Oda 212 — İlaç",
-    "doc": "Kael ilacı içmeyi bırakır ve saksının toprağına gizler. (Ceza yoktur; gizlenme ve gözlem.)\n\n\"Bunu içersem unutacağım. Unutursam Veyra'ya ulaşamam.\""
+    "doc": "Alp ilacı içmeyi bırakır ve saksının toprağına gizler. (Ceza yoktur; gizlenme ve gözlem.)\n\n\"Bunu içersem unutacağım. Unutursam Sıla'ya ulaşamam.\""
    },
    {
     "loc": "arsiv",
@@ -162,7 +162,7 @@
     "kind": "doc",
     "mark": "zeki",
     "title": "Zeki'nin dosya kapağı",
-    "doc": "Zeki, Kael çıkarken bir klasörü yere düşürür; içinden \"V-2144/K\" yazan boş bir dosya kapağı çıkar.\n\nZeki: Ben bir şey bilmiyorum.\nKael: Ben de.\nZeki: …Kapağı bir yıldır saklıyorum. Kimseye göstermedim.\nKael: Neden bana veriyorsunuz?\nZeki: Çünkü sen onun sesini taşıyorsun."
+    "doc": "Zeki, Alp çıkarken bir klasörü yere düşürür; içinden \"V-2144/K\" yazan boş bir dosya kapağı çıkar.\n\nZeki: Ben bir şey bilmiyorum.\nAlp: Ben de.\nZeki: …Kapağı bir yıldır saklıyorum. Kimseye göstermedim.\nAlp: Neden bana veriyorsunuz?\nZeki: Çünkü sen onun sesini taşıyorsun."
    },
    {
     "loc": "koridor",
@@ -177,7 +177,7 @@
     "kind": "doc",
     "mark": "pano",
     "title": "On metre",
-    "doc": "Kael, Veyra'nın \"on metre\" tarifini Not-1'de bulmuştur ve karoları sayar: aynı fark.\n\"Fizik Tedavi — Kapalı\" levhası yok; yerinde \"Elektrik Panosu — Yetkili Personel\" plakalı yeni bir metal kapı ve yeni bir kilit.\nKael kapıya kulak verir: havalandırma uğultusu, çok yumuşak.\n\nKael: (kendi kendine) K2.",
+    "doc": "Alp, Sıla'nın \"on metre\" tarifini Not-1'de bulmuştur ve karoları sayar: aynı fark.\n\"Fizik Tedavi — Kapalı\" levhası yok; yerinde \"Elektrik Panosu — Yetkili Personel\" plakalı yeni bir metal kapı ve yeni bir kilit.\nAlp kapıya kulak verir: havalandırma uğultusu, çok yumuşak.\n\nAlp: (kendi kendine) K2.",
     "ry": 90
    },
    {
@@ -192,13 +192,13 @@
     "ph": "any",
     "kind": "doc",
     "title": "Dr. Ece'yi izlemek",
-    "doc": "Kael, arşivde Ece'yi bir klasörü fotokopi çekerken görür (Başhekim'in \"özel görüş\" dosyaları). Ece onu fark etmez.\n\nKael: (kendi kendine) Siz de buradasınız, demek. Peki kimin tarafındasınız?"
+    "doc": "Alp, arşivde Ece'yi bir klasörü fotokopi çekerken görür (Başhekim'in \"özel görüş\" dosyaları). Ece onu fark etmez.\n\nAlp: (kendi kendine) Siz de buradasınız, demek. Peki kimin tarafındasınız?"
    }
   ],
   "call": [
    {
     "s": 1,
-    "t": "Veyra, bir kâğıt gördüm. Mine'nin tarihi…"
+    "t": "Sıla, bir kâğıt gördüm. Mine'nin tarihi…"
    },
    {
     "s": 0,
@@ -293,8 +293,8 @@
    "11": "Tuş takımına sırayla bas: sarı, sarı, mavi, yeşil, sarı (E)."
   },
   "defter": "Kapı açıldı. Ben de duydum. Dışarıda.",
-  "defter_log": "6→7 Aralık — Sessiz Melodi: alçak, alçak, yüksek, orta, alçak. Kael girdi, kapı iki kez tıkırdadı; ben de duydum. Nuray ve Barış bir hastayı (△) kapıdan geçirdi: yalnızca ayak sesleri.",
-  "end": "Kapı iki kez tıkırdadı ve açıldı: iki zamanı birbirine bağlayan ilk fiziksel kanıt. Kael bodrum merdivenine indi; Hat koptu.\nK2: cam duvarlı gözlem koğuşu, üç uyuyan hasta, SK-9 ve kilitli \"Ş—\" dolabı. Kael günlükte kendi adını gördü: \"Yemek\".",
+  "defter_log": "6→7 Aralık — Sessiz Melodi: alçak, alçak, yüksek, orta, alçak. Alp girdi, kapı iki kez tıkırdadı; ben de duydum. Nuray ve Barış bir hastayı (△) kapıdan geçirdi: yalnızca ayak sesleri.",
+  "end": "Kapı iki kez tıkırdadı ve açıldı: iki zamanı birbirine bağlayan ilk fiziksel kanıt. Alp bodrum merdivenine indi; Hat koptu.\nK2: cam duvarlı gözlem koğuşu, üç uyuyan hasta, SK-9 ve kilitli \"Ş—\" dolabı. Alp günlükte kendi adını gördü: \"Yemek\".",
   "seqs": {
    "mel": {
     "sol": [
@@ -324,7 +324,7 @@
   "spots": [
    {
     "loc": "koridor",
-    "t": "TEMİZLİK DOLABI (Veyra saklanır)",
+    "t": "TEMİZLİK DOLABI (Sıla saklanır)",
     "p": [
      1.45,
      1.2,
@@ -335,7 +335,7 @@
     "kind": "doc",
     "mark": "saklan",
     "title": "Temizlik dolabı",
-    "doc": "Veyra, Sessiz Servis geçerken temizlik dolabında saklanır. Ayak sesleri… Kapının ardındaki elektronik kilitten bir melodi duyar.",
+    "doc": "Sıla, Sessiz Servis geçerken temizlik dolabında saklanır. Ayak sesleri… Kapının ardındaki elektronik kilitten bir melodi duyar.",
     "ry": -90
    },
    {
@@ -351,7 +351,7 @@
     "kind": "doc",
     "mark": "dinle",
     "title": "Melodi (Defter çizgi çizelgesi)",
-    "doc": "Nuray ve Barış kapıyı açarken dört düğmeli bir tuş takımına basarlar; her düğmenin farklı bir tonu var.\n\nVeyra'nın Defter'inde yalnızca kısa bir çizgi çizelgesi: alçak, alçak, yüksek, orta, alçak.\n\n(A – A – C – B – A. Kulağı bulanık; kesin değil.)",
+    "doc": "Nuray ve Barış kapıyı açarken dört düğmeli bir tuş takımına basarlar; her düğmenin farklı bir tonu var.\n\nSıla'nın Defter'inde yalnızca kısa bir çizgi çizelgesi: alçak, alçak, yüksek, orta, alçak.\n\n(A – A – C – B – A. Kulağı bulanık; kesin değil.)",
     "ry": -90
    },
    {
@@ -367,7 +367,7 @@
     "kind": "doc",
     "mark": "hazirlik",
     "title": "Defter — Çelişki Panosu",
-    "doc": "[10 metre] + [Elektrik Panosu] + [K2] → \"Burada bir yer var.\"\n\nKael: (kendi kendine) Kapı yeni. Kilit yeni. Ama hastane bir şeyi hiç değiştirmemiş: adamlar.\n\nAkşam yemeğinde Hatice: \"Bu gece pek çıkma. Perşembeye yakın günler kötü olur burada.\" — Kael: \"Bugün Pazar.\" — Hatice: \"Pazartesiye bir saat var.\""
+    "doc": "[10 metre] + [Elektrik Panosu] + [K2] → \"Burada bir yer var.\"\n\nAlp: (kendi kendine) Kapı yeni. Kilit yeni. Ama hastane bir şeyi hiç değiştirmemiş: adamlar.\n\nAkşam yemeğinde Hatice: \"Bu gece pek çıkma. Perşembeye yakın günler kötü olur burada.\" — Alp: \"Bugün Pazar.\" — Hatice: \"Pazartesiye bir saat var.\""
    },
    {
     "loc": "koridor",
@@ -382,7 +382,7 @@
     "kind": "doc",
     "mark": "tus",
     "title": "Elektrik Panosu — tuş takımı",
-    "doc": "Kapının yanındaki yeni tuş takımında dört düğme: sarı, yeşil, mavi, kırmızı. Basınca her düğme bir ton çıkarır.\n\nHat'ta düğmelere basarak tonları Veyra'ya dinlet; Veyra \"evet bu\" ya da \"hayır, daha yüksek\" diyecek. Düğmeler tonlarına göre: sarı A, yeşil B, mavi C, kırmızı D.",
+    "doc": "Kapının yanındaki yeni tuş takımında dört düğme: sarı, yeşil, mavi, kırmızı. Basınca her düğme bir ton çıkarır.\n\nHat'ta düğmelere basarak tonları Sıla'ya dinlet; Sıla \"evet bu\" ya da \"hayır, daha yüksek\" diyecek. Düğmeler tonlarına göre: sarı A, yeşil B, mavi C, kırmızı D.",
     "ry": 90
    },
    {
@@ -473,7 +473,7 @@
     "ph": "after",
     "kind": "doc",
     "title": "K2 — Gözlem Koğuşu",
-    "doc": "Merdiven: 31 basamak; ışık soğuk beyaz. Çelik kapı: \"K2 — Yetkili Personel.\"\nCam duvarlı geniş bir oda; beş yatak, üçünde uyuyan hastalar (△ bileklik). Hepsi sakin; yalnızca monitörlerin yeşil çizgisi. Bileklikler: \"R.\", \"B.\", \"M.\"\n\nKael: (kısık) Burası… gerçek.\nKael: (fısıltıyla) Sizi buradan çıkaracağım. Söz."
+    "doc": "Merdiven: 31 basamak; ışık soğuk beyaz. Çelik kapı: \"K2 — Yetkili Personel.\"\nCam duvarlı geniş bir oda; beş yatak, üçünde uyuyan hastalar (△ bileklik). Hepsi sakin; yalnızca monitörlerin yeşil çizgisi. Bileklikler: \"R.\", \"B.\", \"M.\"\n\nAlp: (kısık) Burası… gerçek.\nAlp: (fısıltıyla) Sizi buradan çıkaracağım. Söz."
    },
    {
     "loc": "k2",
@@ -501,13 +501,13 @@
     "ph": "after",
     "kind": "doc",
     "title": "K2 — Barış'ın günlüğü",
-    "doc": "Barış (kendi kendine): Dün de yanlış nabız, bu gün de… Kimse bana ne yaptığımı söylemiyor.\nBarış (monitöre): Uyan… uyan, ama uyanma.\nBarış: Lütfen bu kez kimse tepki vermesin.\n\nGünlük: \"Grup 3 — SS-0534 (Kael, yemek) — SS-0489, 0490 — kontrol: Perşembe.\"\n\nKael: (kısık) \"Yemek\"…"
+    "doc": "Barış (kendi kendine): Dün de yanlış nabız, bu gün de… Kimse bana ne yaptığımı söylemiyor.\nBarış (monitöre): Uyan… uyan, ama uyanma.\nBarış: Lütfen bu kez kimse tepki vermesin.\n\nGünlük: \"Grup 3 — SS-0534 (Alp, yemek) — SS-0489, 0490 — kontrol: Perşembe.\"\n\nAlp: (kısık) \"Yemek\"…"
    }
   ],
   "call": [
    {
     "s": 0,
-    "t": "Kael?"
+    "t": "Alp?"
    },
    {
     "s": 1,
@@ -531,7 +531,7 @@
    },
    {
     "s": 0,
-    "t": "Kael, ben bu gece saklanıyorum. Temizlik dolabındayım. Ayak sesleri…"
+    "t": "Alp, ben bu gece saklanıyorum. Temizlik dolabındayım. Ayak sesleri…"
    },
    {
     "s": 1,
@@ -551,7 +551,7 @@
    },
    {
     "s": 1,
-    "t": "Sonra yüksek. En yüksek değil. Sonra orta. Sonra… alçak. (Kael girer: sarı–sarı–mavi–yeşil–sarı.)",
+    "t": "Sonra yüksek. En yüksek değil. Sonra orta. Sonra… alçak. (Alp girer: sarı–sarı–mavi–yeşil–sarı.)",
     "gate": "f_melodi"
    },
    {
@@ -613,8 +613,8 @@
    ]
   ],
   "intro": [
-   "7→8 Aralık. Defter'indeki belirti notlarını oku; Kael'in günlük sayfalarını sıralaması için eşinle T'den konuş.",
-   "7 Aralık. K2'ye in (M): SS-0417'yi oku, günlük sayfalarını Veyra'nın notlarına göre sırala."
+   "7→8 Aralık. Defter'indeki belirti notlarını oku; Alp'ın günlük sayfalarını sıralaması için eşinle T'den konuş.",
+   "7 Aralık. K2'ye in (M): SS-0417'yi oku, günlük sayfalarını Sıla'nın notlarına göre sırala."
   ],
   "spawn": [
    "r214",
@@ -628,12 +628,12 @@
    "k2"
   ],
   "gates": {},
-  "defter": "Kael: 'ilaçlarını iç' dedi. Sesi titriyordu. Neden korktu?",
-  "defter_log": "7→8 Aralık — Kael: 'ilaçlarını iç' dedi. Sesi titriyordu. Neden korktu? (Kael: Söylemeye çalıştım. Hat bunu çevirdi. Her zaman çevirecek mi?)",
-  "end": "SS-0417: Veyra'nın dosyası, altı haftalık \"rutin ilaç\" uygulaması, H.E. imzası, mezarlık numarası K-17 ve silinen 12–13 Aralık.\nHat, Kael'in uyarısını tersine çevirdi: \"ilaçlarını iç\". Geçmiş değişmiyordu.",
+  "defter": "Alp: 'ilaçlarını iç' dedi. Sesi titriyordu. Neden korktu?",
+  "defter_log": "7→8 Aralık — Alp: 'ilaçlarını iç' dedi. Sesi titriyordu. Neden korktu? (Alp: Söylemeye çalıştım. Hat bunu çevirdi. Her zaman çevirecek mi?)",
+  "end": "SS-0417: Sıla'nın dosyası, altı haftalık \"rutin ilaç\" uygulaması, H.E. imzası, mezarlık numarası K-17 ve silinen 12–13 Aralık.\nHat, Alp'ın uyarısını tersine çevirdi: \"ilaçlarını iç\". Geçmiş değişmiyordu.",
   "choices": {
    "sayfa": {
-    "q": "Günlüğün yedi sayfası karışık. Veyra'nın Defter'i: 3 Aralık çok uyudum · 5 Aralık telefon, hatırlamıyorum · 7 Aralık Aysel ters baktı. Sıralayınca hangi günlerin sayfası yok?",
+    "q": "Günlüğün yedi sayfası karışık. Sıla'nın Defter'i: 3 Aralık çok uyudum · 5 Aralık telefon, hatırlamıyorum · 7 Aralık Aysel ters baktı. Sıralayınca hangi günlerin sayfası yok?",
     "opts": [
      "10–11 Aralık",
      "12–13 Aralık (sonraki sayfa doğrudan 14 Aralık 02.10)",
@@ -648,7 +648,7 @@
   "spots": [
    {
     "loc": "r214",
-    "t": "DEFTER (Veyra)",
+    "t": "DEFTER (Sıla)",
     "p": [
      -1.2,
      1.1,
@@ -674,7 +674,7 @@
     "kind": "doc",
     "mark": "ss",
     "title": "SS-0417",
-    "doc": "1. Seçim formu: \"Seçim kriterleri: ailesi yok • ziyaretçi yok • 3 ay üzeri yatış • arayan yok.\" Altında kalemle: \"Yakın: —(silindi). Not: arayan 'K.' — ankesörlü, saat 17.00 — arayan biri var; dikkat.\"\n2. Uygulama çizelgesi: \"Yol: rutin ilaç saatinde (oral) — süre: 6 hafta.\"\n3. Gözlem günlüğü: \"…Gün 31: unutkanlık. Gün 36: uykusuzluk. Gün 41: algı değişimi (telefon seslerine duyarlı). Gün 44: yoğun yorgunluk.\"\n4. Son aşama kaydı: \"14 Aralık, 02.10 — K2 — ileri değerlendirme. Sonuç: komplikasyon. Kayıt kapatıldı.\"\n5. Ek not: \"Rapor: 'aşırı ilaç / intihar'. Başhemşire düzenleyecek. — H.E.\"\n\nKael: (sessizce) \"Arayan K.\" (kısa) Benim."
+    "doc": "1. Seçim formu: \"Seçim kriterleri: ailesi yok • ziyaretçi yok • 3 ay üzeri yatış • arayan yok.\" Altında kalemle: \"Yakın: —(silindi). Not: arayan 'K.' — ankesörlü, saat 17.00 — arayan biri var; dikkat.\"\n2. Uygulama çizelgesi: \"Yol: rutin ilaç saatinde (oral) — süre: 6 hafta.\"\n3. Gözlem günlüğü: \"…Gün 31: unutkanlık. Gün 36: uykusuzluk. Gün 41: algı değişimi (telefon seslerine duyarlı). Gün 44: yoğun yorgunluk.\"\n4. Son aşama kaydı: \"14 Aralık, 02.10 — K2 — ileri değerlendirme. Sonuç: komplikasyon. Kayıt kapatıldı.\"\n5. Ek not: \"Rapor: 'aşırı ilaç / intihar'. Başhemşire düzenleyecek. — H.E.\"\n\nAlp: (sessizce) \"Arayan K.\" (kısa) Benim."
    },
    {
     "loc": "k2",
@@ -689,7 +689,7 @@
     "kind": "doc",
     "mark": "mine2",
     "title": "Kapalı dosyalar",
-    "doc": "• SS-0231 — Mine — 17 Eylül — Sonlandırıldı.\n• SS-0303 — Defne — 29 Ekim — Sonlandırıldı.\n• SS-0178 … SS-0210 (daha eski, yıllara yayılan).\n\"Mezarlık Kayıt Numaraları\": \"Kimsesizler Mezarlığı — K-sıra: 14, 15, 16…\" Veyra'nın numarası: K-17.\n\nKael: (çok kısık) Hepsi aynı yerde."
+    "doc": "• SS-0231 — Mine — 17 Eylül — Sonlandırıldı.\n• SS-0303 — Defne — 29 Ekim — Sonlandırıldı.\n• SS-0178 … SS-0210 (daha eski, yıllara yayılan).\n\"Mezarlık Kayıt Numaraları\": \"Kimsesizler Mezarlığı — K-sıra: 14, 15, 16…\" Sıla'nın numarası: K-17.\n\nAlp: (çok kısık) Hepsi aynı yerde."
    },
    {
     "loc": "k2",
@@ -718,22 +718,22 @@
     "kind": "doc",
     "mark": "baris",
     "title": "Barış ile yüzleşme",
-    "doc": "Barış: (korkuyla) Sen… sen burada ne arıyorsun?\nKael: Aynı şeyi sana sorayım.\nBarış: Gitmen gerek. Hemen. Beni de seni de… Bunu yapmak istemedim!\nKael: Bunu kim yaptırıyor?\nBarış: Ben… yalnızca ampulleri hazırlıyorum. Ben… (kısa) Bak, bir şey var. \"Şafak\" diye. Ama ben sana söylemedim.\nKael: Şafak ne?\nBarış: Git. Git. Ben yarın hiç görmemiş olacağım seni."
+    "doc": "Barış: (korkuyla) Sen… sen burada ne arıyorsun?\nAlp: Aynı şeyi sana sorayım.\nBarış: Gitmen gerek. Hemen. Beni de seni de… Bunu yapmak istemedim!\nAlp: Bunu kim yaptırıyor?\nBarış: Ben… yalnızca ampulleri hazırlıyorum. Ben… (kısa) Bak, bir şey var. \"Şafak\" diye. Ama ben sana söylemedim.\nAlp: Şafak ne?\nBarış: Git. Git. Ben yarın hiç görmemiş olacağım seni."
    }
   ],
   "call": [
    {
     "s": 1,
-    "t": "Veyra, ilaçlarını…",
+    "t": "Sıla, ilaçlarını…",
     "noise": true
    },
    {
     "s": 0,
-    "t": "Kael, bir şey dedin ama duymadım. \"İlaçlarını\" dedin mi?"
+    "t": "Alp, bir şey dedin ama duymadım. \"İlaçlarını\" dedin mi?"
    },
    {
     "s": 1,
-    "t": "Veyra, sakın ilaçlarını iç—",
+    "t": "Sıla, sakın ilaçlarını iç—",
     "noise": true
    },
    {
@@ -746,7 +746,7 @@
    },
    {
     "s": 0,
-    "t": "Kael, sesin titriyor. İyi misin?"
+    "t": "Alp, sesin titriyor. İyi misin?"
    },
    {
     "s": 1,
@@ -800,7 +800,7 @@
    ]
   ],
   "intro": [
-   "9→10 Aralık, Perşembe servis gecesi. Defter'ini oku; Kael'in tepsisini ve senin hatıranı gece birleştireceksiniz.",
+   "9→10 Aralık, Perşembe servis gecesi. Defter'ini oku; Alp'ın tepsisini ve senin hatıranı gece birleştireceksiniz.",
    "8–9 Aralık. Saksıya bak, notu oku, Nuray'ın odasının önünde dinle, mutfakta mavi etiketli tepsiyi gör."
   ],
   "spawn": [
@@ -815,13 +815,13 @@
    "mutfak"
   ],
   "gates": {},
-  "defter": "Mavi etiket: Defne'nin tepsisi, Kael'in tepsisi. Aynı.",
-  "defter_log": "9→10 Aralık — Kael'in belirtileri: yavaş ses, bulanık görme, dünü hatırlamıyor. Defne'nin tepsisi mavi etiketliydi; Kael'inki de. Aynı. Yemeğine dikkat etmesini söyledim.",
-  "end": "Kael hedefti; yöntem yemekti. Veyra'nın \"mavi etiket\" hatırası Kael'in tepsisiyle eşleşti: iki oyuncu birlikte \"yemek yoluyla uygulama\" sonucuna vardı.\nKael: \"Tuhaf değil. Adil.\"",
+  "defter": "Mavi etiket: Defne'nin tepsisi, Alp'ın tepsisi. Aynı.",
+  "defter_log": "9→10 Aralık — Alp'ın belirtileri: yavaş ses, bulanık görme, dünü hatırlamıyor. Defne'nin tepsisi mavi etiketliydi; Alp'ınki de. Aynı. Yemeğine dikkat etmesini söyledim.",
+  "end": "Alp hedefti; yöntem yemekti. Sıla'nın \"mavi etiket\" hatırası Alp'ın tepsisiyle eşleşti: iki oyuncu birlikte \"yemek yoluyla uygulama\" sonucuna vardı.\nAlp: \"Tuhaf değil. Adil.\"",
   "spots": [
    {
     "loc": "r214",
-    "t": "DEFTER (Veyra)",
+    "t": "DEFTER (Sıla)",
     "p": [
      -1.2,
      1.1,
@@ -862,7 +862,7 @@
     "kind": "doc",
     "mark": "not",
     "title": "Not",
-    "doc": "\"Odanız temizlenmiştir. — N.D.\"\n\nKael: (kendi kendine) Biliyorlar."
+    "doc": "\"Odanız temizlenmiştir. — N.D.\"\n\nAlp: (kendi kendine) Biliyorlar."
    },
    {
     "loc": "nuray",
@@ -877,7 +877,7 @@
     "kind": "doc",
     "mark": "ses",
     "title": "Sahne arkası (yalnızca ses)",
-    "doc": "Nuray: Kael Bey'in ilaçlarını içmediğini fark ettim. Saksıya saklamış.\nHaluk: (kontrollü) Tahmin etmiştim. Kaç gün?\nNuray: En az on gün. Odanın içinde çalışıyor. Arşive de gitmiş.\nHaluk: Gece?\nNuray: Evet.\nHaluk: (kısa) Rıfat'a söyle, odasının önüne baksın. Ve Nuray… Kael Bey artık ilaç meselesi değil.\nNuray: Peki, Hocam.\nHaluk: \"SS-0534\"ü yarın başlat. Yemek yoluyla.\nNuray: …Hocam, o hâlâ yetişkin bir…\nHaluk: Nuray. Düzeni korumak bir duygu meselesi değildir."
+    "doc": "Nuray: Alp Bey'in ilaçlarını içmediğini fark ettim. Saksıya saklamış.\nHaluk: (kontrollü) Tahmin etmiştim. Kaç gün?\nNuray: En az on gün. Odanın içinde çalışıyor. Arşive de gitmiş.\nHaluk: Gece?\nNuray: Evet.\nHaluk: (kısa) Rıfat'a söyle, odasının önüne baksın. Ve Nuray… Alp Bey artık ilaç meselesi değil.\nNuray: Peki, Hocam.\nHaluk: \"SS-0534\"ü yarın başlat. Yemek yoluyla.\nNuray: …Hocam, o hâlâ yetişkin bir…\nHaluk: Nuray. Düzeni korumak bir duygu meselesi değildir."
    },
    {
     "loc": "mutfak",
@@ -892,7 +892,7 @@
     "kind": "doc",
     "mark": "tepsi",
     "title": "Mavi etiket — \"Diyet — K.\"",
-    "doc": "Kael'in tepsisi bu kez mavi etiketli özel bir tepsi: \"Diyet — K.\"\n\nHatice: Bu tepsi benden çıkmadı.\nKael: Nasıl yani?\nHatice: Nuray Hanım hazırlıyor bazı tepsileri. Ben sadece pişiriyorum.\nKael: Bunu yemememi mi söylüyorsunuz?\nHatice: (kısık) Ben bir şey söylemiyorum. (kısa) Ama yarın öğlen benim ocağımdan bir şey yersin."
+    "doc": "Alp'ın tepsisi bu kez mavi etiketli özel bir tepsi: \"Diyet — K.\"\n\nHatice: Bu tepsi benden çıkmadı.\nAlp: Nasıl yani?\nHatice: Nuray Hanım hazırlıyor bazı tepsileri. Ben sadece pişiriyorum.\nAlp: Bunu yemememi mi söylüyorsunuz?\nHatice: (kısık) Ben bir şey söylemiyorum. (kısa) Ama yarın öğlen benim ocağımdan bir şey yersin."
    },
    {
     "loc": "r212",
@@ -907,13 +907,13 @@
     "kind": "doc",
     "mark": "belirti",
     "title": "Oda 212, akşam",
-    "doc": "Kael yorgun; saat 21.00'da uykuya yenilir. Uyandığında 01.45.\n\nDefter: \"Yorgunluk. Neden?\""
+    "doc": "Alp yorgun; saat 21.00'da uykuya yenilir. Uyandığında 01.45.\n\nDefter: \"Yorgunluk. Neden?\""
    }
   ],
   "call": [
    {
     "s": 0,
-    "t": "Kael, sesin çok yavaş."
+    "t": "Alp, sesin çok yavaş."
    },
    {
     "s": 1,
@@ -929,7 +929,7 @@
    },
    {
     "s": 0,
-    "t": "Kael."
+    "t": "Alp."
    },
    {
     "s": 1,
@@ -1014,7 +1014,7 @@
    ]
   ],
   "intro": [
-   "10→11 Aralık. Bu gündüz Kael'in; gece Hat'ta onu dinle. ENTER: Hat'a geç.",
+   "10→11 Aralık. Bu gündüz Alp'ın; gece Hat'ta onu dinle. ENTER: Hat'a geç.",
    "10 Aralık. Başhekim'in odasına git (M): görüşmeden sonra koridor bankı ve Aysel."
   ],
   "spawn": [
@@ -1028,11 +1028,11 @@
   ],
   "gates": {},
   "defter": "Başhekim… Ben onu hiç tanımıyorum. Demek Nuray'ın bir üstü var.",
-  "defter_log": "10→11 Aralık — Kael'e baskı yapılıyor: herkes yanıldığını söylüyor. \"Başhekim\" dedi; Nuray'ın bir üstü var. Gerçek ol, dedim. Olurum, dedi.",
-  "end": "Haluk, Kael'in \"Hat\" dediği şeyi ilk kez duyduğunu söyledi; arama kaydı boştu, elinde telefon yoktu. Bunu kimse doğrulayamazdı.\nVeyra ona: \"O zaman birlikte buluruz.\" Aysel'in düşürdüğü pirinç anahtar (216) bir sonraki kapıyı açacak.",
+  "defter_log": "10→11 Aralık — Alp'a baskı yapılıyor: herkes yanıldığını söylüyor. \"Başhekim\" dedi; Nuray'ın bir üstü var. Gerçek ol, dedim. Olurum, dedi.",
+  "end": "Haluk, Alp'ın \"Hat\" dediği şeyi ilk kez duyduğunu söyledi; arama kaydı boştu, elinde telefon yoktu. Bunu kimse doğrulayamazdı.\nSıla ona: \"O zaman birlikte buluruz.\" Aysel'in düşürdüğü pirinç anahtar (216) bir sonraki kapıyı açacak.",
   "choices": {
    "haluk": {
-    "q": "Haluk: \"Dün gece 02.30'da dinlenme köşesinde sizi gördüler. Duvara konuşuyordunuz… Elinizde telefon yoktu, Kael Bey. Arama kaydınız boş. Veyra bir yıl önce öldü. O hâlde… kim arıyor?\" Nasıl karşılık verirsin?",
+    "q": "Haluk: \"Dün gece 02.30'da dinlenme köşesinde sizi gördüler. Duvara konuşuyordunuz… Elinizde telefon yoktu, Alp Bey. Arama kaydınız boş. Sıla bir yıl önce öldü. O hâlde… kim arıyor?\" Nasıl karşılık verirsin?",
     "opts": [
      "Direnmek: \"Biliyorum, ama yaşıyorum bunu.\"",
      "İtiraf etmek: \"Bilmiyorum.\"",
@@ -1040,7 +1040,7 @@
     ],
     "ok": -1,
     "flag": "f_haluk",
-    "okmsg": "Haluk sakin kalır: \"Sana yardım etmek istiyorum. Kendini suçlama. Bazen zihin, acıyı hafifletmek için yollar bulur. Bunda utanılacak bir şey yok.\" — Kael: \"Siz bana dinlenmemi söylüyorsunuz.\" — Haluk: \"Evet. Ve 'dinlenmek' demek, bırakmak demek değildir.\"",
+    "okmsg": "Haluk sakin kalır: \"Sana yardım etmek istiyorum. Kendini suçlama. Bazen zihin, acıyı hafifletmek için yollar bulur. Bunda utanılacak bir şey yok.\" — Alp: \"Siz bana dinlenmemi söylüyorsunuz.\" — Haluk: \"Evet. Ve 'dinlenmek' demek, bırakmak demek değildir.\"",
     "badmsg": ""
    }
   },
@@ -1072,7 +1072,7 @@
     "kind": "doc",
     "mark": "bank",
     "title": "Hafıza boşluğu",
-    "doc": "Görüşmeden çıkınca Kael koridorda kendini 20 dakika sonra bulur: bir bankta oturuyor, kimin getirdiğini hatırlamıyor. Ekran kısa bir kararma ve ses bulanıklığı.\n\nDefter'de bir satır kendiliğinden belirir: \"11.05 — Koridor bankı. Oraya sen oturdun.\"\n\nKael: (kendi kendine) Neden hatırlamıyorum?",
+    "doc": "Görüşmeden çıkınca Alp koridorda kendini 20 dakika sonra bulur: bir bankta oturuyor, kimin getirdiğini hatırlamıyor. Ekran kısa bir kararma ve ses bulanıklığı.\n\nDefter'de bir satır kendiliğinden belirir: \"11.05 — Koridor bankı. Oraya sen oturdun.\"\n\nAlp: (kendi kendine) Neden hatırlamıyorum?",
     "ry": -90
    },
    {
@@ -1089,7 +1089,7 @@
     "mark": "aysel",
     "flag": "f_216",
     "title": "Aysel",
-    "doc": "Aysel: Çay ister misiniz?\nKael: İçmeyeceğim.\nAysel: (yaş dolu gözlerle) Anladım.\nKael: Siz biliyorsunuz.\nAysel: Ben bilmemek için bir yıldır savaşıyorum, Kael Bey.\nKael: O savaşı kazanamayacaksınız.\nAysel: …Biliyorum.\n\n(Aysel gider. Cebinden bir şey düşürür: eski bir pirinç anahtar — 216.)",
+    "doc": "Aysel: Çay ister misiniz?\nAlp: İçmeyeceğim.\nAysel: (yaş dolu gözlerle) Anladım.\nAlp: Siz biliyorsunuz.\nAysel: Ben bilmemek için bir yıldır savaşıyorum, Alp Bey.\nAlp: O savaşı kazanamayacaksınız.\nAysel: …Biliyorum.\n\n(Aysel gider. Cebinden bir şey düşürür: eski bir pirinç anahtar — 216.)",
     "ry": -90
    }
   ],
@@ -1100,7 +1100,7 @@
    },
    {
     "s": 0,
-    "t": "Kael, beni dinle."
+    "t": "Alp, beni dinle."
    },
    {
     "s": 1,
@@ -1108,7 +1108,7 @@
    },
    {
     "s": 0,
-    "t": "Onların söylediklerine inanma Kael. Burada sana anlatmadıkları şeyler var."
+    "t": "Onların söylediklerine inanma Alp. Burada sana anlatmadıkları şeyler var."
    },
    {
     "s": 1,
@@ -1136,7 +1136,7 @@
    },
    {
     "s": 0,
-    "t": "…Kael, yine kopuyor. Ama şunu duydum: \"Başhekim\" dedin. O kim?",
+    "t": "…Alp, yine kopuyor. Ama şunu duydum: \"Başhekim\" dedin. O kim?",
     "noise": true
    },
    {
@@ -1157,7 +1157,7 @@
    },
    {
     "s": 0,
-    "t": "Kael, bir şey düşün. Ben senin sesini duyuyorum. Bu yeterli mi?"
+    "t": "Alp, bir şey düşün. Ben senin sesini duyuyorum. Bu yeterli mi?"
    },
    {
     "s": 1,
@@ -1215,7 +1215,7 @@
    ]
   ],
   "intro": [
-   "11→12 Aralık. Mutfakta yardım ederken kapağın arkasındaki efsane kâğıdını gör; Kael'e T'den ilet.",
+   "11→12 Aralık. Mutfakta yardım ederken kapağın arkasındaki efsane kâğıdını gör; Alp'a T'den ilet.",
    "11 Aralık. Mutfak defterini incele (efsane çıkarılmış), tepsileri çöz, Oda 216'ya gir, gece K2'de Ş— dolabını bul. (M: mekân)"
   ],
   "spawn": [
@@ -1229,27 +1229,27 @@
    "k2"
   ],
   "gates": {},
-  "defter": "Kael bir ilaç buldu: Şafak. Beni göreceğim, dedim.",
-  "defter_log": "11→12 Aralık — Mutfak kapağı: Mavi — SS; Sarı — gözlem; Yeşil — kontrol. Kael bir ilaç buldu: \"Şafak\". Bir söz verdim: Seni bulduğumda seni göreceğim. İlk gün. İlk saat.",
-  "end": "Bu hafta mavi etiketli üç tepsi: Kael'inki ile gözlem koğuşundaki iki hastanın (R., B.). Kael'in tepsisi yalnızca Nuray'ın imzasıyla çıkıyordu: \"N.D. — onay: H.E.\" — Başhemşire ile Başhekim'in ilk yazılı bağlantısı.\nŞafak vardı; ama yalnızca 72 saat. Hat'ın son dakikalarında Veyra'dan bir bozuk para ile balkon penceresinin mandalını gevşetmesi istendi.",
+  "defter": "Alp bir ilaç buldu: Şafak. Beni göreceğim, dedim.",
+  "defter_log": "11→12 Aralık — Mutfak kapağı: Mavi — SS; Sarı — gözlem; Yeşil — kontrol. Alp bir ilaç buldu: \"Şafak\". Bir söz verdim: Seni bulduğumda seni göreceğim. İlk gün. İlk saat.",
+  "end": "Bu hafta mavi etiketli üç tepsi: Alp'ınki ile gözlem koğuşundaki iki hastanın (R., B.). Alp'ın tepsisi yalnızca Nuray'ın imzasıyla çıkıyordu: \"N.D. — onay: H.E.\" — Başhemşire ile Başhekim'in ilk yazılı bağlantısı.\nŞafak vardı; ama yalnızca 72 saat. Hat'ın son dakikalarında Sıla'dan bir bozuk para ile balkon penceresinin mandalını gevşetmesi istendi.",
   "choices": {
    "mavi": {
-    "q": "Efsane: Mavi — SS · Sarı — gözlem · Yeşil — kontrol. Bu hafta mavi etiketli tepsiler K2 listesiyle karşılaştırıldığında hangi üçü eşleşiyor? (Kael'in tepsisi yalnızca \"N.D. — onay: H.E.\" imzasıyla çıkıyor.)",
+    "q": "Efsane: Mavi — SS · Sarı — gözlem · Yeşil — kontrol. Bu hafta mavi etiketli tepsiler K2 listesiyle karşılaştırıldığında hangi üçü eşleşiyor? (Alp'ın tepsisi yalnızca \"N.D. — onay: H.E.\" imzasıyla çıkıyor.)",
     "opts": [
-     "Kael · R. · B. (gözlem koğuşu)",
-     "Kael · M. · Orhan",
+     "Alp · R. · B. (gözlem koğuşu)",
+     "Alp · M. · Orhan",
      "R. · B. · M."
     ],
     "ok": 0,
     "flag": "f_mavi",
-    "okmsg": "Üç mavi tepsi: Kael, R. ve B. Hatice: \"Ben bunu bir yıldır görüyorum. Hiç soramadım.\" — Kael: \"Şimdi sorun.\" — Hatice: \"Ben ifade veririm.\"",
+    "okmsg": "Üç mavi tepsi: Alp, R. ve B. Hatice: \"Ben bunu bir yıldır görüyorum. Hiç soramadım.\" — Alp: \"Şimdi sorun.\" — Hatice: \"Ben ifade veririm.\"",
     "badmsg": "Bu eşleşme K2'nin hasta listesiyle tutmuyor. Efsaneyi ve listeyi tekrar karşılaştır."
    }
   },
   "spots": [
    {
     "loc": "mutfak",
-    "t": "EFSANE KÂĞIDI (Veyra)",
+    "t": "EFSANE KÂĞIDI (Sıla)",
     "p": [
      1.2,
      1.1,
@@ -1260,7 +1260,7 @@
     "kind": "doc",
     "mark": "efsane",
     "title": "Mutfak kapağının arkası",
-    "doc": "Veyra mutfak temizliğine yardım ederken kapağın arkasında bir yıl önce yapıştırılmış bir kâğıt görür:\n\n\"Mavi — SS; Sarı — gözlem; Yeşil — kontrol.\""
+    "doc": "Sıla mutfak temizliğine yardım ederken kapağın arkasında bir yıl önce yapıştırılmış bir kâğıt görür:\n\n\"Mavi — SS; Sarı — gözlem; Yeşil — kontrol.\""
    },
    {
     "loc": "mutfak",
@@ -1275,7 +1275,7 @@
     "kind": "doc",
     "mark": "mdefter",
     "title": "Teslim defteri",
-    "doc": "Hatice: Neden?\nKael: Çünkü bir tepsinin nereden çıktığını bilmem gerek.\nHatice: (uzun bir sessizlikten sonra) …Tamam.\n\nDefterde her gün için etiket renkleri ve numaralar. Efsane çıkarılmış; yalnızca renkler duruyor. (Veyra'nın gördüğü efsane lazım.)"
+    "doc": "Hatice: Neden?\nAlp: Çünkü bir tepsinin nereden çıktığını bilmem gerek.\nHatice: (uzun bir sessizlikten sonra) …Tamam.\n\nDefterde her gün için etiket renkleri ve numaralar. Efsane çıkarılmış; yalnızca renkler duruyor. (Sıla'nın gördüğü efsane lazım.)"
    },
    {
     "loc": "mutfak",
@@ -1304,11 +1304,11 @@
     "kind": "doc",
     "mark": "o216",
     "title": "Oda 216",
-    "doc": "Defne'nin eski odası (Yıl 1'de depo gibi). Aysel'in düşürdüğü anahtarla içeri girersin.\n\nDolap arkasında, Defne'nin imzasıyla kazınmış küçük bir köprü çizimi ve altında kalemle:\n\"Beni bulan, Veyra'ya söylesin: köprü hâlâ duruyor.\"\n\nKael: (kendi kendine) Defne'den Veyra'ya."
+    "doc": "Defne'nin eski odası (Yıl 1'de depo gibi). Aysel'in düşürdüğü anahtarla içeri girersin.\n\nDolap arkasında, Defne'nin imzasıyla kazınmış küçük bir köprü çizimi ve altında kalemle:\n\"Beni bulan, Sıla'ya söylesin: köprü hâlâ duruyor.\"\n\nAlp: (kendi kendine) Defne'den Sıla'ya."
    },
    {
     "loc": "k2",
-    "t": "SS-0534 (KAEL)",
+    "t": "SS-0534 (ALP)",
     "p": [
      -3.0,
      1.1,
@@ -1334,13 +1334,13 @@
     "kind": "doc",
     "mark": "safak",
     "title": "ŞAFAK",
-    "doc": "Soğutucu Dolap: \"SK-9\"; yanında kilitli ince dolap \"Ş—\"; etiket: \"ŞAFAK — karşıt ajan — stok: 4 ampul — Başhekim.\"\nNot: \"Ş: yalnızca erken evrede etkili. 72 saatten sonra etkisiz. — H.E.\"\n\nKael: (kısık) Şafak. (kendi kendine) Panzehir… ama 72 saat.\nKael'in yemek başlangıcı 9 Aralık. 72 saat → 12 Aralık. Kael şu an 11 Aralık. Bir günü kaldı."
+    "doc": "Soğutucu Dolap: \"SK-9\"; yanında kilitli ince dolap \"Ş—\"; etiket: \"ŞAFAK — karşıt ajan — stok: 4 ampul — Başhekim.\"\nNot: \"Ş: yalnızca erken evrede etkili. 72 saatten sonra etkisiz. — H.E.\"\n\nAlp: (kısık) Şafak. (kendi kendine) Panzehir… ama 72 saat.\nAlp'ın yemek başlangıcı 9 Aralık. 72 saat → 12 Aralık. Alp şu an 11 Aralık. Bir günü kaldı."
    }
   ],
   "call": [
    {
     "s": 1,
-    "t": "Veyra, burada bir şey buldum."
+    "t": "Sıla, burada bir şey buldum."
    },
    {
     "s": 0,
@@ -1352,7 +1352,7 @@
    },
    {
     "s": 0,
-    "t": "Kurtarabilecek mi? Kael, kendi hakkında konuşuyor gibisin."
+    "t": "Kurtarabilecek mi? Alp, kendi hakkında konuşuyor gibisin."
    },
    {
     "s": 1,
@@ -1380,7 +1380,7 @@
    },
    {
     "s": 1,
-    "t": "Veyra…"
+    "t": "Sıla…"
    },
    {
     "s": 0,
@@ -1396,7 +1396,7 @@
    },
    {
     "s": 1,
-    "t": "Veyra, yarın birinci katta terapi odasına gidersen… odanın balkon penceresinin mandalını gevşetebilir misin?"
+    "t": "Sıla, yarın birinci katta terapi odasına gidersen… odanın balkon penceresinin mandalını gevşetebilir misin?"
    },
    {
     "s": 0,
@@ -1480,7 +1480,7 @@
   ],
   "intro": [
    "12 Aralık, 10.00. Terapi odasında Ece çıkarken bozuk parayı al, mandalı gevşet. (Bu bölümde Hat yok.)",
-   "12 Aralık. Terapi odası: Veyra mandalı gevşetince pencere açılır. Ece'yle konuş, balkondan Nuray'ın odasına geç. (M: mekân, T: eşinle konuş)"
+   "12 Aralık. Terapi odası: Sıla mandalı gevşetince pencere açılır. Ece'yle konuş, balkondan Nuray'ın odasına geç. (M: mekân, T: eşinle konuş)"
   ],
   "spawn": [
    "terapi",
@@ -1495,11 +1495,11 @@
   "gates": {},
   "defter": "Mandal gevşedi. Ece gördü ve sustu.",
   "defter_log": "12 Aralık — Mandalı bozuk parayla gevşettim. Ece gördü ve sustu.",
-  "end": "Mandal gevşedi: Veyra'nın eylemi kendi zamanında bittiği anda Kael'in zamanında pencere \"tık\" diye aralandı. Ece aklandı; Rıfat da.\nNuray yakalandı. \"Hocam\" defteri ve yapışkan not ikinci gizemi açtı: emirleri kim verdi?",
+  "end": "Mandal gevşedi: Sıla'nın eylemi kendi zamanında bittiği anda Alp'ın zamanında pencere \"tık\" diye aralandı. Ece aklandı; Rıfat da.\nNuray yakalandı. \"Hocam\" defteri ve yapışkan not ikinci gizemi açtı: emirleri kim verdi?",
   "spots": [
    {
     "loc": "terapi",
-    "t": "BOZUK PARA (Veyra)",
+    "t": "BOZUK PARA (Sıla)",
     "p": [
      -2.0,
      1.1,
@@ -1515,7 +1515,7 @@
    },
    {
     "loc": "terapi",
-    "t": "BALKON MANDALI (Veyra)",
+    "t": "BALKON MANDALI (Sıla)",
     "p": [
      0.5,
      1.1,
@@ -1527,13 +1527,13 @@
     "mark": "mandal",
     "flag": "f_latch",
     "title": "Mandal",
-    "doc": "Vidayı bozuk parayla gevşetirsin. Ece odaya döner:\n\nEce: Pencerenin yanında ne işin var, Veyra?\nVeyra: Hava almak istedim.\nEce: Bu mandal iki yıldır bozuk. Kimse tamir etmiyor.\nVeyra: (avucundaki bozuk parayı gizler) Evet. Fark ettim.\nEce: …Ben de fark etmedim.",
+    "doc": "Vidayı bozuk parayla gevşetirsin. Ece odaya döner:\n\nEce: Pencerenin yanında ne işin var, Sıla?\nSıla: Hava almak istedim.\nEce: Bu mandal iki yıldır bozuk. Kimse tamir etmiyor.\nSıla: (avucundaki bozuk parayı gizler) Evet. Fark ettim.\nEce: …Ben de fark etmedim.",
     "need": "f_para",
     "needm": "Önce bozuk parayı al."
    },
    {
     "loc": "terapi",
-    "t": "BALKON PENCERESİ (Kael)",
+    "t": "BALKON PENCERESİ (Alp)",
     "p": [
      0.5,
      1.1,
@@ -1544,9 +1544,9 @@
     "kind": "doc",
     "mark": "pencere",
     "title": "Pencere",
-    "doc": "Veyra eylemi tamamlayınca pencere \"tık\" diye aralanır. Kael balkona çıkar.",
+    "doc": "Sıla eylemi tamamlayınca pencere \"tık\" diye aralanır. Alp balkona çıkar.",
     "need": "f_latch",
-    "needm": "Mandal sıkı, açılmıyor. Veyra eylemi tamamlayana kadar bekle; Ece ile konuşarak vakit geçir."
+    "needm": "Mandal sıkı, açılmıyor. Sıla eylemi tamamlayana kadar bekle; Ece ile konuşarak vakit geçir."
    },
    {
     "loc": "terapi",
@@ -1561,7 +1561,7 @@
     "kind": "doc",
     "mark": "ece",
     "title": "Ece'nin gerçeği",
-    "doc": "Kael: Sizi arşivde gördüm. Klasör kopyalıyordunuz.\nEce: Biliyorum. Sizi de gördüm.\nEce: Ben bir yıldır bunu yapıyorum. Başkası okumasın diye değil… okuyan çıksın diye.\nKael: Kimin için?\nEce: Veyra için. Onun ölümünden sonra bir hafta uyuyamadım. \"Yazma. Böyle şeyleri yazınca değişiyorlar.\" demişti bana. Haklıydı. Ben yazmadım. Kopyaladım.\nKael: Elinizde ne var?\nEce: Nuray'ın imzalı yarım yüz belge. İl Sağlık Müdürlüğü'ne iletiyorum, ama hep \"yetersiz kanıt.\" Başhekim'in izi yok. K2'nin fotoğrafı yok.\nKael: (telefonu çıkarır) K2'nin fotoğrafı bende.\nEce: (yaş dolu) …Tanrım.\nEce ayrıca Başhekim'in \"seans kayıtları\"nı ima eder: \"Haluk Bey her görüşmeyi kaydeder. 'Araştırma verisi' der.\""
+    "doc": "Alp: Sizi arşivde gördüm. Klasör kopyalıyordunuz.\nEce: Biliyorum. Sizi de gördüm.\nEce: Ben bir yıldır bunu yapıyorum. Başkası okumasın diye değil… okuyan çıksın diye.\nAlp: Kimin için?\nEce: Sıla için. Onun ölümünden sonra bir hafta uyuyamadım. \"Yazma. Böyle şeyleri yazınca değişiyorlar.\" demişti bana. Haklıydı. Ben yazmadım. Kopyaladım.\nAlp: Elinizde ne var?\nEce: Nuray'ın imzalı yarım yüz belge. İl Sağlık Müdürlüğü'ne iletiyorum, ama hep \"yetersiz kanıt.\" Başhekim'in izi yok. K2'nin fotoğrafı yok.\nAlp: (telefonu çıkarır) K2'nin fotoğrafı bende.\nEce: (yaş dolu) …Tanrım.\nEce ayrıca Başhekim'in \"seans kayıtları\"nı ima eder: \"Haluk Bey her görüşmeyi kaydeder. 'Araştırma verisi' der.\""
    },
    {
     "loc": "nuray",
@@ -1592,7 +1592,7 @@
     "mark": "cek2",
     "flag": "f_anahtarlik",
     "title": "\"Hocam\" defteri",
-    "doc": "El yazması: \"3 Eyl: H. onayladı, grup 1 (4 kişi). 17 Eyl: grup 1 — M. sonlandırıldı. Kayıtları düzenle. 29 Eki: D. sonlandırıldı. Hocam: 'kimse sormayacak.'\"\n\nYapışkan not: \"Başhemşireyi suçlamak kolay. Peki emirleri kim verdi?\"\n\nKutu: üçgen plaketli anahtarlık.\n\nKael: (kısık) \"Hocam.\" (Notu yerinde bırakır; defteri fotoğraflar.)"
+    "doc": "El yazması: \"3 Eyl: H. onayladı, grup 1 (4 kişi). 17 Eyl: grup 1 — M. sonlandırıldı. Kayıtları düzenle. 29 Eki: D. sonlandırıldı. Hocam: 'kimse sormayacak.'\"\n\nYapışkan not: \"Başhemşireyi suçlamak kolay. Peki emirleri kim verdi?\"\n\nKutu: üçgen plaketli anahtarlık.\n\nAlp: (kısık) \"Hocam.\" (Notu yerinde bırakır; defteri fotoğraflar.)"
    },
    {
     "loc": "nuray",
@@ -1607,7 +1607,7 @@
     "kind": "doc",
     "mark": "nuray",
     "title": "Karşılaşma",
-    "doc": "Nuray: Oturun, Kael Bey.\nKael: Hayır.\nNuray: Ayakta durmaya gücünüz kalmadı. Görüyorum.\nKael: O sizin yaptığınız.\nNuray: Ben mi? Ben bir hemşireyim. Ben yalnızca… düzeni koruyorum.\nKael: Veyra'yı da mı?\nNuray: (susar. Sonra, çok alçak) Veyra'yı… çok sevdim. Bana bir kız gibiydi.\nKael: O zaman neden?\nNuray: Çünkü \"kimse sormayacak\" demişti.\nKael: Kim?\nNuray: (kendini toplar) İçeri girmenizin yasadışı olduğunu biliyor musunuz?\nKael: Belgeleri gördüm. Defterinizi gördüm. Yapışkan notu gördüm.\nNuray: O notu… ben yazdım.\nKael: Siz mi?\nNuray: Bir gün biri okur diye. Beni suçlayacaklar, ama emri kimin verdiğini sorsunlar diye.\nKael: Peki kimdi?\nNuray: (fısıltıyla) Bunu söylersem… bu hastanede nefes alamam."
+    "doc": "Nuray: Oturun, Alp Bey.\nAlp: Hayır.\nNuray: Ayakta durmaya gücünüz kalmadı. Görüyorum.\nAlp: O sizin yaptığınız.\nNuray: Ben mi? Ben bir hemşireyim. Ben yalnızca… düzeni koruyorum.\nAlp: Sıla'yı da mı?\nNuray: (susar. Sonra, çok alçak) Sıla'yı… çok sevdim. Bana bir kız gibiydi.\nAlp: O zaman neden?\nNuray: Çünkü \"kimse sormayacak\" demişti.\nAlp: Kim?\nNuray: (kendini toplar) İçeri girmenizin yasadışı olduğunu biliyor musunuz?\nAlp: Belgeleri gördüm. Defterinizi gördüm. Yapışkan notu gördüm.\nNuray: O notu… ben yazdım.\nAlp: Siz mi?\nNuray: Bir gün biri okur diye. Beni suçlayacaklar, ama emri kimin verdiğini sorsunlar diye.\nAlp: Peki kimdi?\nNuray: (fısıltıyla) Bunu söylersem… bu hastanede nefes alamam."
    },
    {
     "loc": "k2",
@@ -1622,7 +1622,7 @@
     "kind": "doc",
     "mark": "k2kapi",
     "title": "K2'ye koşu",
-    "doc": "Nuray K2'ye gidip kayıtları imha etmeye gider (şiddetsiz takip; kimse yaralanmaz). K2 kapısı önünde Barış kapıyı kapatmış durur:\n\nNuray: Barış, çekil.\nBarış: (titreyerek) Hayır.\nBarış: Yeter. Ben yeter diyorum.\nNuray: Neyi bitirmek istiyorsun?\nBarış: Hepsini.\n\nRıfat: Nuray Hanım… benimle gelin.\nNuray: Rıfat. Kapıları kilitlediğin her gece hatırla kimi içeride bıraktığını.\nRıfat: Ben kapıları kilitlerim. Kimin neyi yaptığını sormak hiç aklıma gelmedi.\nNuray: Bu da bir cevap.\n\nNuray, Rıfat ve Aysel gözetiminde yetkililer gelene kadar alıkonur. Anahtarlık Aysel'den Kael'e geçer: \"Bunu siz saklayın. Üçgen, bir plaket değil. Bir anahtar.\"\nNuray: Ben… çocuklara gülümsemek için hemşire oldum. Bir noktada gülümsemek, yapmak zorunda olduğum şey oldu.\nNuray: Hocam… ona bir şey söyleme. Söyleme ki o da bir şey söylemesin.\nAysel: Bunu duymadım, Nuray.",
+    "doc": "Nuray K2'ye gidip kayıtları imha etmeye gider (şiddetsiz takip; kimse yaralanmaz). K2 kapısı önünde Barış kapıyı kapatmış durur:\n\nNuray: Barış, çekil.\nBarış: (titreyerek) Hayır.\nBarış: Yeter. Ben yeter diyorum.\nNuray: Neyi bitirmek istiyorsun?\nBarış: Hepsini.\n\nRıfat: Nuray Hanım… benimle gelin.\nNuray: Rıfat. Kapıları kilitlediğin her gece hatırla kimi içeride bıraktığını.\nRıfat: Ben kapıları kilitlerim. Kimin neyi yaptığını sormak hiç aklıma gelmedi.\nNuray: Bu da bir cevap.\n\nNuray, Rıfat ve Aysel gözetiminde yetkililer gelene kadar alıkonur. Anahtarlık Aysel'den Alp'a geçer: \"Bunu siz saklayın. Üçgen, bir plaket değil. Bir anahtar.\"\nNuray: Ben… çocuklara gülümsemek için hemşire oldum. Bir noktada gülümsemek, yapmak zorunda olduğum şey oldu.\nNuray: Hocam… ona bir şey söyleme. Söyleme ki o da bir şey söylemesin.\nAysel: Bunu duymadım, Nuray.",
     "need": "f_anahtarlik",
     "needm": "Önce Nuray'ın odasındaki defteri ve anahtarlığı bul."
    }
@@ -1672,12 +1672,12 @@
    "k2"
   ],
   "gates": {},
-  "defter": "Çerçeve: 12 Mart 2009. Kasa: altı haneli. Kael: 12-03-09.",
-  "defter_log": "12→13 Aralık — Başhekim: \"Bundan emin misin?\" Çerçeve: Sükûn Protokolü, 12 Mart 2009. Kasa: altı haneli, çevirmeli. Kael: 12-03-09. Bu bir söz değil, bu bir niyet.",
-  "end": "Kasa kombinasyonu iki oyuncuyla çözüldü: 120309. Üçgen anahtar deliği ise Nuray'ın anahtarlığındaki plaketle açılacak. Cemal aklandı: kasıtlı kör, deney yöneticisi değil.\nSabah 07.30'da Haluk, Kael'e \"Şafak bende\" dedi. Kayıt cihazı yeşil ışıkla çalışıyordu: Kael sonunda reddetti.",
+  "defter": "Çerçeve: 12 Mart 2009. Kasa: altı haneli. Alp: 12-03-09.",
+  "defter_log": "12→13 Aralık — Başhekim: \"Bundan emin misin?\" Çerçeve: Sükûn Protokolü, 12 Mart 2009. Kasa: altı haneli, çevirmeli. Alp: 12-03-09. Bu bir söz değil, bu bir niyet.",
+  "end": "Kasa kombinasyonu iki oyuncuyla çözüldü: 120309. Üçgen anahtar deliği ise Nuray'ın anahtarlığındaki plaketle açılacak. Cemal aklandı: kasıtlı kör, deney yöneticisi değil.\nSabah 07.30'da Haluk, Alp'a \"Şafak bende\" dedi. Kayıt cihazı yeşil ışıkla çalışıyordu: Alp sonunda reddetti.",
   "choices": {
    "cay": {
-    "q": "Haluk: \"Veyra'nın ölümü… bir veri noktasıydı. Kimsesiz birkaç hastanın kaderi, binlerce insanın yarınıyla kıyaslanamaz… Gerçek, kendimizi ikna ettiğimiz şeydir, Kael. Duvara konuşuyorsunuz ve buna Veyra diyorsunuz.\" — Kael: \"Hat gerçek.\" — Haluk: \"Belki. Ama kimse bunu doğrulayamaz.\" Teklif: \"Şafak bende… dosyaları bırakın, ifade vermeyin. Diğerleri… düzen içinde.\" Yarın sabaha kadar düşünün.",
+    "q": "Haluk: \"Sıla'nın ölümü… bir veri noktasıydı. Kimsesiz birkaç hastanın kaderi, binlerce insanın yarınıyla kıyaslanamaz… Gerçek, kendimizi ikna ettiğimiz şeydir, Alp. Duvara konuşuyorsunuz ve buna Sıla diyorsunuz.\" — Alp: \"Hat gerçek.\" — Haluk: \"Belki. Ama kimse bunu doğrulayamaz.\" Teklif: \"Şafak bende… dosyaları bırakın, ifade vermeyin. Diğerleri… düzen içinde.\" Yarın sabaha kadar düşünün.",
     "opts": [
      "Reddet",
      "Düşünüyorum, de (kayıt cihazının yeşil ışığını fark edersin)",
@@ -1685,7 +1685,7 @@
     ],
     "ok": -1,
     "flag": "f_cay",
-    "okmsg": "Kael sonunda reddeder. Haluk (kontrolünü bir an kaybeder): \"O gece bir telefon çaldı. Kimse açmadı. Ben o sesi bir yıldır duyuyorum.\" — Kael: \"Hangi gece?\" — Haluk (toparlanır): \"Önemli değil.\"",
+    "okmsg": "Alp sonunda reddeder. Haluk (kontrolünü bir an kaybeder): \"O gece bir telefon çaldı. Kimse açmadı. Ben o sesi bir yıldır duyuyorum.\" — Alp: \"Hangi gece?\" — Haluk (toparlanır): \"Önemli değil.\"",
     "badmsg": ""
    }
   },
@@ -1704,7 +1704,7 @@
     "mark": "cemal",
     "flag": "f_yedek",
     "title": "Cemal Bey",
-    "doc": "Kael, Nuray'ın defterinden \"SK\" bütçe kalemini ve H.E. onaylı ödeme emirlerini gösterir.\n\nCemal: Bu imzalar benim. Ama bu kalemin ne olduğunu hiç sormadım.\nKael: \"SK\" ne demek sandınız?\nCemal: (dalgın) \"Sağlık Kalitesi\" demişlerdi. Bir araştırma bütçesi.\nKael: Ve siz sormadınız.\nCemal: (yorgun) Başhekim'in bütçesine karışılmaz, Kael Bey. Bu hastanede \"sorma\" bir meslek erdemi gibi.\nKael: Bu bir suç ortaklığı.\nCemal: (uzun sessizlik) Hayır. Ama bu, masum olmak da değil.\n\nCemal ifade vermeyi kabul eder ve Başhekim odasının yedek anahtarını verir: \"Ama kasanın şifresini bilmem.\""
+    "doc": "Alp, Nuray'ın defterinden \"SK\" bütçe kalemini ve H.E. onaylı ödeme emirlerini gösterir.\n\nCemal: Bu imzalar benim. Ama bu kalemin ne olduğunu hiç sormadım.\nAlp: \"SK\" ne demek sandınız?\nCemal: (dalgın) \"Sağlık Kalitesi\" demişlerdi. Bir araştırma bütçesi.\nAlp: Ve siz sormadınız.\nCemal: (yorgun) Başhekim'in bütçesine karışılmaz, Alp Bey. Bu hastanede \"sorma\" bir meslek erdemi gibi.\nAlp: Bu bir suç ortaklığı.\nCemal: (uzun sessizlik) Hayır. Ama bu, masum olmak da değil.\n\nCemal ifade vermeyi kabul eder ve Başhekim odasının yedek anahtarını verir: \"Ama kasanın şifresini bilmem.\""
    },
    {
     "loc": "hhodasi",
@@ -1719,7 +1719,7 @@
     "kind": "doc",
     "mark": "haluk17",
     "title": "Başhekim görüşmesi",
-    "doc": "Veyra, Aysel'in refakatiyle çağrılır: \"haftalık görüşme.\"\n\nHaluk: Veyra Hanım. Bonsai'ye bakıyorsunuz.\nVeyra: Ağaçlara bakmayı severim.\nHaluk: (gülümser) Gözlemci biri olduğunuzu duydum.\nVeyra: Kimden?\nHaluk: Nuray Hanım hepimize bahsediyor. Hastalarına çok bağlı.\nVeyra: Evet. Çok.\nHaluk: Biri sizi arıyor galiba.\nVeyra: (kısa) Arkadaşım.\nHaluk: İyi. İnsanın dışarıda birine tutunması iyidir. (kısa) Ama bazen bu tutunuşlar… geçmişle bugünü karıştırabilir.\nVeyra: Ben karıştırmıyorum.\nHaluk: Bundan emin misin?\nVeyra: (bir an) …Evet.\nHaluk: (hafifçe gülümser) Güzel."
+    "doc": "Sıla, Aysel'in refakatiyle çağrılır: \"haftalık görüşme.\"\n\nHaluk: Sıla Hanım. Bonsai'ye bakıyorsunuz.\nSıla: Ağaçlara bakmayı severim.\nHaluk: (gülümser) Gözlemci biri olduğunuzu duydum.\nSıla: Kimden?\nHaluk: Nuray Hanım hepimize bahsediyor. Hastalarına çok bağlı.\nSıla: Evet. Çok.\nHaluk: Biri sizi arıyor galiba.\nSıla: (kısa) Arkadaşım.\nHaluk: İyi. İnsanın dışarıda birine tutunması iyidir. (kısa) Ama bazen bu tutunuşlar… geçmişle bugünü karıştırabilir.\nSıla: Ben karıştırmıyorum.\nHaluk: Bundan emin misin?\nSıla: (bir an) …Evet.\nHaluk: (hafifçe gülümser) Güzel."
    },
    {
     "loc": "hhodasi",
@@ -1734,7 +1734,7 @@
     "kind": "doc",
     "mark": "cerceve",
     "title": "Çerçeve",
-    "doc": "Büyük, ahşap bir çerçeve; içinde bir onay belgesi:\n\n\"SÜKÛN PROTOKOLÜ — Onay: 12 Mart 2009.\"\n\nHaluk: (gözlerini Veyra'nın baktığı yere çevirerek) Beğendiniz mi? İlk büyük çalışmam.\nVeyra: (kendini toparlar) Eskiymiş.\nHaluk: Eski olan, her zaman değersiz olan değildir."
+    "doc": "Büyük, ahşap bir çerçeve; içinde bir onay belgesi:\n\n\"SÜKÛN PROTOKOLÜ — Onay: 12 Mart 2009.\"\n\nHaluk: (gözlerini Sıla'nın baktığı yere çevirerek) Beğendiniz mi? İlk büyük çalışmam.\nSıla: (kendini toparlar) Eskiymiş.\nHaluk: Eski olan, her zaman değersiz olan değildir."
    },
    {
     "loc": "hhodasi",
@@ -1768,7 +1768,7 @@
   "call": [
    {
     "s": 0,
-    "t": "Kael, bugün Başhekim'le konuştum."
+    "t": "Alp, bugün Başhekim'le konuştum."
    },
    {
     "s": 1,
@@ -1850,7 +1850,7 @@
    ]
   ],
   "intro": [
-   "13 Aralık. Bu bölümün yükü Kael'de. (Sakin bir gün; ENTER ile ilerle.)",
+   "13 Aralık. Bu bölümün yükü Alp'ta. (Sakin bir gün; ENTER ile ilerle.)",
    "13 Aralık, 10.00–18.00. Kalk (Oda 212), Başhekim odasında kasa: 12-03-09. (M: mekân)"
   ],
   "spawn": [
@@ -1865,8 +1865,8 @@
   ],
   "gates": {},
   "defter": "",
-  "defter_log": "13 Aralık — Sakin bir gün. Kael bir yerlere gitti; sesi çok uzaktı.",
-  "end": "Şafak, 72 saat dolduğu için işe yaramadı. Kael kendisini kurtaramayacağını anladı — ama üç ampulle K2'deki üç hastayı uyandırdı. Veyra'yı kurtaramamıştı; başkalarını kurtarmıştı.",
+  "defter_log": "13 Aralık — Sakin bir gün. Alp bir yerlere gitti; sesi çok uzaktı.",
+  "end": "Şafak, 72 saat dolduğu için işe yaramadı. Alp kendisini kurtaramayacağını anladı — ama üç ampulle K2'deki üç hastayı uyandırdı. Sıla'yı kurtaramamıştı; başkalarını kurtarmıştı.",
   "codes": {
    "kasa": {
     "n": 6,
@@ -1890,7 +1890,7 @@
     "kind": "doc",
     "mark": "uyan",
     "title": "Belirtiler ağırlaşıyor",
-    "doc": "Kael uyanamıyor; sesler uzaktan. Aysel odaya girer, kolundan tutar.\n\nAysel: Kael Bey, kalkmanız gerek.\nKael: (zorlukla) Kaç…\nAysel: On bir. Başhekim komite toplantısında. Şimdi.\n\n(Kamera çok salınır; ses filtresi ağır; hareket yavaş; etkileşim noktaları parlıyor; Defter her adımı otomatik yazıyor.)",
+    "doc": "Alp uyanamıyor; sesler uzaktan. Aysel odaya girer, kolundan tutar.\n\nAysel: Alp Bey, kalkmanız gerek.\nAlp: (zorlukla) Kaç…\nAysel: On bir. Başhekim komite toplantısında. Şimdi.\n\n(Kamera çok salınır; ses filtresi ağır; hareket yavaş; etkileşim noktaları parlıyor; Defter her adımı otomatik yazıyor.)",
     "col": [
      1.0,
      0.95,
@@ -1930,7 +1930,7 @@
     "mark": "cekmece",
     "flag": "f_cekmece",
     "title": "Çekmece",
-    "doc": "Nuray'ın anahtarlığındaki üçgen plaket deliğe oturur; döndürürsün. Çekmece açılır.\n\nİçinde:\n1. Dört ampul (cam, mavi etiket: \"ŞAFAK — içilir\").\n2. Onay Defteri: H.E.'nin elle yazdığı imzalı tüm onaylar: \"SS-0231, 0303, 0417, 0534 — H.E.\" Tarihler, mühürler.\n3. Bir fotoğraf: Haluk, bir grup genç doktor ile (2009). Arkasında: \"İlk grup.\"\n\nKael fotoğrafları çeker; Wi-Fi kısa süreli açık: yedekleme Ece'ye gönderilir.",
+    "doc": "Nuray'ın anahtarlığındaki üçgen plaket deliğe oturur; döndürürsün. Çekmece açılır.\n\nİçinde:\n1. Dört ampul (cam, mavi etiket: \"ŞAFAK — içilir\").\n2. Onay Defteri: H.E.'nin elle yazdığı imzalı tüm onaylar: \"SS-0231, 0303, 0417, 0534 — H.E.\" Tarihler, mühürler.\n3. Bir fotoğraf: Haluk, bir grup genç doktor ile (2009). Arkasında: \"İlk grup.\"\n\nAlp fotoğrafları çeker; Wi-Fi kısa süreli açık: yedekleme Ece'ye gönderilir.",
     "need": "f_kasa",
     "needm": "Önce kasayı aç.",
     "col": [
@@ -1953,7 +1953,7 @@
     "mark": "safak18",
     "flag": "f_icti",
     "title": "K2'de Şafak",
-    "doc": "Kael zor soluyarak gelir. Barış onu masaya oturtur.\n\nKael: Şafak. Ampul. (gösterir)\nBarış: (gözleri dolu) …Tamam.\nKael: İçmem gerek.\nBarış: Kael, ben sana söylemek zorundayım…\nKael: Sonra.\n\nKael ampulü içer. (Yalnızca göğüs kafesi, monitör, dalgalı yeşil çizgi; hiç acı yok.) Sessizlik. 30 saniye. Çizgi değişmez.\n\nBarış: (kısık) Etki başlamıyor.\nKael: Biraz sürer, değil mi?\nBarış: (sesi titrer) Kael. 72 saat geçti. Bir buçuk saat önce dolmuştu. Ben bir saat önce söyleyecektim… Başhemşire'nin tutuklanmasıyla… yetişemedim.\nKael: (çok yavaş, gülümseyerek) Biliyordum.\nBarış: Hayır…\nKael: Biliyordum. Ama denemem gerekiyordu.",
+    "doc": "Alp zor soluyarak gelir. Barış onu masaya oturtur.\n\nAlp: Şafak. Ampul. (gösterir)\nBarış: (gözleri dolu) …Tamam.\nAlp: İçmem gerek.\nBarış: Alp, ben sana söylemek zorundayım…\nAlp: Sonra.\n\nAlp ampulü içer. (Yalnızca göğüs kafesi, monitör, dalgalı yeşil çizgi; hiç acı yok.) Sessizlik. 30 saniye. Çizgi değişmez.\n\nBarış: (kısık) Etki başlamıyor.\nAlp: Biraz sürer, değil mi?\nBarış: (sesi titrer) Alp. 72 saat geçti. Bir buçuk saat önce dolmuştu. Ben bir saat önce söyleyecektim… Başhemşire'nin tutuklanmasıyla… yetişemedim.\nAlp: (çok yavaş, gülümseyerek) Biliyordum.\nBarış: Hayır…\nAlp: Biliyordum. Ama denemem gerekiyordu.",
     "need": "f_cekmece",
     "needm": "Önce ampulleri bul (Başhekim odası).",
     "col": [
@@ -1976,7 +1976,7 @@
     "mark": "uc",
     "flag": "f_ucampul",
     "title": "Üç ampul",
-    "doc": "Kael: Diğerleri.\nBarış: Ne diyorsun?\nKael: Şafak'ın üç ampulü daha var. Gözlem koğuşundakilerin üçü de…\nBarış: (bakar) R., B., M. Onlar daha erken. (hızla) Hâlâ zaman var.\n\nBarış, ampulleri üç hastaya tek tek verir. (Yalnızca: bir elin dudağa götürüşü, monitörlerin yeşil çizgileri ve ritmin yavaş yavaş düzene girişi.) Üç hasta gözlerini açar; biri mırıldanır: \"Neredeyim?\"\n\nBarış: Güvendesiniz. Ben buradayım.\n\nKael bir yatağın kenarına oturur ve uzun süre üç yüzü izler. Veyra'yı kurtaramamıştır; ama başkalarını kurtarmıştır.",
+    "doc": "Alp: Diğerleri.\nBarış: Ne diyorsun?\nAlp: Şafak'ın üç ampulü daha var. Gözlem koğuşundakilerin üçü de…\nBarış: (bakar) R., B., M. Onlar daha erken. (hızla) Hâlâ zaman var.\n\nBarış, ampulleri üç hastaya tek tek verir. (Yalnızca: bir elin dudağa götürüşü, monitörlerin yeşil çizgileri ve ritmin yavaş yavaş düzene girişi.) Üç hasta gözlerini açar; biri mırıldanır: \"Neredeyim?\"\n\nBarış: Güvendesiniz. Ben buradayım.\n\nAlp bir yatağın kenarına oturur ve uzun süre üç yüzü izler. Sıla'yı kurtaramamıştır; ama başkalarını kurtarmıştır.",
     "need": "f_icti",
     "needm": "Önce Şafak'ı dene.",
     "col": [
@@ -2051,7 +2051,7 @@
   "gates": {},
   "defter": "",
   "defter_log": "13 Aralık — Nehir'le konuştum. Orhan'ın bileğinde hiç üçgen yok. Kartpostalı Aysel'e bıraktım. Pencereden ağaca: Yarın görüşürüz.",
-  "end": "Haluk yakalandı; Nuray zaten alıkonmuştu. K2'deki üç hasta (R., B., M.) ve hastanedeki diğerleri güvendeydi.\nVeyra'nın son akşamında kartpostal Aysel'e geçti; Orhan'ın son cümlesi kaldı. Kael gece yarısı hastaneden çıktı: Aysel arka kapıyı açık bırakmıştı.",
+  "end": "Haluk yakalandı; Nuray zaten alıkonmuştu. K2'deki üç hasta (R., B., M.) ve hastanedeki diğerleri güvendeydi.\nSıla'nın son akşamında kartpostal Aysel'e geçti; Orhan'ın son cümlesi kaldı. Alp gece yarısı hastaneden çıktı: Aysel arka kapıyı açık bırakmıştı.",
   "spots": [
    {
     "loc": "giris",
@@ -2066,7 +2066,7 @@
     "kind": "doc",
     "mark": "yet",
     "title": "Hastane girişi",
-    "doc": "İl Sağlık Müdürlüğü denetim ekibi, savcılık görevlileri, bir ambulans. Ece, Kael'in fotoğraflarını önceden iletmiştir. Aysel, Hatice, Zeki, Barış, Cemal Bey koridorda sıra olmuş.\n\nDenetçi: Burada neler oluyor?\nEce: (öne çıkar) Size her şeyi göstereceğim.\n\nZeki: \"Dosyaları bir yıldır tek tek saklıyordum. Şimdi hepsi sizde.\"\nHatice: \"Tepsileri ben pişirdim, ben ifade vereceğim.\"\nAysel: \"Bana 'bilmemek bir yetenektir' demişlerdi. Yanılmışlar.\"\nRıfat: \"Ben kapıları açmaya başlıyorum.\""
+    "doc": "İl Sağlık Müdürlüğü denetim ekibi, savcılık görevlileri, bir ambulans. Ece, Alp'ın fotoğraflarını önceden iletmiştir. Aysel, Hatice, Zeki, Barış, Cemal Bey koridorda sıra olmuş.\n\nDenetçi: Burada neler oluyor?\nEce: (öne çıkar) Size her şeyi göstereceğim.\n\nZeki: \"Dosyaları bir yıldır tek tek saklıyordum. Şimdi hepsi sizde.\"\nHatice: \"Tepsileri ben pişirdim, ben ifade vereceğim.\"\nAysel: \"Bana 'bilmemek bir yetenektir' demişlerdi. Yanılmışlar.\"\nRıfat: \"Ben kapıları açmaya başlıyorum.\""
    },
    {
     "loc": "hhodasi",
@@ -2081,7 +2081,7 @@
     "kind": "doc",
     "mark": "haluk19",
     "title": "Haluk",
-    "doc": "Haluk oturmuş, çayını içiyor; kayıt cihazı hâlâ yeşil.\n\nHaluk: Sakin olun. Hastalar uyuyor.\nDenetçi: Prof. Dr. Haluk Erensoy?\nHaluk: Evet.\nDenetçi: Hakkınızda yasal işlem başlatıldı. Sizden bizimle gelmenizi rica ediyoruz.\nHaluk: (hafifçe gülümser) Siz kazandınız, Kael.\nKael: Ben bir şey kazanmadım.\nHaluk: (kısa sessizlik) …Biliyorum.\n\nEce, kayıt cihazını eline alır: \"Bu, her şeyin kaydı.\"\nHaluk, bonsai'nin yanında bir an durur:\nHaluk: Kimse bu ağaca su vermeyecek, değil mi?\nAysel: (kapı eşiğinden) Ben veririm, Hocam.\nHaluk: (başını eğer) …Teşekkür ederim."
+    "doc": "Haluk oturmuş, çayını içiyor; kayıt cihazı hâlâ yeşil.\n\nHaluk: Sakin olun. Hastalar uyuyor.\nDenetçi: Prof. Dr. Haluk Erensoy?\nHaluk: Evet.\nDenetçi: Hakkınızda yasal işlem başlatıldı. Sizden bizimle gelmenizi rica ediyoruz.\nHaluk: (hafifçe gülümser) Siz kazandınız, Alp.\nAlp: Ben bir şey kazanmadım.\nHaluk: (kısa sessizlik) …Biliyorum.\n\nEce, kayıt cihazını eline alır: \"Bu, her şeyin kaydı.\"\nHaluk, bonsai'nin yanında bir an durur:\nHaluk: Kimse bu ağaca su vermeyecek, değil mi?\nAysel: (kapı eşiğinden) Ben veririm, Hocam.\nHaluk: (başını eğer) …Teşekkür ederim."
    },
    {
     "loc": "k2",
@@ -2096,7 +2096,7 @@
     "kind": "doc",
     "mark": "k2b",
     "title": "K2 boşalıyor",
-    "doc": "Sağlık ekibi üç hastayı sedyelere alır; hepsi uyanık ve sakin. Barış yanlarında.\nNuray, kendi odasından bir görevlinin refakatinde geçer. Kael'e bakar:\n\nNuray: …Hocam ne dedi?\nKael: \"Kimse bu ağaca su vermeyecek.\"\nNuray: (yaş dolu) Yani… \"Teşekkür ederim\" demedi.\nKael: Hayır.\nNuray: (gülümser) Değişmemiş.\n\nOrhan, Kael'e bir kâğıt uzatır:\nOrhan: Gitmeden bir kez daha bileğine bak.\nKael: (bakar: △) Üçgen.\nOrhan: Üçgen gider. (kısa) Ama telefon da çalar."
+    "doc": "Sağlık ekibi üç hastayı sedyelere alır; hepsi uyanık ve sakin. Barış yanlarında.\nNuray, kendi odasından bir görevlinin refakatinde geçer. Alp'a bakar:\n\nNuray: …Hocam ne dedi?\nAlp: \"Kimse bu ağaca su vermeyecek.\"\nNuray: (yaş dolu) Yani… \"Teşekkür ederim\" demedi.\nAlp: Hayır.\nNuray: (gülümser) Değişmemiş.\n\nOrhan, Alp'a bir kâğıt uzatır:\nOrhan: Gitmeden bir kez daha bileğine bak.\nAlp: (bakar: △) Üçgen.\nOrhan: Üçgen gider. (kısa) Ama telefon da çalar."
    },
    {
     "loc": "giris",
@@ -2111,7 +2111,7 @@
     "kind": "doc",
     "mark": "cikis",
     "title": "Çıkış",
-    "doc": "Doktor (kamu): Sizi hastaneye götürmemiz gerek.\nKael: (zorlukla) Önce bir yere gitmem lazım.\nDoktor: Bu halde olamaz.\nAysel: (öne çıkar) Bırakın. Bir kez. Bir saat.\n\nAysel, Kael'e kendi paltosunu verir; cebinden kartpostalı çıkarır.\nAysel: Veyra bunu bana verdi. Son akşam. \"Çıkınca gelip alacağım\" dedi.\nKael: (kartpostalı elinde tutar; yüzü çözülür) Mavi Sayfa.\nAysel: Gitmenizi biliyorum. Ben… arka kapıyı açık bıraktım.\n\nKael bahçeye yürür. Bahçe kapısı, çeşme, ankesörlü telefonun gölgesi. Arka kapı gıcırdar. Önünde mezarlık yolu.",
+    "doc": "Doktor (kamu): Sizi hastaneye götürmemiz gerek.\nAlp: (zorlukla) Önce bir yere gitmem lazım.\nDoktor: Bu halde olamaz.\nAysel: (öne çıkar) Bırakın. Bir kez. Bir saat.\n\nAysel, Alp'a kendi paltosunu verir; cebinden kartpostalı çıkarır.\nAysel: Sıla bunu bana verdi. Son akşam. \"Çıkınca gelip alacağım\" dedi.\nAlp: (kartpostalı elinde tutar; yüzü çözülür) Mavi Sayfa.\nAysel: Gitmenizi biliyorum. Ben… arka kapıyı açık bıraktım.\n\nAlp bahçeye yürür. Bahçe kapısı, çeşme, ankesörlü telefonun gölgesi. Arka kapı gıcırdar. Önünde mezarlık yolu.",
     "need": "f_19",
     "needm": "Önce yetkililerle, Haluk'la ve K2'deki hastalarla ilgilen."
    },
@@ -2128,7 +2128,7 @@
     "kind": "doc",
     "mark": "nehir",
     "title": "Oda 214 — Nehir",
-    "doc": "Nehir: Telefonda neydi o, yine \"üç\" mü?\nVeyra: Dediğim gibi, kapatamadık. (gülümser) Kapatamıyoruz.\nNehir: Seni seviyor.\nVeyra: Biliyorum.\nNehir: Bu gece dolabın kapağını yine boyayacak mısın?\nVeyra: (kısa) Hayır. Bitti.\nNehir: Neyi bitirdin?\nVeyra: Bilmiyorum. Hissettim. (kısa) Sen iyi uyu.\nNehir: Sen de.\n\n(Veyra, Nehir'in omzuna elini koyar; ekranda ikisinin elleri, kamera yavaş.)"
+    "doc": "Nehir: Telefonda neydi o, yine \"üç\" mü?\nSıla: Dediğim gibi, kapatamadık. (gülümser) Kapatamıyoruz.\nNehir: Seni seviyor.\nSıla: Biliyorum.\nNehir: Bu gece dolabın kapağını yine boyayacak mısın?\nSıla: (kısa) Hayır. Bitti.\nNehir: Neyi bitirdin?\nSıla: Bilmiyorum. Hissettim. (kısa) Sen iyi uyu.\nNehir: Sen de.\n\n(Sıla, Nehir'in omzuna elini koyar; ekranda ikisinin elleri, kamera yavaş.)"
    },
    {
     "loc": "r214",
@@ -2143,7 +2143,7 @@
     "kind": "doc",
     "mark": "orhan",
     "title": "Gün salonu — Orhan",
-    "doc": "Orhan: Üçgen gelince geç kalmış olursun, kızım.\nVeyra: Henüz gelmedi.\nOrhan: Gelmeden gel. Bir kere gel.\nVeyra: (gülümser) Nereye?\nOrhan: Bileğime bak.\n\n(Orhan'ın bileğinde yalnızca bir halka işareti: ○. Orhan hep ○ olarak kalmış; çünkü kimse onu dinlemiyor.)\n\nVeyra: Sende hiç üçgen yok.\nOrhan: Beni kimse görmüyor. Onun için yaşıyorum."
+    "doc": "Orhan: Üçgen gelince geç kalmış olursun, kızım.\nSıla: Henüz gelmedi.\nOrhan: Gelmeden gel. Bir kere gel.\nSıla: (gülümser) Nereye?\nOrhan: Bileğime bak.\n\n(Orhan'ın bileğinde yalnızca bir halka işareti: ○. Orhan hep ○ olarak kalmış; çünkü kimse onu dinlemiyor.)\n\nSıla: Sende hiç üçgen yok.\nOrhan: Beni kimse görmüyor. Onun için yaşıyorum."
    },
    {
     "loc": "r214",
@@ -2158,7 +2158,7 @@
     "kind": "doc",
     "mark": "aysel19",
     "title": "Dinlenme köşesi — Aysel",
-    "doc": "Veyra: Aysel Hemşire.\nAysel: Efendim?\nVeyra: Bu kartpostalı bir yere saklar mısınız? (uzatır) \"Mavi Sayfa.\"\nAysel: Neden bana?\nVeyra: Çünkü siz yalan söylemiyorsunuz.\nAysel: (gözleri dolar) Ben hep söylüyorum.\nVeyra: Hayır. Ama söylemek istemiyorsunuz. O farklı bir şey.\nAysel: (kısa) …Saklarım.\nVeyra: Çıkınca gelip alacağım.\nAysel: (sessiz) Peki, kızım.\n\n(Aysel kartpostalı önlüğünün cebine koyar.)"
+    "doc": "Sıla: Aysel Hemşire.\nAysel: Efendim?\nSıla: Bu kartpostalı bir yere saklar mısınız? (uzatır) \"Mavi Sayfa.\"\nAysel: Neden bana?\nSıla: Çünkü siz yalan söylemiyorsunuz.\nAysel: (gözleri dolar) Ben hep söylüyorum.\nSıla: Hayır. Ama söylemek istemiyorsunuz. O farklı bir şey.\nAysel: (kısa) …Saklarım.\nSıla: Çıkınca gelip alacağım.\nAysel: (sessiz) Peki, kızım.\n\n(Aysel kartpostalı önlüğünün cebine koyar.)"
    },
    {
     "loc": "r214",
@@ -2174,7 +2174,7 @@
     "mark": "pencere19",
     "flag": "f_19",
     "title": "Pencere",
-    "doc": "Veyra pencereye yaklaşır; ağaç siyah, su deposu uzakta.\n\nVeyra: (ağaca) Yarın görüşürüz.\n\nIşık söner."
+    "doc": "Sıla pencereye yaklaşır; ağaç siyah, su deposu uzakta.\n\nSıla: (ağaca) Yarın görüşürüz.\n\nIşık söner."
    }
   ],
   "auto_gate": {}
@@ -2232,7 +2232,7 @@
    },
    {
     "loc": "mezarlik",
-    "t": "K-17 · VEYRA",
+    "t": "K-17 · SILA",
     "p": [
      1.5,
      0.5,
@@ -2243,7 +2243,7 @@
     "kind": "doc",
     "mark": "k17",
     "title": "K-17",
-    "doc": "Taş, diğerleri gibi numaralı; ama ince bir el, üzerine kurşun kalemle küçük bir köprü çizmiş: Defne'nin işareti. (Defne'nin taşı K-16 yanında.)\n\nKael: (kısık) Defne… Sen de buradasın.\n\nKael taşın önünde durur. Konuşmaz. Yaklaşık bir dakika. Ardından kartpostalı taşın üzerine bırakır:\nKael: Mavi Sayfa. Taşlıkoy. (kısa) Gelemedik."
+    "doc": "Taş, diğerleri gibi numaralı; ama ince bir el, üzerine kurşun kalemle küçük bir köprü çizmiş: Defne'nin işareti. (Defne'nin taşı K-16 yanında.)\n\nAlp: (kısık) Defne… Sen de buradasın.\n\nAlp taşın önünde durur. Konuşmaz. Yaklaşık bir dakika. Ardından kartpostalı taşın üzerine bırakır:\nAlp: Mavi Sayfa. Taşlıkoy. (kısa) Gelemedik."
    },
    {
     "loc": "koridor",
@@ -2258,7 +2258,7 @@
     "kind": "doc",
     "mark": "tel",
     "title": "02.10 — telefon çalıyor",
-    "doc": "Koridorun sonunda, boyası farklı duvarın yanındaki duvar telefonu çalar.\n\nVeyra: (durur) Telefon…\nNuray: (yumuşak) Çalan telefonlara cevap vermeyiz, Veyra'cığım. Gel.\nVeyra: Bir dakika.\nNuray: Veyra…\nVeyra: Bir dakika. (kısa) Lütfen.\nNuray bir an durur. Veyra'nın yüzüne bakar. Aysel bir adım geride.\nNuray: (çok alçak) Son bir kez.\n\nVeyra telefonu kaldırır.",
+    "doc": "Koridorun sonunda, boyası farklı duvarın yanındaki duvar telefonu çalar.\n\nSıla: (durur) Telefon…\nNuray: (yumuşak) Çalan telefonlara cevap vermeyiz, Sıla'cığım. Gel.\nSıla: Bir dakika.\nNuray: Sıla…\nSıla: Bir dakika. (kısa) Lütfen.\nNuray bir an durur. Sıla'nın yüzüne bakar. Aysel bir adım geride.\nNuray: (çok alçak) Son bir kez.\n\nSıla telefonu kaldırır.",
     "col": [
      1.0,
      0.8,
@@ -2270,11 +2270,11 @@
   "call": [
    {
     "s": 0,
-    "t": "Kael… Her şeyi çözdün mü?"
+    "t": "Alp… Her şeyi çözdün mü?"
    },
    {
     "s": 1,
-    "t": "Çözdüm Veyra. Her şey bitti. Artık kimse senin yaşadıklarını yaşamak zorunda kalmayacak."
+    "t": "Çözdüm Sıla. Her şey bitti. Artık kimse senin yaşadıklarını yaşamak zorunda kalmayacak."
    },
    {
     "s": 0,
@@ -2290,19 +2290,19 @@
    },
    {
     "s": 1,
-    "t": "Ama olmadı Veyra…"
+    "t": "Ama olmadı Sıla…"
    },
    {
     "s": 0,
-    "t": "Biliyorum Kael."
+    "t": "Biliyorum Alp."
    },
    {
     "s": 1,
-    "t": "Elveda Veyra."
+    "t": "Elveda Sıla."
    },
    {
     "s": 0,
-    "t": "Elveda Kael…"
+    "t": "Elveda Alp…"
    }
   ],
   "final_next": true,

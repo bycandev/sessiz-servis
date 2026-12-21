@@ -9,26 +9,26 @@
 ## 0. GENEL SİSTEMLER
 
 ### 0.1 Roller ve ağ
-- **İstemci A = Veyra (Yıl 0)**, **İstemci B = Kael (Yıl 1; Bölüm 1–4'te Yıl 0 hayatı).**
-- **Tek yönlü etki:** Veyra'nın eylemleri **dünya durumu bayrakları** (flags) olarak Kael'in dünyasına **anında** yansır. Kael'in eylemleri Veyra'nın dünyasını etkilemez.
+- **İstemci A = Sıla (Yıl 0)**, **İstemci B = Alp (Yıl 1; Bölüm 1–4'te Yıl 0 hayatı).**
+- **Tek yönlü etki:** Sıla'nın eylemleri **dünya durumu bayrakları** (flags) olarak Alp'ın dünyasına **anında** yansır. Alp'ın eylemleri Sıla'nın dünyasını etkilemez.
 - **Ses:** Oyun içi sesli sohbet. **Hat Noktası** dışında oyuncular **birbirini duyar** (normal sohbet). **Hat penceresi** sırasında ses **telefon filtresiyle** gider.
 - **Bilgi paylaşımı yok:** Defter, belge, ekran görüntüsü paylaşılmaz.
 
 ### 0.2 "Kum Sesi" (teknik uygulama)
 Serbest sesli sohbette içerik **algılanamaz.** Bu nedenle:
 - **Diyalog tekerleği** satırlarında "gelecek içeriği" olan seçenekler **kum sesiyle** kesilir (ses efekti + altyazıda bulanık kelimeler).
-- **"Söylemeye Çalış" düğmesi (yalnızca B):** Basılı tutulursa Kael'in sesi **3 sn** karşı tarafa **statik** olarak gider; bırakınca normale döner. Oyun anlatısında bu, Kael'in yasak şeyi söylemeye çalışmasıdır.
+- **"Söylemeye Çalış" düğmesi (yalnızca B):** Basılı tutulursa Alp'ın sesi **3 sn** karşı tarafa **statik** olarak gider; bırakınca normale döner. Oyun anlatısında bu, Alp'ın yasak şeyi söylemeye çalışmasıdır.
 - Önerilen: Hat Noktası'nda **bas-konuş (push-to-talk)**; aksi hâlde oyuncular serbest konuşabilir ama oyun **kritik gelecek bilgisini hiçbir arayüzde göstermez.**
 
 ### 0.3 Dünya durumu bayrakları (örnek; tam liste H2'de)
 | Bayrak | Anlamı | Kim tetikler | Kim görür |
 |---|---|---|---|
 | `F_KARTPOSTAL_TAM` | Kartpostalın silik kısmı tamamlandı | Ortak (B1) | Her ikisi |
-| `F_KARO_56` | Veyra karo sayısını bildirdi | A | B (hesap açılır) |
+| `F_KARO_56` | Sıla karo sayısını bildirdi | A | B (hesap açılır) |
 | `F_NOT1_KONDU` | Not-1 yerleştirildi | A (4.1) | B (dolapta bulunur, 9B) |
 | `F_DOLAP_ACIK` | Üç Düğme çözüldü | B | Her ikisi |
 | `F_MANDAL_GEVSEK` | Balkon mandalı gevşedi | A (16.2) | B (H2) |
-| `F_KASA_TARIH` | Veyra çerçeve tarihini ezberledi | A (17.2) | B |
+| `F_KASA_TARIH` | Sıla çerçeve tarihini ezberledi | A (17.2) | B |
 | `F_HAT_AKTIF` | Hat penceresi (02.10–03.40) açık | Sistem | Her ikisi |
 
 ### 0.4 Kimlik şeması
@@ -40,7 +40,7 @@ Serbest sesli sohbette içerik **algılanamaz.** Bu nedenle:
 | `PZL_nn` | Bulmaca | PZL_02 (Adım ve Plan) |
 | `DOC_...` | Belge | DOC_MINE_TABURCU |
 | `PRP_...` | Prop | PRP_KARTPOSTAL |
-| `CHR_...` | Karakter | CHR_VEYRA |
+| `CHR_...` | Karakter | CHR_SILA |
 | `ENV_...` | Mekân | ENV_ODA214_Y0 |
 | `SFX_/MUS_/VFX_/UI_` | Ses/Müzik/Efekt/Arayüz | SFX_TEKERLEK |
 
@@ -58,18 +58,18 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 # BÖLÜM 1 — "ÇAY SOĞUMADAN"
 
 ### SCN_01_01 — Pencerenin Önü
-- **Mekân:** ENV_ODA214_Y0 · **Zaman:** Ekim 1. hafta, 07.10 · **Oyuncu:** A (Veyra) · B: Kael'in dairesi (SCN_01_05 öncesi serbest keşif)
-- **Karakter:** Veyra, Nehir
+- **Mekân:** ENV_ODA214_Y0 · **Zaman:** Ekim 1. hafta, 07.10 · **Oyuncu:** A (Sıla) · B: Alp'ın dairesi (SCN_01_05 öncesi serbest keşif)
+- **Karakter:** Sıla, Nehir
 - **Akış:** Uyanış, öğretici; pencere, çekmece (kartpostal), takvim, defter; Nehir ile kısa diyalog; kahvaltı görevi.
 - **Diyalog:** C1 §1.1. *"Yine ağacla konuşuyorsun." / "Cevap vermiyor ama dinliyor."*
 - **Etkileşim:** Pencere, çekmece→PRP_KARTPOSTAL, takvim, defter.
 - **Görev:** QST_01_01 "Kahvaltıya git."
-- **Varlık:** CHR_VEYRA, CHR_NEHIR, ENV_ODA214_Y0, PRP_KARTPOSTAL, PRP_DEFTER_VEYRA, ağaç+su deposu manzarası (matte).
+- **Varlık:** CHR_SILA, CHR_NEHIR, ENV_ODA214_Y0, PRP_KARTPOSTAL, PRP_DEFTER_SILA, ağaç+su deposu manzarası (matte).
 - **Ses/Görsel:** Havalandırma, kuş, uzak bardak; **floresan kapalı, doğal ışık.** Müzik yok.
 
 ### SCN_01_02 — Küçük Kâğıt Bardak
 - **Mekân:** ENV_HEMSIRE_ISTASYON_Y0 · 08.00 · A
-- **Karakter:** Veyra, Nuray, Meltem
+- **Karakter:** Sıla, Nuray, Meltem
 - **Akış:** İlaç saati; Nuray sıcak; anahtarlığın üçgen plaketi **göze çarpmaz** (yakın çekim 1 sn).
 - **Diyalog:** C1 §1.2. *"Burada herkes seni çok seviyor, bilirsin."*
 - **Etkileşim:** İlacı içme; Nuray'ın cebine bakma (opsiyonel).
@@ -78,7 +78,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_01_03 — Gün Salonu (Defne ve Orhan)
 - **Mekân:** ENV_GUN_SALONU_Y0 · 09.30 · A
-- **Karakter:** Veyra, Defne, Orhan, Nehir
+- **Karakter:** Sıla, Defne, Orhan, Nehir
 - **Akış:** Defne köprü çizer; Orhan üç sembolü çizer; şiir.
 - **Diyalog:** C1 §1.3. *"Halka bekler, çizgi izler, üçgen gider."*
 - **Etkileşim:** Orhan'ın kâğıdı→Defter'e üç sembol; Defne ile "ev çizme" mini aktivitesi.
@@ -87,27 +87,27 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_01_04 — Terapi: "Bugün neyi fark ettin?"
 - **Mekân:** ENV_TERAPI_Y0 · 11.00 · A
-- **Karakter:** Veyra, Dr. Ece
-- **Akış:** Ece sorar; Veyra saat ileri gidiyor der; "Yazma."
+- **Karakter:** Sıla, Dr. Ece
+- **Akış:** Ece sorar; Sıla saat ileri gidiyor der; "Yazma."
 - **Diyalog:** C1 §1.4.
 - **Etkileşim:** Konuşma seçenekleri (güven göstergesi etkilenmez).
 - **Varlık:** CHR_ECE, bitki, kapalı pencere.
 - **Ses/Görsel:** Sessiz oda; yankısız.
 
 ### SCN_01_05 — İlk Telefon (Mavi … Sayfa) · PZL_01
-- **Mekân:** ENV_KOSE_Y0 (A) / ENV_KAEL_DAIRE (B) · 17.00 · **A + B**
-- **Karakter:** Veyra, Kael
+- **Mekân:** ENV_KOSE_Y0 (A) / ENV_ALP_DAIRE (B) · 17.00 · **A + B**
+- **Karakter:** Sıla, Alp
 - **Akış:** Normal telefon; kartpostal tarif; kitabevi adayları; çözüm **Mavi Sayfa — Taşlıkoy.**
 - **Diyalog:** C1 §1.5, F §T1. *"Kartpostal var. Yarısı silinmiş…"*
 - **Etkileşim:** A: kartpostal yakın inceleme (tarif UI'sı yok; ses). B: harita + dört aday kart.
 - **Görev:** QST_01_02 (O) "Kitapçıyı bul."
 - **Ödül:** `F_KARTPOSTAL_TAM`.
-- **Varlık:** PRP_KARTPOSTAL (iki varyant: silik/tam), UI_HARITA_B, ENV_KAEL_DAIRE.
+- **Varlık:** PRP_KARTPOSTAL (iki varyant: silik/tam), UI_HARITA_B, ENV_ALP_DAIRE.
 - **Ses/Görsel:** Telefon sesi sıcak; B'de çay bardağı.
 
 ### SCN_01_06 — Gece 02.10
 - **Mekân:** ENV_ODA214_Y0 → koridor · gece · A
-- **Karakter:** Veyra
+- **Karakter:** Sıla
 - **Akış:** Uykusuzluk; tekerlek sesi; Dinle mekaniği ilk kez.
 - **Etkileşim:** Kapıya yaklaş, Dinle.
 - **Görev:** QST_01_03 "Sesi dinle."
@@ -120,7 +120,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_02_01 — Boş Sandalye
 - **Mekân:** ENV_YEMEKHANE_Y0, ENV_ODA216_Y0 · 08.00 · A
-- **Karakter:** Veyra, Nehir, Meltem
+- **Karakter:** Sıla, Nehir, Meltem
 - **Akış:** Defne yok; Meltem "nakledildi"; 216 yeni çarşaf.
 - **Diyalog:** C1 §2.1.
 - **Etkileşim:** 216'daki köprü çizimi (duvar), çöp sepeti.
@@ -129,7 +129,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_02_02 — Çelişki
 - **Mekân:** ENV_HEMSIRE_ISTASYON_Y0 · öğleden sonra · A
-- **Karakter:** Veyra, Nuray, Aysel
+- **Karakter:** Sıla, Nuray, Aysel
 - **Akış:** İkinci soru; Aysel "…Defne diye biri…" duraksar; Nuray "Sen karıştırmış olabilirsin."
 - **Diyalog:** C1 §2.2. Diyalog seçenekleri: [Israr et] [Sessiz kal] [Konuyu değiştir].
 - **Varlık:** CHR_AYSEL.
@@ -137,15 +137,15 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_02_03 — Orhan'ın Cevabı
 - **Mekân:** ENV_GUN_SALONU_Y0 · A
-- **Karakter:** Veyra, Orhan
-- **Akış:** "Bileğine bak"; Veyra yapışkanı görür (○); △ parçası ipucu.
+- **Karakter:** Sıla, Orhan
+- **Akış:** "Bileğine bak"; Sıla yapışkanı görür (○); △ parçası ipucu.
 - **Diyalog:** C1 §2.3.
 - **Etkileşim:** Bileklik kaldır.
 - **Varlık:** PRP_BILEKLIK, PRP_YAPISKAN_O/-/Δ.
 
 ### SCN_02_04 — Arşiv Koridoru (Dinleme)
 - **Mekân:** ENV_ARSIV_KORIDOR_Y0 · 18.20 · A
-- **Karakter:** Nuray, Barış, Zeki (ses); Veyra
+- **Karakter:** Nuray, Barış, Zeki (ses); Sıla
 - **Akış:** Gizlenme + Dinle; kelimeler: "ilk grup", "yedi dosya", "perşembe", "Sükûn", "onay"; Zeki'nin kartı düşer ("ZK-3").
 - **Diyalog:** C1 §2.4.
 - **Etkileşim:** Dinleme çubuğu; gizlenme (raf arası).
@@ -159,9 +159,9 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 - **Akış:** Nuray mavi etiketli kolileri 3-B'ye taşır.
 - **Varlık:** PRP_KOLI_MAVI, ENV_3B_KAPI.
 
-### SCN_02_06 — Kael'in Dışarıdaki Araştırması
+### SCN_02_06 — Alp'ın Dışarıdaki Araştırması
 - **Mekân:** ENV_IMAR_ARSIV · gündüz · B
-- **Karakter:** Kael
+- **Karakter:** Alp
 - **Akış:** Ruhsat, plan, gece vardiyası ilanları.
 - **Etkileşim:** Raf tarama; plan masası; internet ekranı.
 - **Görev:** QST_02_02 (B) "Ruhsat ve planı bul."
@@ -174,7 +174,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 - **Diyalog:** C1 §2.7. *"Ben böyle yazmadım."*
 - **Etkileşim:** Dosyayı aç.
 - **Görev:** QST_02_03 "Dosyana bak."
-- **Varlık:** DOC_DOSYA_VEYRA.
+- **Varlık:** DOC_DOSYA_SILA.
 
 ### SCN_02_08 — Telefon: "Kırmızı çay"
 - **Mekân:** köşe · 17.00 · **A + B**
@@ -205,7 +205,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_03_04 — Gece Sesi (Sessiz Servis)
 - **Mekân:** 2. kat koridoru · 02.10 · A
-- **Karakter:** Veyra, Nehir, Aysel, Nuray, hasta (△)
+- **Karakter:** Sıla, Nehir, Aysel, Nuray, hasta (△)
 - **Akış:** Kapı aralığından araba geçer; "Servis sessiz olsun."
 - **Diyalog:** C1 §3.4.
 - **Varlık:** PRP_ARABA_SESSIZ_SERVIS, CHR_HASTA_FIGURAN.
@@ -227,7 +227,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_03_08 — Yapışkan
 - **Mekân:** ENV_ODA214_Y0 · sabah
-- **Akış:** Veyra'nın yapışkanı "—".
+- **Akış:** Sıla'nın yapışkanı "—".
 
 ### SCN_03_09 — Telefon: "Bu aralar sesin farklı"
 - **Diyalog:** F §T5.
@@ -263,8 +263,8 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 - **Diyalog:** C1 §4.5.
 - **Etkileşim:** Oda dolaşımı; dolap arka tahtasına **dokunulamaz.**
 
-### SCN_04_06 — Telefon (Kael bekler)
-- **Mekân:** ENV_KAEL_DAIRE · 17.00–18.15 · B
+### SCN_04_06 — Telefon (Alp bekler)
+- **Mekân:** ENV_ALP_DAIRE · 17.00–18.15 · B
 - **Akış:** 75 dk **gerçek zamanlı sıkıştırılmış** bekleme (~2 dk oyun süresi); telefon çalar.
 - **Diyalog:** F §K1.
 - **Varlık:** UI_BEKLEME_SAAT.
@@ -279,25 +279,25 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 # BÖLÜM 5 — "SON GÖRÜLME"
 
 ### SCN_05_01 — Bir Yıl Sonra
-- **Mekân:** ENV_KAEL_DAIRE · sabah · B
+- **Mekân:** ENV_ALP_DAIRE · sabah · B
 - **Akış:** İki fincan; mesaj geçmişi; takvim; çekmece (otobüs bileti).
 - **Diyalog:** C2 §5.1.
 - **Varlık:** PRP_FINCAN_IKI, UI_TELEFON_ESKI_MESAJ.
 
-### SCN_05_02 — Veyra'nın Aynı Günü · QST_05_01
+### SCN_05_02 — Sıla'nın Aynı Günü · QST_05_01
 - **Mekân:** ENV_ODA209_Y0 · 3 Kasım · A
 - **Akış:** Mine'nin izi: radyatör altında △ ve "17.9".
 - **Ödül:** Defter: Mine — 17 Eylül — △.
 
 ### SCN_05_03 — Mesaj · "Mesajın İzi"
-- **Mekân:** Kael'in yatak odası · 11 Kasım 02.10 · B
+- **Mekân:** Alp'ın yatak odası · 11 Kasım 02.10 · B
 - **Akış:** Mesaj; "Kırmızı çay?" cevapsız; numara kullanılmıyor.
 - **Diyalog:** C2 §5.3. Mesaj metni: *"Beni gerçekten tanıdığını düşünüyorsan…"*
 - **Varlık:** UI_MESAJ_EKRAN, profil fotoğrafı: boş çerçeve.
 
 ### SCN_05_04 — İki Gün
 - **Mekân:** ENV_IMAR_ARSIV · B
-- **Karakter:** Kael, Tuna
+- **Karakter:** Alp, Tuna
 - **Akış:** Haber kupürü: ağaç + su deposu arka planda.
 
 ### SCN_05_05 — İki Ekran
@@ -309,14 +309,14 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 # BÖLÜM 6 — "ALO?"
 
 ### SCN_06_01 — "Alo?"
-- **Mekân:** ENV_KOSE_Y0 / ENV_KAEL_DAIRE · **A + B**
+- **Mekân:** ENV_KOSE_Y0 / ENV_ALP_DAIRE · **A + B**
 - **Diyalog:** F §H1. **Kum Sesi ilk kullanım.**
 - **Etkileşim:** B: diyalog tekerleği [Gerçeği söyle][Yalanla değiştir][Sessiz kal].
 
 ### SCN_06_02 — Doğrulama: Kırmızı Çay
 - **Diyalog:** F §H1.
 
-### SCN_06_03 — Veyra'nın Anlattıkları
+### SCN_06_03 — Sıla'nın Anlattıkları
 - **Etkileşim:** B soru seçer; Defter girişleri iki taraf.
 
 ### SCN_06_04 — Sessiz Saat
@@ -324,7 +324,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 - **Varlık:** UI_HAT_SAAT, VFX_TIK.
 
 ### SCN_06_05 — Karar
-- **Mekân:** Kael'in yatak odası · B
+- **Mekân:** Alp'ın yatak odası · B
 - **Akış:** "Gitmek / Gitmemek" seçeneği (sonuç sabit).
 
 ---
@@ -336,12 +336,12 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 - **Akış:** Ağaç, su deposu, ankesörlü telefon (bantlı).
 
 ### SCN_07_02 — Resepsiyon
-- **Karakter:** Kael, Gül
+- **Karakter:** Alp, Gül
 - **Diyalog:** C2 §7.2.
 - **Varlık:** CHR_GUL, ENV_RESEPSIYON_Y1.
 
 ### SCN_07_03 — Nuray (Yumuşak Duvar)
-- **Karakter:** Kael, Nuray, Rıfat
+- **Karakter:** Alp, Nuray, Rıfat
 - **Diyalog:** C2 §7.3. *"Bazen insanlar planlarını biz bile bilmeden değiştirir."*
 - **Etkileşim:** Nuray'ın bakışını takip (şiddetsiz gerilim).
 
@@ -358,7 +358,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 # BÖLÜM 8 — "ODA 212"
 
 ### SCN_08_00 — Anlatısal Atlama
-- **Akış:** Kalem + form başlığı "Yatış ve gözlem"; siyah ekran; yazı: *Kael bir süreliğine kalacaktır.*
+- **Akış:** Kalem + form başlığı "Yatış ve gözlem"; siyah ekran; yazı: *Alp bir süreliğine kalacaktır.*
 - **Not:** **Gerçek yöntem gösterilmez.**
 
 ### SCN_08_01 — Karşılama (Haluk)
@@ -368,11 +368,11 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_08_02 — Oda 212 ve İlaç
 - **Mekân:** ENV_ODA212_Y1
-- **Karakter:** Kael, Nuray
+- **Karakter:** Alp, Nuray
 - **Etkileşim:** Saksı, pencere, bileklik.
 
 ### SCN_08_03 — 214
-- **Karakter:** Kael, Aysel
+- **Karakter:** Alp, Aysel
 - **Diyalog:** C2 §8.3.
 - **Varlık:** DOC_BAKIMDA_KAGIT.
 
@@ -380,13 +380,13 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 - **Diyalog:** C2 §8.4. *"Telefon sesi gibi birisi."*
 
 ### SCN_08_05 — Mutfak
-- **Karakter:** Kael, Hatice
+- **Karakter:** Alp, Hatice
 - **Diyalog:** C2 §8.5.
 - **Varlık:** CHR_HATICE, ENV_MUTFAK_Y1.
 
 ### SCN_08_06 — Dinlenme Köşesi (Y1)
 - **Mekân:** ENV_KOSE_Y1
-- **Akış:** Kesik kablo, boş priz; Kael elini geçirince ışık "tık."
+- **Akış:** Kesik kablo, boş priz; Alp elini geçirince ışık "tık."
 - **Ödül:** Defter: Hat Noktası.
 
 ### SCN_08_07 — H3: Aynı Köşe
@@ -408,7 +408,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 - **Akış:** A düğmeleri ezberler (40 sn, Zeki'den saklanır); B şiiri uygular; **H4**.
 - **Çözüm:** orta → sağ → sol.
 - **Ödül:** DOC_SERVIS_CIZELGE; `F_DOLAP_ACIK`.
-- **Varlık:** PRP_DOLAP_PLAKA_3DUGME (iki varyant), DOC_SERVIS_CIZELGE (Mine, Defne, "Veyra — 14 Aralık").
+- **Varlık:** PRP_DOLAP_PLAKA_3DUGME (iki varyant), DOC_SERVIS_CIZELGE (Mine, Defne, "Sıla — 14 Aralık").
 - **Not:** B'nin "Söylemeye Çalış" düğmesi bu sahnede aktif.
 
 ### SCN_09B — Saatin Arkası · PZL_05
@@ -434,7 +434,7 @@ Yürü, bak, **Etkileşim (E)**, **Dinle (basılı tut)**, **Defter (Tab)**, **T
 
 ### SCN_10_02 — Mine'nin İki Günü · PZL_07
 - **Mekân:** ENV_ARSIV_Y1 (B) / Defter (A) · **A + B**
-- **Akış:** Taburcu formu (18 Eylül) vs indeks (17 Eylül) vs Veyra gözlemi.
+- **Akış:** Taburcu formu (18 Eylül) vs indeks (17 Eylül) vs Sıla gözlemi.
 - **Ödül:** DOC_MINE_TABURCU, DOC_MINE_INDEKS.
 
 ### SCN_10_03 — Ece'yi İzlemek

@@ -2,14 +2,14 @@
 
 ## Tür ve amaç
 
-Psikolojik gerilim ve gizem; birinci şahıs keşif, belge inceleme ve iki oyunculu iş birliği. Veyra geçmiş zaman diliminde ipuçlarını bırakır; Kael bir yıl sonrasında bunları bulup yorumlar. İletişim kurmaları hikâyenin merkezindeki telefon hattı üzerinden gerçekleşir.
+Psikolojik gerilim ve gizem; birinci şahıs keşif, belge inceleme ve iki oyunculu iş birliği. Sıla geçmiş zaman diliminde ipuçlarını bırakır; Alp bir yıl sonrasında bunları bulup yorumlar. İletişim kurmaları hikâyenin merkezindeki telefon hattı üzerinden gerçekleşir.
 
 ## Ana oyun döngüsü
 
 1. Mekânı keşfet ve nesneleri incele.
-2. Veyra'nın zamanında gözlemle, ayrıntıyı veya bilgiyi akılda tut.
+2. Sıla'nın zamanında gözlemle, ayrıntıyı veya bilgiyi akılda tut.
 3. Hat görüşmesinde bilgiyi anlat; oyuncu kanalıyla gerekiyorsa oyun dışı iletişim kur.
-4. Kael'in zamanında belge, not veya mekân üzerinden bilgiyi doğrula.
+4. Alp'ın zamanında belge, not veya mekân üzerinden bilgiyi doğrula.
 5. Bulmacayı ve görev koşullarını tamamlayarak yeni etkileşimleri aç.
 
 Bilgi otomatik aktarılmaz; oyuncular anlatmalı ve doğrulamalıdır. Tek oyunculu test modu R ile rol değiştirebilir.
@@ -34,8 +34,8 @@ Projenin güncel kapsamı `docs/DURUM.md` içinde kayıtlıdır. Mevcut dilim ko
 
 ## Çok oyunculu roller
 
-- Veyra: sunucu, Yıl 0
-- Kael: istemci, Yıl 1
+- Sıla: sunucu, Yıl 0
+- Alp: istemci, Yıl 1
 - Taşıma: Godot ENet; varsayılan UDP portu 24680
 - Telefon konuşması hikâye içidir. T tuşundaki yazışma oyuncular arasındadır ve hikâyeden ayrıdır.
 

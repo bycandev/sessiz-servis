@@ -284,7 +284,7 @@ func build() -> void:
 	drawer_node = prop("vintage_wooden_drawer_01", Vector3(-2.0, 0.0, -11.6), 0.0)
 	prop("industrial_storage_cart", Vector3(3.2, 0.0, -3.2), 20.0)
 
-	# masa: Kael'in notu burada
+	# masa: Alp'ın notu burada
 	var desk := prop("metal_office_desk", Vector3(-2.4, 0.0, -6.8), 90.0)
 	prop("painted_wooden_chair_01", Vector3(-1.5, 0.0, -6.6), -80.0)
 	prop("desk_lamp_arm_01", Vector3(-2.5, 0.75, -7.4), 90.0, 1.0, false)

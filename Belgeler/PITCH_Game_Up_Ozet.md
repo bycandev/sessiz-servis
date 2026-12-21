@@ -1,5 +1,4 @@
 # SESSİZ SERVİS
-### *The Other End of Yesterday*
 
 **İki kişilik, hikâye odaklı 3D psikolojik gerilim ve gizem oyunu**
 
@@ -9,15 +8,15 @@
 Aynı hastanenin iki farklı zamanında bulunan iki insan, yalnızca bir telefon hattıyla birbirine yardım ederek bir ölümün ardındaki sırrı çözmeye çalışır. Ama ikisi de birbirini hiç yüz yüze göremeyecektir.
 
 ## Kısa tanıtım (30 saniye)
-Veyra, bir psikiyatri hastanesinde tedavi görürken çevresindeki tuhaflıkları fark eder. Bir yıl sonra Kael, Veyra'nın ölümünün ardındaki gerçeği öğrenmek için aynı hastaneye gelir. Veyra geçmişte, Kael gelecektedir. Hastane aynıdır; ama zaman farklıdır. Aralarındaki tek bağ, her gece 02.10 ile 03.40 arasında açılan açıklanamaz bir telefon hattıdır. İki oyuncu, hattan sözle aktardıkları bilgilerle, iki zamanda birden bulmaca çözer ve hastanenin gizli düzenini ortaya çıkarır.
+Sıla, bir psikiyatri hastanesinde tedavi görürken çevresindeki tuhaflıkları fark eder. Bir yıl sonra Alp, Sıla'nın ölümünün ardındaki gerçeği öğrenmek için aynı hastaneye gelir. Sıla geçmişte, Alp gelecektedir. Hastane aynıdır; ama zaman farklıdır. Aralarındaki tek bağ, her gece 02.10 ile 03.40 arasında açılan açıklanamaz bir telefon hattıdır. İki oyuncu, hattan sözle aktardıkları bilgilerle, iki zamanda birden bulmaca çözer ve hastanenin gizli düzenini ortaya çıkarır.
 
 ## Oyun fikri
 **Temel soru:** Bir insan, hiç yüz yüze görüşemediği birini ne kadar iyi tanıyabilir?
 
-- **İki oyuncu, iki zaman:** Biri Veyra'yı (geçmiş), diğeri Kael'i (gelecek) oynar. Aynı mekânı farklı zamanda keşfederler.
+- **İki oyuncu, iki zaman:** Biri Sıla'yı (geçmiş), diğeri Alp'ı (gelecek) oynar. Aynı mekânı farklı zamanda keşfederler.
 - **Bilgi sözle aktarılır:** Her oyuncu belgeyi yalnızca kendi ekranında görür. Diğerine tarif etmek zorundadır. Ortak ekran, kopyalama ya da fotoğraf gönderme yoktur.
-- **Geçmişin eylemi geleceği değiştirir:** Veyra'nın geçmişte gevşettiği bir mandal, bıraktığı bir not, ezberlediği bir tarih, Kael'in zamanında somut bir kapıyı açar.
-- **Hat'ın kuralları vardır:** Yalnızca gece "sessiz saat"te açılır. Yalnızca belirli noktalarda çalışır. Veyra kendi geleceğini öğrenemez; Kael söylemek istediğinde hat parazitlenir.
+- **Geçmişin eylemi geleceği değiştirir:** Sıla'nın geçmişte gevşettiği bir mandal, bıraktığı bir not, ezberlediği bir tarih, Alp'ın zamanında somut bir kapıyı açar.
+- **Hat'ın kuralları vardır:** Yalnızca gece "sessiz saat"te açılır. Yalnızca belirli noktalarda çalışır. Sıla kendi geleceğini öğrenemez; Alp söylemek istediğinde hat parazitlenir.
 
 ## Oynanış
 | | |
@@ -30,7 +29,7 @@ Veyra, bir psikiyatri hastanesinde tedavi görürken çevresindeki tuhaflıklar�
 | **Tahmini süre** | ~12–16 saat (2 kişi) |
 
 ## Hikâye (spoiler'sız)
-Veyra çevresini gözlemleyen, az konuşan, sakin biridir. Dış dünyada onu bekleyen tek şey Kael'in sesidir. Kael, hastaneye ilk gittiğinde "dosya kapalı" yanıtını alır. Hat, onu sadece cevaplara değil, kendi aklından şüphe etmeye de götürür. Başhekimin sakin baskısı, başhemşirenin şefkatli maskesi, kapalı kapılar ve hep aynı saatte duyulan bir tekerlek sesi oyunu yavaş yavaş sıkıştırır.
+Sıla çevresini gözlemleyen, az konuşan, sakin biridir. Dış dünyada onu bekleyen tek şey Alp'ın sesidir. Alp, hastaneye ilk gittiğinde "dosya kapalı" yanıtını alır. Hat, onu sadece cevaplara değil, kendi aklından şüphe etmeye de götürür. Başhekimin sakin baskısı, başhemşirenin şefkatli maskesi, kapalı kapılar ve hep aynı saatte duyulan bir tekerlek sesi oyunu yavaş yavaş sıkıştırır.
 
 *(Jüri için, spoiler içeren sürüm ayrı bir ek belgede hazırdır: A_Hikaye_Ozeti.md.)*
 
@@ -64,7 +63,7 @@ Altyazı, renk körlüğü uyumlu bulmacalar (şekil + renk + ses), "belirtileri
 ## Kapsam ve mevcut durum
 - Tam senaryo, karakter dosyaları, bulmaca tasarımı, telefon diyalogları ve sahne bazlı geliştirici dosyası **hazırdır.**
 - Oyun 20 bölüm + final olarak planlanmıştır.
-- **Önerilen ilk üretim hedefi:** Bölüm 1–4'ü kapsayan oynanabilir dikey dilim (Veyra + Kael Yıl 0) ve ilk Hat çağrısı (Bölüm 6).
+- **Önerilen ilk üretim hedefi:** Bölüm 1–4'ü kapsayan oynanabilir dikey dilim (Sıla + Alp Yıl 0) ve ilk Hat çağrısı (Bölüm 6).
 
 ## Ekip ve ihtiyaçlar *(doldurulacak)*
 - **Ekip:** [isimler ve roller]

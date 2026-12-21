@@ -4,24 +4,24 @@ Her dosya: Kişilik · Geçmiş · Motivasyon · Korku · İlişkiler · Hikâye
 
 ---
 
-## 1. VEYRA — (Yıl 0, ~26 yaş)
+## 1. SILA — (Yıl 0, ~26 yaş)
 
 **Kişilik.** Sakin, gözlemci, içine kapanık; mizahı kuru ve ince. Küçük ayrıntıları fark eder (bir çalışanın ayakkabısının eskimişliği, bir tarihin üstünden geçen kalem). Güveni yavaş verir, verdiğinde sadıktır. Kırılgandır ama zayıf değildir.
 
-**Geçmiş.** Annesi Veyra gençken ölmüştür; babası yurt dışındadır, ziyaret etmez ve mektuplar seyrelmiştir. Birkaç yıldır dalgalı bir ruhsal sağlık dönemi geçirmiş, hastaneye "dinlenme ve izlenme" amacıyla yatmıştır. Hastalığı onu tehlikeli yapmaz; tam tersine, dikkatini yoğunlaştırır. İnternetteki bir kitap/müzik topluluğunda Kael ile tanışmıştır.
+**Geçmiş.** Annesi Sıla gençken ölmüştür; babası yurt dışındadır, ziyaret etmez ve mektuplar seyrelmiştir. Birkaç yıldır dalgalı bir ruhsal sağlık dönemi geçirmiş, hastaneye "dinlenme ve izlenme" amacıyla yatmıştır. Hastalığı onu tehlikeli yapmaz; tam tersine, dikkatini yoğunlaştırır. İnternetteki bir kitap/müzik topluluğunda Alp ile tanışmıştır.
 
-**Motivasyon.** Çıkmak; Kael ile ilk kez yüz yüze gelmek; sahil kasabasında çay içmek. Sonra: "burada olanlar neden saklanıyor?" sorusunun cevabı.
+**Motivasyon.** Çıkmak; Alp ile ilk kez yüz yüze gelmek; sahil kasabasında çay içmek. Sonra: "burada olanlar neden saklanıyor?" sorusunun cevabı.
 
 **Korkular.** Unutulmak; kimsenin onu aramayacağı bir yerde kaybolmak; anlatırsa "hastalığına yorulacak" olmak.
 
 **İlişkiler.**
-- *Kael:* en güvenli insan. Onunla daha rahat ve ara sıra neşelidir.
+- *Alp:* en güvenli insan. Onunla daha rahat ve ara sıra neşelidir.
 - *Nehir (oda arkadaşı):* kardeş gibi; birbirini kollarlar.
-- *Defne:* ilk gerçek arkadaşı; kayboluşu Veyra'yı harekete geçirir.
+- *Defne:* ilk gerçek arkadaşı; kayboluşu Sıla'yı harekete geçirir.
 - *Hemşire Aysel (gece):* şefkatli ama korkak; sessizce çay getirir.
 - *Başhemşire Nuray:* ilk başta güvenir, sonra şüphelenir.
 - *Başhekim Haluk:* saygı gösterir; sonra rahatsız hisseder.
-- *Orhan Amca:* uzun süreli hasta; garip semboller çizer; Veyra'yı "dinleyen" biri olarak görür.
+- *Orhan Amca:* uzun süreli hasta; garip semboller çizer; Sıla'yı "dinleyen" biri olarak görür.
 
 **Hikâyedeki rol.** Geçmiş kanalı; ipuçlarını **bırakan** taraf. Oyuncunun duygusal merkezi.
 
@@ -31,24 +31,24 @@ Her dosya: Kişilik · Geçmiş · Motivasyon · Korku · İlişkiler · Hikâye
 - "Burada her şey göründüğü gibi değil."
 - "Sana anlatacağım ama şimdi değil."
 - "Bazen bir şeyleri unutuyorum. Ama unutmamam gereken şeyler olduğunu biliyorum."
-Kael'le konuşurken cümleleri uzar, gülmesi duyulur; hastane anlatırken yeniden kısalır.
+Alp'la konuşurken cümleleri uzar, gülmesi duyulur; hastane anlatırken yeniden kısalır.
 
 **Gelişim.** Çekingen gözlemci → ısrarlı araştırmacı. Gelecekten **habersiz** kalır; son Hat çağrısında bile ölümünü bilmeden, "Elveda"yı bir veda değil derin bir tatlılıkla söyler (oyuncu bilir, o bilmez).
 
 ---
 
-## 2. KAEL — (Yıl 1, ~28 yaş)
+## 2. ALP — (Yıl 1, ~28 yaş)
 
 **Kişilik.** Meraklı, vefalı, ironik; üzüntüsünü mizahın arkasına saklar. Başlangıçta şüpheci ve kırgın, sonra disiplinli ve kararlı.
 
-**Geçmiş.** Yarı zamanlı çalışan, eski bir arşiv/belgeleme işi geçmişi olan biri (arşivde sakin bir hayat; bu, belge inceleme yeteneğini mantıklı kılar). Ailesiyle mesafelidir. Veyra ile ilişkisi onun hayatındaki en "dolu" şeydir.
+**Geçmiş.** Yarı zamanlı çalışan, eski bir arşiv/belgeleme işi geçmişi olan biri (arşivde sakin bir hayat; bu, belge inceleme yeteneğini mantıklı kılar). Ailesiyle mesafelidir. Sıla ile ilişkisi onun hayatındaki en "dolu" şeydir.
 
-**Motivasyon.** Başta: Veyra'nın ölümünün gerçeğini öğrenmek. Sonra: Veyra'nın yaşadıklarının **gerçek olduğunu kanıtlamak** ve başkalarının aynı şeyi yaşamasını engellemek. İntikam hedef değildir.
+**Motivasyon.** Başta: Sıla'nın ölümünün gerçeğini öğrenmek. Sonra: Sıla'nın yaşadıklarının **gerçek olduğunu kanıtlamak** ve başkalarının aynı şeyi yaşamasını engellemek. İntikam hedef değildir.
 
-**Korkular.** Veyra'yı bir kez daha kaybetmek; yanılıyor olmak; kendi aklına güvenememek.
+**Korkular.** Sıla'yı bir kez daha kaybetmek; yanılıyor olmak; kendi aklına güvenememek.
 
 **İlişkiler.**
-- *Veyra:* hiç görmediği ama en iyi tanıdığı kişi.
+- *Sıla:* hiç görmediği ama en iyi tanıdığı kişi.
 - *Başhekim:* ona hem güven hem baskı uygular.
 - *Başhemşire:* ilk sakin yüz, sonra tehdit.
 - *Barış (laboratuvar teknisyeni):* utanç dolu yardımcı.
@@ -57,9 +57,9 @@ Kael'le konuşurken cümleleri uzar, gülmesi duyulur; hastane anlatırken yenid
 
 **Hikâyedeki rol.** Gelecek kanalı; ipuçlarını **bulan, birleştiren** taraf. Oyuncunun yorgunluk/algı sahnelerinin öznesi.
 
-**Oyuncuyla etkileşim.** Arşiv, gizli alan, belge inceleme, defter tutma, sistem kurma, Kael'in belirtileri ile mücadele (bulanıklık, uzak ses). Kovalamaca ve gizlenme.
+**Oyuncuyla etkileşim.** Arşiv, gizli alan, belge inceleme, defter tutma, sistem kurma, Alp'ın belirtileri ile mücadele (bulanıklık, uzak ses). Kovalamaca ve gizlenme.
 
-**Konuşma tarzı.** Doğrudan ama yumuşak, kendi kendine alaycı. Veyra'ya her zaman "sen" der. Zorlandıkça cümleleri kısalır.
+**Konuşma tarzı.** Doğrudan ama yumuşak, kendi kendine alaycı. Sıla'ya her zaman "sen" der. Zorlandıkça cümleleri kısalır.
 
 **Gelişim.** Üzgün şüpheci → dikkatli dedektif → güçten düşen ama kararlı tanık. Finalde başaran ama kaybeden biri.
 
@@ -75,11 +75,11 @@ Kael'le konuşurken cümleleri uzar, gülmesi duyulur; hastane anlatırken yenid
 
 **Korkular.** Ortaya çıkmak; bir hastanın sesini duymak; Başhekimin sevgisini kaybetmek.
 
-**İlişkiler.** Başhekim Haluk (iş ortağı, otoriteye bağımlı); Aysel ve diğer hemşireler (baskı); Veyra (seçtiği hasta); Kael (tehdit).
+**İlişkiler.** Başhekim Haluk (iş ortağı, otoriteye bağımlı); Aysel ve diğer hemşireler (baskı); Sıla (seçtiği hasta); Alp (tehdit).
 
 **Rol.** İlk büyük antagonist. İlk bakışta "ana suçlu" görünür; imzaları ve düzenleri nedeniyle. Tek başına olmadığı, "emir veren"in varlığı ile açığa çıkar.
 
-**Oyuncuyla etkileşim.** Koridorlarda dolaşır, gece kontrol eder, Kael'in odasına bakar. Oyuncu onun rutinini öğrenip gizlenir/saklanır. Doğrudan şiddet yoktur; takip, gözetim, sesli yönlendirme (telsiz), kapı kilitleme.
+**Oyuncuyla etkileşim.** Koridorlarda dolaşır, gece kontrol eder, Alp'ın odasına bakar. Oyuncu onun rutinini öğrenip gizlenir/saklanır. Doğrudan şiddet yoktur; takip, gözetim, sesli yönlendirme (telsiz), kapı kilitleme.
 
 **Konuşma tarzı.** Yumuşak, sakin, emir cümlelerini "rica" gibi söyler: *"Bugün biraz dinlenelim, olur mu?"*
 
@@ -97,40 +97,40 @@ Kael'le konuşurken cümleleri uzar, gülmesi duyulur; hastane anlatırken yenid
 
 **Korkular.** Başarısız görünmek; "sıradan" kalmak; ismi lekelenmek.
 
-**İlişkiler.** Nuray (en sadık yardımcı, onu kullanır); Kael (ilgi çekici bir "vaka"); Veyra (bir veri); Cemal Bey (kullanılan yönetici).
+**İlişkiler.** Nuray (en sadık yardımcı, onu kullanır); Alp (ilgi çekici bir "vaka"); Sıla (bir veri); Cemal Bey (kullanılan yönetici).
 
-**Rol.** İkinci ve asıl yöneten antagonist. Başlangıçta yardımsever görünür; Kael'in akıl sağlığından şüphe ettirir.
+**Rol.** İkinci ve asıl yöneten antagonist. Başlangıçta yardımsever görünür; Alp'ın akıl sağlığından şüphe ettirir.
 
-**Oyuncuyla etkileşim.** Terapi/görüşme sahneleri; diyalog seçenekleri; her seçim Kael'in "güven" ve "şüphe" göstergelerini hafifçe oynatır. Oyuncu onun manipülasyonunu, iç tutarsızlıklarını fark edip karşı çıkabilir.
+**Oyuncuyla etkileşim.** Terapi/görüşme sahneleri; diyalog seçenekleri; her seçim Alp'ın "güven" ve "şüphe" göstergelerini hafifçe oynatır. Oyuncu onun manipülasyonunu, iç tutarsızlıklarını fark edip karşı çıkabilir.
 
 **Konuşma tarzı.** Yavaş, ölçülü, soru cümleleri: *"Bundan emin misin?"* *"Sana neden yalan söyleyeyim?"* Kendini mağdur gibi gösterir.
 
-**Gelişim.** Dostça figür → baskıcı → açığa çıkınca bile kendini haklı gören; son görüşmede bile Kael'e "teşhis" koymaya çalışır — **ama bu, ruhsal sağlığın değil, onun otoritesinin kötüye kullanımıdır.**
+**Gelişim.** Dostça figür → baskıcı → açığa çıkınca bile kendini haklı gören; son görüşmede bile Alp'a "teşhis" koymaya çalışır — **ama bu, ruhsal sağlığın değil, onun otoritesinin kötüye kullanımıdır.**
 
 ---
 
 ## 5. YARDIMCI KARAKTERLER
 
 ### Nehir (oda arkadaşı, Yıl 0)
-Genç, hareketli, esprili. Veyra'nın dayanak noktası. Defne'nin "gitmediğini" bilen kişi. Daha sonra, Veyra ölünce, "intihar etmedi" diye ısrar eden ilk kişi; hastaneden taburcu edilmiş ve adresini Kael'e bırakmıştır (final dışı ek bağlantı). *Konuşma:* hızlı, şakacı, ama gece kısık sesle.
+Genç, hareketli, esprili. Sıla'nın dayanak noktası. Defne'nin "gitmediğini" bilen kişi. Daha sonra, Sıla ölünce, "intihar etmedi" diye ısrar eden ilk kişi; hastaneden taburcu edilmiş ve adresini Alp'a bırakmıştır (final dışı ek bağlantı). *Konuşma:* hızlı, şakacı, ama gece kısık sesle.
 
 ### Defne (kaybolan hasta, Yıl 0)
-Kitapları ve resimleri seven, çok az ziyaretçisi olan hasta. İlk kayıp; kaybolması Veyra'nın kırılma noktası.
+Kitapları ve resimleri seven, çok az ziyaretçisi olan hasta. İlk kayıp; kaybolması Sıla'nın kırılma noktası.
 
 ### Hemşire Aysel (gece nöbetçisi, Yıl 0 ve 1)
-Şefkatli ama korkak. Sessiz Servis'i bilir, susar. Yıl 1'de Kael'e imalı yardım eder; sonunda tanıklık eder. *Doğruyu söylemekten korkan* karakter.
+Şefkatli ama korkak. Sessiz Servis'i bilir, susar. Yıl 1'de Alp'a imalı yardım eder; sonunda tanıklık eder. *Doğruyu söylemekten korkan* karakter.
 
 ### Rıfat (güvenlik görevlisi)
-Kaba görünür, aslında düzenden habersiz bir iş sahibidir. Yıl 0'da Veyra'yı bahçede "sigara molası"nda gizlice koruyan biridir. **Yanlış şüphe:** kapıları kilitleyen hep o.
+Kaba görünür, aslında düzenden habersiz bir iş sahibidir. Yıl 0'da Sıla'yı bahçede "sigara molası"nda gizlice koruyan biridir. **Yanlış şüphe:** kapıları kilitleyen hep o.
 
 ### Orhan Amca (uzun süreli, gizemli hasta)
 Yaşlı, sakin, sembol çizen. Eski bir arşivciyken hastaneye yatmıştır; üç sembolü (halka-çizgi-üçgen) hastane sisteminin gizli kategori kodlarından bilir. Güvenilmez gösterilmez; **kimsenin dinlemediği biridir**. Final odasında ismi anılmaz, ama duvardaki küçük bir çizim ona gönderme yapar (Öneri 1 onayına bağlı).
 
 ### Dr. Ece Karaman (psikolog) — **yanlış şüphe**
-Veyra'yı ve Kael'i dinler; geceleri laboratuvar koridorunda görülür; belge kopyalar. Oyuncu onu **sızdırmacı/suç ortağı** sanabilir. Gerçek: yıllardır sessizce delil toplayıp dışarıya ulaştırmaya çalışan; Başhekimin baskısı altında korkmuş biri. Sonunda ana tanıklardan olur.
+Sıla'yı ve Alp'ı dinler; geceleri laboratuvar koridorunda görülür; belge kopyalar. Oyuncu onu **sızdırmacı/suç ortağı** sanabilir. Gerçek: yıllardır sessizce delil toplayıp dışarıya ulaştırmaya çalışan; Başhekimin baskısı altında korkmuş biri. Sonunda ana tanıklardan olur.
 
 ### Zeki Bey (arşiv görevlisi)
-Titiz, ürkek. Dosyalar eksik görünür; çünkü kendisi saklamıştır. Veyra'nın dosya numarasını Yıl 1'de Kael'e dolaylı yoldan verir.
+Titiz, ürkek. Dosyalar eksik görünür; çünkü kendisi saklamıştır. Sıla'nın dosya numarasını Yıl 1'de Alp'a dolaylı yoldan verir.
 
 ### Barış (laboratuvar teknisyeni, ~24)
 Genç, emir kulu, vicdan azabıyla. Panzehirin yerine dair bir ipucu bırakır. Final aşamasında gönüllü tanıktır.
@@ -146,10 +146,10 @@ Bütçe belgelerini imzalar; "SK" kodlu harcamalar onun adına görünür. Gerç
 ## 6. İlişki haritası (kısaca)
 
 ```
-Veyra ⇄ Kael  (Hat — sevgi, güven, sonsuz özlem)
-Veyra → Nehir (kardeşlik)        Veyra → Defne (kayıp)
-Nuray ⇄ Haluk (bağımlı ortaklık)  Haluk → Kael (manipülasyon/“vaka”)
+Sıla ⇄ Alp  (Hat — sevgi, güven, sonsuz özlem)
+Sıla → Nehir (kardeşlik)        Sıla → Defne (kayıp)
+Nuray ⇄ Haluk (bağımlı ortaklık)  Haluk → Alp (manipülasyon/“vaka”)
 Aysel, Zeki, Barış, Ece → vicdanlar (korku → tanıklık)
-Orhan → Veyra/Kael (kimsenin dinlemediği bilge)
+Orhan → Sıla/Alp (kimsenin dinlemediği bilge)
 Cemal, Rıfat → yanlış şüpheler (mantıklı biçimde aklanır)
 ```
